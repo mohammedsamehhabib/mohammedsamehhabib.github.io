@@ -1,0 +1,36 @@
+account,lob,category,defects
+Halcyon Mobile,Inbound voice,Identity check missed,39
+Halcyon Mobile,Inbound voice,Wrong resolution,49
+Halcyon Mobile,Inbound voice,Call control / soft skills,36
+Halcyon Mobile,Inbound voice,Disclosure not read,10
+Halcyon Mobile,Inbound voice,Notes incomplete,17
+Halcyon Mobile,Chat,Wrong resolution,18
+Halcyon Mobile,Chat,Tone / grammar,11
+Halcyon Mobile,Chat,Long response gaps,34
+Halcyon Mobile,Chat,Notes incomplete,19
+Halcyon Mobile,Chat,Escalation missed,12
+Brightpath Insurance,Inbound voice,Identity check missed,19
+Brightpath Insurance,Inbound voice,Wrong resolution,35
+Brightpath Insurance,Inbound voice,Call control / soft skills,32
+Brightpath Insurance,Inbound voice,Disclosure not read,32
+Brightpath Insurance,Inbound voice,Notes incomplete,25
+Brightpath Insurance,Back office,Process step skipped,31
+Brightpath Insurance,Back office,Wrong outcome coded,53
+Brightpath Insurance,Back office,Notes incomplete,38
+Brightpath Insurance,Back office,Escalation missed,17
+Cartella Retail,Chat,Wrong resolution,45
+Cartella Retail,Chat,Tone / grammar,38
+Cartella Retail,Chat,Long response gaps,40
+Cartella Retail,Chat,Notes incomplete,22
+Cartella Retail,Chat,Escalation missed,9
+Cartella Retail,Back office,Process step skipped,20
+Cartella Retail,Back office,Wrong outcome coded,13
+Cartella Retail,Back office,Notes incomplete,22
+Cartella Retail,Back office,Escalation missed,12
+Meridian Health Admin,Data entry,Keying error,38
+Meridian Health Admin,Data entry,Field left blank,5
+Meridian Health Admin,Data entry,Wrong form type,49
+Meridian Health Admin,Back office,Process step skipped,34
+Meridian Health Admin,Back office,Wrong outcome coded,35
+Meridian Health Admin,Back office,Notes incomplete,5
+Meridian Health Admin,Back office,Escalation missed,10

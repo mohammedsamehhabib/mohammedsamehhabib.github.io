@@ -1,0 +1,673 @@
+date,account,lob,offered,forecast,handled,in_sla,abandoned,aht_sec,qa_score,csat_responses,csat_satisfied,errors
+2026-09-19,Halcyon Mobile,Inbound voice,1002,933,967,790,35,392,89.1,112,88,0
+2026-09-19,Halcyon Mobile,Chat,711,686,693,598,18,515,84.8,73,61,0
+2026-09-19,Brightpath Insurance,Inbound voice,217,230,210,174,7,478,89.3,20,16,0
+2026-09-19,Brightpath Insurance,Back office,45,41,43,40,0,939,88.4,0,0,0
+2026-09-19,Cartella Retail,Chat,1269,1238,1225,1068,44,476,88.0,139,117,0
+2026-09-19,Cartella Retail,Back office,201,191,194,191,0,585,85.6,0,0,0
+2026-09-19,Meridian Health Admin,Data entry,970,1012,947,910,0,97,88.3,0,0,4
+2026-09-19,Meridian Health Admin,Back office,29,29,29,28,0,1119,84.5,0,0,0
+2026-09-20,Halcyon Mobile,Inbound voice,1016,947,965,794,51,388,88.0,104,90,0
+2026-09-20,Halcyon Mobile,Chat,752,700,736,627,16,529,84.9,87,75,0
+2026-09-20,Brightpath Insurance,Inbound voice,221,231,210,169,11,460,85.4,19,16,0
+2026-09-20,Brightpath Insurance,Back office,40,42,39,38,0,877,92.0,0,0,0
+2026-09-20,Cartella Retail,Chat,1212,1161,1191,1004,21,489,90.1,115,90,0
+2026-09-20,Cartella Retail,Back office,186,199,189,184,0,627,83.1,0,0,0
+2026-09-20,Meridian Health Admin,Data entry,1077,1059,1051,1038,0,97,86.0,0,0,4
+2026-09-20,Meridian Health Admin,Back office,30,31,29,28,0,1106,84.6,0,0,0
+2026-09-21,Halcyon Mobile,Inbound voice,1552,1510,1486,1215,66,386,84.4,164,137,0
+2026-09-21,Halcyon Mobile,Chat,978,939,957,813,21,514,91.4,110,95,0
+2026-09-21,Brightpath Insurance,Inbound voice,655,646,623,519,32,441,87.4,52,45,0
+2026-09-21,Brightpath Insurance,Back office,455,421,452,433,0,881,90.9,0,0,0
+2026-09-21,Cartella Retail,Chat,1130,1111,1097,957,33,467,85.8,131,111,0
+2026-09-21,Cartella Retail,Back office,391,396,381,361,0,592,88.3,0,0,0
+2026-09-21,Meridian Health Admin,Data entry,5174,5257,5163,4953,0,93,93.1,0,0,33
+2026-09-21,Meridian Health Admin,Back office,291,304,283,273,0,1061,91.4,0,0,0
+2026-09-22,Halcyon Mobile,Inbound voice,1416,1396,1351,1144,65,369,83.9,131,108,0
+2026-09-22,Halcyon Mobile,Chat,895,921,864,769,31,519,86.6,81,70,0
+2026-09-22,Brightpath Insurance,Inbound voice,624,630,600,484,24,451,85.2,70,58,0
+2026-09-22,Brightpath Insurance,Back office,444,422,453,423,0,938,91.7,0,0,0
+2026-09-22,Cartella Retail,Chat,1175,1138,1146,974,29,467,86.6,94,77,0
+2026-09-22,Cartella Retail,Back office,410,371,405,400,0,598,91.6,0,0,0
+2026-09-22,Meridian Health Admin,Data entry,5612,5229,5440,5413,0,93,93.7,0,0,27
+2026-09-22,Meridian Health Admin,Back office,302,307,301,279,0,1106,90.7,0,0,0
+2026-09-23,Halcyon Mobile,Inbound voice,1323,1465,1278,1029,45,386,89.1,114,90,0
+2026-09-23,Halcyon Mobile,Chat,956,877,930,824,26,538,88.3,94,82,0
+2026-09-23,Brightpath Insurance,Inbound voice,619,664,596,473,23,471,85.7,55,47,0
+2026-09-23,Brightpath Insurance,Back office,391,418,399,395,0,862,84.9,0,0,0
+2026-09-23,Cartella Retail,Chat,1059,1148,1024,914,35,476,84.4,116,99,0
+2026-09-23,Cartella Retail,Back office,387,399,372,364,0,624,85.7,0,0,0
+2026-09-23,Meridian Health Admin,Data entry,5336,5428,5160,4969,0,91,90.0,0,0,17
+2026-09-23,Meridian Health Admin,Back office,305,307,304,285,0,1077,87.4,0,0,0
+2026-09-24,Halcyon Mobile,Inbound voice,1491,1448,1434,1155,57,373,83.0,159,134,0
+2026-09-24,Halcyon Mobile,Chat,866,922,846,747,20,514,83.7,98,85,0
+2026-09-24,Brightpath Insurance,Inbound voice,655,672,633,516,22,443,85.8,73,63,0
+2026-09-24,Brightpath Insurance,Back office,444,437,433,408,0,865,90.0,0,0,0
+2026-09-24,Cartella Retail,Chat,1168,1090,1147,1006,21,505,90.8,137,118,0
+2026-09-24,Cartella Retail,Back office,403,362,395,389,0,631,90.2,0,0,0
+2026-09-24,Meridian Health Admin,Data entry,5503,5362,5543,5382,0,91,92.8,0,0,35
+2026-09-24,Meridian Health Admin,Back office,287,309,281,268,0,1141,85.0,0,0,0
+2026-09-25,Halcyon Mobile,Inbound voice,1293,1357,1232,1010,61,401,85.5,130,107,0
+2026-09-25,Halcyon Mobile,Chat,969,903,952,863,17,571,84.6,113,91,0
+2026-09-25,Brightpath Insurance,Inbound voice,609,646,587,484,22,468,87.6,56,47,0
+2026-09-25,Brightpath Insurance,Back office,404,429,410,381,0,908,89.5,0,0,0
+2026-09-25,Cartella Retail,Chat,1143,1119,1124,969,19,491,86.0,104,90,0
+2026-09-25,Cartella Retail,Back office,393,372,387,371,0,597,85.7,0,0,0
+2026-09-25,Meridian Health Admin,Data entry,4890,5159,4893,4869,0,100,90.5,0,0,17
+2026-09-25,Meridian Health Admin,Back office,302,285,298,281,0,1115,88.9,0,0,0
+2026-09-26,Halcyon Mobile,Inbound voice,975,974,937,762,38,399,90.2,81,64,0
+2026-09-26,Halcyon Mobile,Chat,722,730,699,608,23,558,89.1,62,50,0
+2026-09-26,Brightpath Insurance,Inbound voice,210,222,200,162,10,441,86.7,21,17,0
+2026-09-26,Brightpath Insurance,Back office,43,42,43,41,0,856,89.8,0,0,0
+2026-09-26,Cartella Retail,Chat,1262,1162,1239,1072,23,507,87.7,102,82,0
+2026-09-26,Cartella Retail,Back office,201,189,201,199,0,635,88.4,0,0,0
+2026-09-26,Meridian Health Admin,Data entry,1115,1081,1119,1110,0,96,92.5,0,0,5
+2026-09-26,Meridian Health Admin,Back office,32,31,31,30,0,1075,88.7,0,0,0
+2026-09-27,Halcyon Mobile,Inbound voice,1022,982,986,826,36,364,85.6,90,73,0
+2026-09-27,Halcyon Mobile,Chat,725,694,704,608,21,555,83.6,68,57,0
+2026-09-27,Brightpath Insurance,Inbound voice,224,221,213,172,11,467,89.3,24,21,0
+2026-09-27,Brightpath Insurance,Back office,41,40,41,39,0,939,91.6,0,0,0
+2026-09-27,Cartella Retail,Chat,1194,1240,1162,1014,32,468,85.0,113,88,0
+2026-09-27,Cartella Retail,Back office,185,193,179,173,0,601,84.1,0,0,0
+2026-09-27,Meridian Health Admin,Data entry,1060,991,1053,1031,0,91,90.8,0,0,3
+2026-09-27,Meridian Health Admin,Back office,30,29,29,27,0,1085,89.9,0,0,0
+2026-09-28,Halcyon Mobile,Inbound voice,1428,1493,1378,1171,50,364,83.2,140,123,0
+2026-09-28,Halcyon Mobile,Chat,914,950,888,796,26,558,91.5,78,61,0
+2026-09-28,Brightpath Insurance,Inbound voice,638,651,612,502,26,448,89.3,68,54,0
+2026-09-28,Brightpath Insurance,Back office,444,448,448,420,0,951,84.0,0,0,0
+2026-09-28,Cartella Retail,Chat,1057,1122,1021,899,36,477,89.4,85,72,0
+2026-09-28,Cartella Retail,Back office,403,379,407,401,0,610,84.1,0,0,0
+2026-09-28,Meridian Health Admin,Data entry,5827,5561,5744,5605,0,94,89.6,0,0,21
+2026-09-28,Meridian Health Admin,Back office,329,322,335,312,0,1122,90.5,0,0,0
+2026-09-29,Halcyon Mobile,Inbound voice,1446,1391,1375,1161,71,372,90.3,140,116,0
+2026-09-29,Halcyon Mobile,Chat,891,921,862,747,29,562,83.8,99,80,0
+2026-09-29,Brightpath Insurance,Inbound voice,646,657,626,503,20,480,84.6,55,47,0
+2026-09-29,Brightpath Insurance,Back office,409,436,399,388,0,856,91.5,0,0,0
+2026-09-29,Cartella Retail,Chat,1027,1124,996,866,31,492,88.8,99,85,0
+2026-09-29,Cartella Retail,Back office,355,369,347,341,0,608,87.3,0,0,0
+2026-09-29,Meridian Health Admin,Data entry,5226,5161,5121,5095,0,98,87.4,0,0,17
+2026-09-29,Meridian Health Admin,Back office,282,291,280,261,0,1137,84.7,0,0,0
+2026-09-30,Halcyon Mobile,Inbound voice,1336,1398,1270,1071,66,383,85.5,107,86,0
+2026-09-30,Halcyon Mobile,Chat,861,871,839,714,22,529,91.8,86,73,0
+2026-09-30,Brightpath Insurance,Inbound voice,611,674,582,471,29,466,87.2,57,46,0
+2026-09-30,Brightpath Insurance,Back office,390,439,394,378,0,895,83.7,0,0,0
+2026-09-30,Cartella Retail,Chat,1123,1051,1094,929,29,472,91.9,93,80,0
+2026-09-30,Cartella Retail,Back office,386,391,383,365,0,600,87.0,0,0,0
+2026-09-30,Meridian Health Admin,Data entry,5500,5455,5485,5339,0,97,91.7,0,0,37
+2026-09-30,Meridian Health Admin,Back office,286,291,277,267,0,1066,83.7,0,0,0
+2026-10-01,Halcyon Mobile,Inbound voice,1289,1393,1243,1039,46,371,89.4,134,111,0
+2026-10-01,Halcyon Mobile,Chat,927,938,902,809,25,552,91.4,87,73,0
+2026-10-01,Brightpath Insurance,Inbound voice,665,677,644,534,21,445,85.8,71,59,0
+2026-10-01,Brightpath Insurance,Back office,406,404,407,395,0,948,87.5,0,0,0
+2026-10-01,Cartella Retail,Chat,1099,1054,1073,904,26,473,85.3,90,79,0
+2026-10-01,Cartella Retail,Back office,400,383,408,406,0,614,85.4,0,0,0
+2026-10-01,Meridian Health Admin,Data entry,4817,5333,4813,4732,0,100,86.6,0,0,24
+2026-10-01,Meridian Health Admin,Back office,306,300,300,279,0,1085,89.0,0,0,0
+2026-10-02,Halcyon Mobile,Inbound voice,1480,1376,1427,1201,53,401,90.3,146,121,0
+2026-10-02,Halcyon Mobile,Chat,873,884,853,775,20,544,91.9,91,76,0
+2026-10-02,Brightpath Insurance,Inbound voice,641,630,612,491,29,469,89.8,54,45,0
+2026-10-02,Brightpath Insurance,Back office,449,417,434,422,0,951,88.5,0,0,0
+2026-10-02,Cartella Retail,Chat,1054,1062,1027,897,27,461,91.9,120,99,0
+2026-10-02,Cartella Retail,Back office,357,393,358,347,0,604,85.5,0,0,0
+2026-10-02,Meridian Health Admin,Data entry,5478,5450,5440,5275,0,94,93.3,0,0,25
+2026-10-02,Meridian Health Admin,Back office,318,311,320,301,0,1095,91.4,0,0,0
+2026-10-03,Halcyon Mobile,Inbound voice,981,1011,946,773,35,386,92.0,94,75,0
+2026-10-03,Halcyon Mobile,Chat,724,709,705,623,19,540,85.9,62,53,0
+2026-10-03,Brightpath Insurance,Inbound voice,230,221,223,184,7,475,89.3,25,20,0
+2026-10-03,Brightpath Insurance,Back office,43,43,43,43,0,859,87.5,0,0,0
+2026-10-03,Cartella Retail,Chat,1227,1255,1198,1069,29,484,87.1,130,107,0
+2026-10-03,Cartella Retail,Back office,195,183,199,193,0,592,89.2,0,0,0
+2026-10-03,Meridian Health Admin,Data entry,1065,1077,1077,1072,0,94,87.8,0,0,6
+2026-10-03,Meridian Health Admin,Back office,31,31,30,28,0,1121,91.3,0,0,0
+2026-10-04,Halcyon Mobile,Inbound voice,1058,1004,1024,846,34,387,90.9,100,85,0
+2026-10-04,Halcyon Mobile,Chat,766,687,750,673,16,535,84.3,76,64,0
+2026-10-04,Brightpath Insurance,Inbound voice,238,220,227,178,11,468,85.2,26,21,0
+2026-10-04,Brightpath Insurance,Back office,42,41,40,38,0,935,91.1,0,0,0
+2026-10-04,Cartella Retail,Chat,1244,1169,1217,1055,27,487,88.8,118,95,0
+2026-10-04,Cartella Retail,Back office,200,184,198,191,0,586,88.1,0,0,0
+2026-10-04,Meridian Health Admin,Data entry,1052,1091,1072,1043,0,97,87.5,0,0,5
+2026-10-04,Meridian Health Admin,Back office,31,31,31,29,0,1105,91.1,0,0,0
+2026-10-05,Halcyon Mobile,Inbound voice,1406,1500,1354,1133,52,388,88.6,145,124,0
+2026-10-05,Halcyon Mobile,Chat,960,968,928,824,32,551,85.8,91,76,0
+2026-10-05,Brightpath Insurance,Inbound voice,701,648,669,534,32,446,84.2,68,60,0
+2026-10-05,Brightpath Insurance,Back office,439,455,428,419,0,937,87.3,0,0,0
+2026-10-05,Cartella Retail,Chat,1200,1172,1179,1014,21,507,84.3,140,121,0
+2026-10-05,Cartella Retail,Back office,409,414,412,410,0,594,90.1,0,0,0
+2026-10-05,Meridian Health Admin,Data entry,4987,5428,4989,4901,0,97,90.3,0,0,30
+2026-10-05,Meridian Health Admin,Back office,334,300,321,301,0,1152,88.1,0,0,0
+2026-10-06,Halcyon Mobile,Inbound voice,1493,1361,1424,1145,69,399,85.7,137,109,0
+2026-10-06,Halcyon Mobile,Chat,964,882,948,834,16,566,84.2,93,79,0
+2026-10-06,Brightpath Insurance,Inbound voice,675,679,645,519,30,445,86.7,54,45,0
+2026-10-06,Brightpath Insurance,Back office,414,439,407,379,0,899,91.6,0,0,0
+2026-10-06,Cartella Retail,Chat,1163,1056,1133,998,30,508,86.2,109,87,0
+2026-10-06,Cartella Retail,Back office,357,393,357,345,0,612,88.4,0,0,0
+2026-10-06,Meridian Health Admin,Data entry,4802,5349,4646,4505,0,96,85.6,0,0,27
+2026-10-06,Meridian Health Admin,Back office,286,291,280,274,0,1063,91.1,0,0,0
+2026-10-07,Halcyon Mobile,Inbound voice,1289,1450,1247,1008,42,371,84.6,133,104,0
+2026-10-07,Halcyon Mobile,Chat,830,926,812,702,18,523,83.5,89,74,0
+2026-10-07,Brightpath Insurance,Inbound voice,676,648,649,537,27,443,87.5,76,60,0
+2026-10-07,Brightpath Insurance,Back office,439,435,434,417,0,950,83.5,0,0,0
+2026-10-07,Cartella Retail,Chat,1096,1089,1069,942,27,504,83.7,89,75,0
+2026-10-07,Cartella Retail,Back office,354,371,351,343,0,591,92.0,0,0,0
+2026-10-07,Meridian Health Admin,Data entry,5225,5176,5047,5003,0,98,92.7,0,0,27
+2026-10-07,Meridian Health Admin,Back office,313,307,309,290,0,1073,86.1,0,0,0
+2026-10-08,Halcyon Mobile,Inbound voice,1390,1388,1336,1076,54,389,86.4,115,100,0
+2026-10-08,Halcyon Mobile,Chat,838,930,824,705,14,557,90.3,84,70,0
+2026-10-08,Brightpath Insurance,Inbound voice,656,639,632,498,24,471,89.8,73,62,0
+2026-10-08,Brightpath Insurance,Back office,451,424,449,427,0,876,88.9,0,0,0
+2026-10-08,Cartella Retail,Chat,1051,1057,1028,916,23,496,88.2,115,99,0
+2026-10-08,Cartella Retail,Back office,409,392,408,399,0,572,91.4,0,0,0
+2026-10-08,Meridian Health Admin,Data entry,5474,5079,5486,5299,0,93,88.1,0,0,11
+2026-10-08,Meridian Health Admin,Back office,318,302,308,292,0,1122,83.3,0,0,0
+2026-10-09,Halcyon Mobile,Inbound voice,1455,1360,1401,1156,54,376,89.5,156,131,0
+2026-10-09,Halcyon Mobile,Chat,840,860,817,702,23,553,85.4,87,72,0
+2026-10-09,Brightpath Insurance,Inbound voice,644,635,623,514,21,459,85.5,67,56,0
+2026-10-09,Brightpath Insurance,Back office,431,401,429,409,0,856,85.7,0,0,0
+2026-10-09,Cartella Retail,Chat,1049,1060,1026,878,23,456,89.7,89,73,0
+2026-10-09,Cartella Retail,Back office,392,380,395,391,0,575,90.8,0,0,0
+2026-10-09,Meridian Health Admin,Data entry,4819,4950,4876,4852,0,96,90.2,0,0,27
+2026-10-09,Meridian Health Admin,Back office,296,288,290,269,0,1142,88.6,0,0,0
+2026-10-10,Halcyon Mobile,Inbound voice,1032,1021,984,792,48,371,88.3,99,81,0
+2026-10-10,Halcyon Mobile,Chat,698,708,685,596,13,543,84.0,69,60,0
+2026-10-10,Brightpath Insurance,Inbound voice,222,233,212,176,10,449,84.3,19,16,0
+2026-10-10,Brightpath Insurance,Back office,44,43,44,41,0,904,89.8,0,0,0
+2026-10-10,Cartella Retail,Chat,1260,1204,1227,1099,33,490,88.6,141,119,0
+2026-10-10,Cartella Retail,Back office,179,182,175,169,0,588,83.5,0,0,0
+2026-10-10,Meridian Health Admin,Data entry,1041,1020,1003,985,0,99,85.7,0,0,6
+2026-10-10,Meridian Health Admin,Back office,32,30,32,31,0,1112,90.1,0,0,0
+2026-10-11,Halcyon Mobile,Inbound voice,1042,975,997,846,45,374,87.3,86,68,0
+2026-10-11,Halcyon Mobile,Chat,674,749,654,569,20,543,84.6,59,49,0
+2026-10-11,Brightpath Insurance,Inbound voice,225,228,217,171,8,451,86.7,20,17,0
+2026-10-11,Brightpath Insurance,Back office,44,43,42,39,0,922,85.6,0,0,0
+2026-10-11,Cartella Retail,Chat,1253,1229,1212,1084,41,474,88.2,104,85,0
+2026-10-11,Cartella Retail,Back office,204,194,203,196,0,632,85.8,0,0,0
+2026-10-11,Meridian Health Admin,Data entry,1019,1070,1019,1014,0,99,91.6,0,0,6
+2026-10-11,Meridian Health Admin,Back office,30,30,29,28,0,1089,84.6,0,0,0
+2026-10-12,Halcyon Mobile,Inbound voice,1389,1521,1341,1112,48,367,83.7,153,121,0
+2026-10-12,Halcyon Mobile,Chat,977,967,962,869,15,533,89.9,82,67,0
+2026-10-12,Brightpath Insurance,Inbound voice,639,698,609,503,30,445,86.9,59,50,0
+2026-10-12,Brightpath Insurance,Back office,418,434,420,398,0,899,87.8,0,0,0
+2026-10-12,Cartella Retail,Chat,1109,1179,1074,932,35,475,91.5,128,106,0
+2026-10-12,Cartella Retail,Back office,381,391,388,377,0,624,90.2,0,0,0
+2026-10-12,Meridian Health Admin,Data entry,5095,5273,5158,5124,0,96,85.9,0,0,32
+2026-10-12,Meridian Health Admin,Back office,330,305,322,313,0,1155,84.3,0,0,0
+2026-10-13,Halcyon Mobile,Inbound voice,1386,1462,1332,1083,54,376,83.2,109,90,0
+2026-10-13,Halcyon Mobile,Chat,862,945,849,741,13,568,90.6,90,77,0
+2026-10-13,Brightpath Insurance,Inbound voice,612,636,585,485,27,444,89.3,57,44,0
+2026-10-13,Brightpath Insurance,Back office,392,410,389,381,0,927,87.7,0,0,0
+2026-10-13,Cartella Retail,Chat,1032,1077,1016,872,16,478,90.1,100,79,0
+2026-10-13,Cartella Retail,Back office,405,384,401,377,0,586,84.3,0,0,0
+2026-10-13,Meridian Health Admin,Data entry,5141,5260,5064,4909,0,97,85.8,0,0,35
+2026-10-13,Meridian Health Admin,Back office,279,301,284,271,0,1112,86.5,0,0,0
+2026-10-14,Halcyon Mobile,Inbound voice,1393,1419,1344,1154,49,362,90.1,126,108,0
+2026-10-14,Halcyon Mobile,Chat,918,924,898,803,20,516,87.9,101,81,0
+2026-10-14,Brightpath Insurance,Inbound voice,679,648,650,534,29,478,83.6,72,59,0
+2026-10-14,Brightpath Insurance,Back office,406,401,391,368,0,947,87.6,0,0,0
+2026-10-14,Cartella Retail,Chat,1186,1105,1150,983,36,466,86.2,128,111,0
+2026-10-14,Cartella Retail,Back office,370,366,375,361,0,619,91.1,0,0,0
+2026-10-14,Meridian Health Admin,Data entry,5106,5446,5054,4977,0,100,89.7,0,0,30
+2026-10-14,Meridian Health Admin,Back office,311,287,314,302,0,1111,85.9,0,0,0
+2026-10-15,Halcyon Mobile,Inbound voice,1306,1423,1251,1024,55,379,89.2,118,93,0
+2026-10-15,Halcyon Mobile,Chat,953,887,933,849,20,571,91.5,77,65,0
+2026-10-15,Brightpath Insurance,Inbound voice,636,670,605,497,31,444,88.5,67,52,0
+2026-10-15,Brightpath Insurance,Back office,391,432,384,366,0,911,88.4,0,0,0
+2026-10-15,Cartella Retail,Chat,1132,1149,1098,947,34,486,87.8,105,89,0
+2026-10-15,Cartella Retail,Back office,365,365,361,355,0,596,88.1,0,0,0
+2026-10-15,Meridian Health Admin,Data entry,5002,5075,5101,5008,0,93,93.2,0,0,23
+2026-10-15,Meridian Health Admin,Back office,282,311,286,272,0,1099,83.8,0,0,0
+2026-10-16,Halcyon Mobile,Inbound voice,1441,1448,1388,1137,53,364,87.9,161,139,0
+2026-10-16,Halcyon Mobile,Chat,931,938,902,801,29,543,84.1,79,63,0
+2026-10-16,Brightpath Insurance,Inbound voice,680,619,655,533,25,478,88.0,68,54,0
+2026-10-16,Brightpath Insurance,Back office,407,441,404,393,0,931,90.4,0,0,0
+2026-10-16,Cartella Retail,Chat,1025,1152,1000,879,25,492,86.1,115,99,0
+2026-10-16,Cartella Retail,Back office,388,368,383,381,0,630,83.5,0,0,0
+2026-10-16,Meridian Health Admin,Data entry,4887,5020,4786,4618,0,98,88.1,0,0,32
+2026-10-16,Meridian Health Admin,Back office,319,310,318,299,0,1112,84.1,0,0,0
+2026-10-17,Halcyon Mobile,Inbound voice,949,983,917,761,32,400,84.4,98,84,0
+2026-10-17,Halcyon Mobile,Chat,732,745,709,627,23,515,83.4,75,63,0
+2026-10-17,Brightpath Insurance,Inbound voice,233,234,223,180,10,462,88.6,20,18,0
+2026-10-17,Brightpath Insurance,Back office,42,43,41,40,0,862,83.5,0,0,0
+2026-10-17,Cartella Retail,Chat,1198,1208,1165,993,33,473,89.5,127,110,0
+2026-10-17,Cartella Retail,Back office,204,183,203,195,0,591,87.2,0,0,0
+2026-10-17,Meridian Health Admin,Data entry,1001,1014,978,940,0,94,90.5,0,0,3
+2026-10-17,Meridian Health Admin,Back office,32,29,32,30,0,1083,89.9,0,0,0
+2026-10-18,Halcyon Mobile,Inbound voice,980,981,945,784,35,362,91.5,95,83,0
+2026-10-18,Halcyon Mobile,Chat,687,709,670,572,17,565,88.9,66,55,0
+2026-10-18,Brightpath Insurance,Inbound voice,240,226,229,191,11,476,86.3,22,18,0
+2026-10-18,Brightpath Insurance,Back office,40,42,40,37,0,931,85.5,0,0,0
+2026-10-18,Cartella Retail,Chat,1305,1232,1260,1067,45,477,90.2,118,103,0
+2026-10-18,Cartella Retail,Back office,198,184,196,190,0,573,84.2,0,0,0
+2026-10-18,Meridian Health Admin,Data entry,1012,1037,1008,990,0,96,88.0,0,0,5
+2026-10-18,Meridian Health Admin,Back office,28,31,27,26,0,1086,90.5,0,0,0
+2026-10-19,Halcyon Mobile,Inbound voice,1464,1486,1396,1142,68,376,89.1,166,139,0
+2026-10-19,Halcyon Mobile,Chat,980,957,965,860,15,541,91.7,107,92,0
+2026-10-19,Brightpath Insurance,Inbound voice,684,691,661,539,23,469,88.6,75,60,0
+2026-10-19,Brightpath Insurance,Back office,449,416,434,428,0,857,85.8,0,0,0
+2026-10-19,Cartella Retail,Chat,1080,1166,1047,905,33,505,90.9,115,90,0
+2026-10-19,Cartella Retail,Back office,372,384,372,357,0,605,85.8,0,0,0
+2026-10-19,Meridian Health Admin,Data entry,5125,5631,5029,4906,0,98,91.5,0,0,26
+2026-10-19,Meridian Health Admin,Back office,322,315,314,294,0,1113,85.0,0,0,0
+2026-10-20,Halcyon Mobile,Inbound voice,1506,1372,1455,1189,51,390,85.9,137,120,0
+2026-10-20,Halcyon Mobile,Chat,943,880,916,785,27,536,91.8,103,90,0
+2026-10-20,Brightpath Insurance,Inbound voice,682,636,652,520,30,455,87.0,59,49,0
+2026-10-20,Brightpath Insurance,Back office,400,422,401,395,0,869,88.5,0,0,0
+2026-10-20,Cartella Retail,Chat,1115,1072,1086,956,29,490,83.5,105,89,0
+2026-10-20,Cartella Retail,Back office,356,390,354,333,0,631,86.7,0,0,0
+2026-10-20,Meridian Health Admin,Data entry,5562,5397,5406,5318,0,100,87.9,0,0,28
+2026-10-20,Meridian Health Admin,Back office,320,288,317,304,0,1132,91.4,0,0,0
+2026-10-21,Halcyon Mobile,Inbound voice,1493,1355,1443,1231,50,399,92.0,138,114,0
+2026-10-21,Halcyon Mobile,Chat,963,942,932,844,31,514,88.1,79,69,0
+2026-10-21,Brightpath Insurance,Inbound voice,628,682,603,490,25,484,90.7,60,48,0
+2026-10-21,Brightpath Insurance,Back office,394,406,384,368,0,873,89.6,0,0,0
+2026-10-21,Cartella Retail,Chat,1151,1107,1130,1001,21,501,91.1,128,106,0
+2026-10-21,Cartella Retail,Back office,355,386,344,327,0,591,85.2,0,0,0
+2026-10-21,Meridian Health Admin,Data entry,5001,5062,5087,5062,0,93,91.5,0,0,10
+2026-10-21,Meridian Health Admin,Back office,307,306,297,276,0,1082,86.6,0,0,0
+2026-10-22,Halcyon Mobile,Inbound voice,1401,1455,1350,1137,51,366,91.2,124,104,0
+2026-10-22,Halcyon Mobile,Chat,860,867,834,717,26,549,86.7,85,70,0
+2026-10-22,Brightpath Insurance,Inbound voice,654,661,631,500,23,475,90.9,53,44,0
+2026-10-22,Brightpath Insurance,Back office,434,402,418,403,0,909,87.5,0,0,0
+2026-10-22,Cartella Retail,Chat,1113,1061,1085,933,28,462,84.8,112,88,0
+2026-10-22,Cartella Retail,Back office,381,392,377,365,0,600,83.5,0,0,0
+2026-10-22,Meridian Health Admin,Data entry,5169,5360,5085,5060,0,99,91.7,0,0,25
+2026-10-22,Meridian Health Admin,Back office,278,295,283,263,0,1158,83.6,0,0,0
+2026-10-23,Halcyon Mobile,Inbound voice,1497,1334,1429,1178,68,393,91.8,151,124,0
+2026-10-23,Halcyon Mobile,Chat,971,889,939,847,32,535,89.1,100,83,0
+2026-10-23,Brightpath Insurance,Inbound voice,666,640,639,505,27,464,89.6,57,44,0
+2026-10-23,Brightpath Insurance,Back office,388,412,385,374,0,908,90.4,0,0,0
+2026-10-23,Cartella Retail,Chat,1056,1083,1020,874,36,494,84.0,115,95,0
+2026-10-23,Cartella Retail,Back office,396,395,385,362,0,577,83.3,0,0,0
+2026-10-23,Meridian Health Admin,Data entry,5281,5306,5304,5081,0,94,87.1,0,0,16
+2026-10-23,Meridian Health Admin,Back office,317,287,310,296,0,1144,89.6,0,0,0
+2026-10-24,Halcyon Mobile,Inbound voice,952,990,917,771,35,374,84.3,98,79,0
+2026-10-24,Halcyon Mobile,Chat,697,688,674,611,23,567,88.6,65,54,0
+2026-10-24,Brightpath Insurance,Inbound voice,245,238,234,192,11,453,86.7,20,16,0
+2026-10-24,Brightpath Insurance,Back office,44,42,43,42,0,925,90.3,0,0,0
+2026-10-24,Cartella Retail,Chat,1290,1218,1256,1128,34,463,85.2,111,94,0
+2026-10-24,Cartella Retail,Back office,203,197,204,193,0,583,85.4,0,0,0
+2026-10-24,Meridian Health Admin,Data entry,1069,1051,1038,1033,0,98,91.5,0,0,5
+2026-10-24,Meridian Health Admin,Back office,30,31,31,29,0,1047,91.4,0,0,0
+2026-10-25,Halcyon Mobile,Inbound voice,1052,942,1010,869,42,371,88.4,89,78,0
+2026-10-25,Halcyon Mobile,Chat,726,740,707,617,19,534,85.4,71,59,0
+2026-10-25,Brightpath Insurance,Inbound voice,213,238,203,164,10,483,86.3,20,17,0
+2026-10-25,Brightpath Insurance,Back office,40,41,41,39,0,912,86.8,0,0,0
+2026-10-25,Cartella Retail,Chat,1143,1189,1107,955,36,482,88.9,119,96,0
+2026-10-25,Cartella Retail,Back office,200,199,198,194,0,581,90.2,0,0,0
+2026-10-25,Meridian Health Admin,Data entry,985,1063,1000,984,0,96,90.8,0,0,2
+2026-10-25,Meridian Health Admin,Back office,28,31,28,27,0,1137,86.7,0,0,0
+2026-10-26,Halcyon Mobile,Inbound voice,1536,1417,1490,1255,46,382,86.4,156,132,0
+2026-10-26,Halcyon Mobile,Chat,953,934,939,826,14,546,83.1,95,77,0
+2026-10-26,Brightpath Insurance,Inbound voice,728,643,696,577,32,478,91.2,59,47,0
+2026-10-26,Brightpath Insurance,Back office,412,423,416,400,0,881,86.6,0,0,0
+2026-10-26,Cartella Retail,Chat,1121,1133,1082,946,39,468,89.2,123,104,0
+2026-10-26,Cartella Retail,Back office,418,405,411,389,0,606,83.5,0,0,0
+2026-10-26,Meridian Health Admin,Data entry,4984,5230,4914,4840,0,98,90.1,0,0,31
+2026-10-26,Meridian Health Admin,Back office,292,313,284,263,0,1150,91.0,0,0,0
+2026-10-27,Halcyon Mobile,Inbound voice,1395,1337,1327,1068,68,399,88.1,108,94,0
+2026-10-27,Halcyon Mobile,Chat,873,942,847,750,26,555,86.6,70,56,0
+2026-10-27,Brightpath Insurance,Inbound voice,623,672,593,476,30,454,89.8,51,45,0
+2026-10-27,Brightpath Insurance,Back office,435,420,419,414,0,898,90.5,0,0,0
+2026-10-27,Cartella Retail,Chat,1072,1130,1047,939,25,497,83.3,95,84,0
+2026-10-27,Cartella Retail,Back office,379,375,374,372,0,615,88.9,0,0,0
+2026-10-27,Meridian Health Admin,Data entry,4855,5262,4869,4845,0,91,86.4,0,0,27
+2026-10-27,Meridian Health Admin,Back office,306,307,296,279,0,1046,85.8,0,0,0
+2026-10-28,Halcyon Mobile,Inbound voice,1369,1368,1323,1069,46,380,88.0,127,99,0
+2026-10-28,Halcyon Mobile,Chat,879,863,860,762,19,536,85.6,82,65,0
+2026-10-28,Brightpath Insurance,Inbound voice,692,676,663,556,29,446,86.4,57,46,0
+2026-10-28,Brightpath Insurance,Back office,420,402,414,396,0,903,83.7,0,0,0
+2026-10-28,Cartella Retail,Chat,1056,1072,1028,902,28,466,84.0,95,83,0
+2026-10-28,Cartella Retail,Back office,370,385,363,359,0,592,90.3,0,0,0
+2026-10-28,Meridian Health Admin,Data entry,5499,5447,5385,5187,0,100,86.8,0,0,19
+2026-10-28,Meridian Health Admin,Back office,322,314,323,304,0,1104,88.2,0,0,0
+2026-10-29,Halcyon Mobile,Inbound voice,1342,1383,1291,1096,51,366,88.1,134,112,0
+2026-10-29,Halcyon Mobile,Chat,926,905,904,820,22,555,86.9,83,70,0
+2026-10-29,Brightpath Insurance,Inbound voice,683,669,656,528,27,469,85.2,70,60,0
+2026-10-29,Brightpath Insurance,Back office,439,402,434,429,0,895,87.6,0,0,0
+2026-10-29,Cartella Retail,Chat,1174,1121,1138,993,36,475,91.1,115,97,0
+2026-10-29,Cartella Retail,Back office,355,390,348,341,0,613,83.4,0,0,0
+2026-10-29,Meridian Health Admin,Data entry,5602,5292,5631,5513,0,100,88.9,0,0,12
+2026-10-29,Meridian Health Admin,Back office,288,300,287,274,0,1115,87.0,0,0,0
+2026-10-30,Halcyon Mobile,Inbound voice,1376,1438,1321,1103,55,375,83.2,111,91,0
+2026-10-30,Halcyon Mobile,Chat,966,865,949,860,17,532,87.1,84,70,0
+2026-10-30,Brightpath Insurance,Inbound voice,648,646,624,513,24,452,90.3,53,46,0
+2026-10-30,Brightpath Insurance,Back office,430,427,438,412,0,879,84.6,0,0,0
+2026-10-30,Cartella Retail,Chat,1040,1107,1020,915,20,477,84.7,108,89,0
+2026-10-30,Cartella Retail,Back office,351,384,349,332,0,596,89.3,0,0,0
+2026-10-30,Meridian Health Admin,Data entry,4955,5331,4775,4751,0,91,92.8,0,0,14
+2026-10-30,Meridian Health Admin,Back office,292,299,295,278,0,1109,88.8,0,0,0
+2026-10-31,Halcyon Mobile,Inbound voice,995,991,958,800,37,396,88.6,108,92,0
+2026-10-31,Halcyon Mobile,Chat,697,728,685,586,12,520,85.7,60,51,0
+2026-10-31,Brightpath Insurance,Inbound voice,228,226,219,173,9,446,88.7,24,20,0
+2026-10-31,Brightpath Insurance,Back office,45,42,44,42,0,886,87.1,0,0,0
+2026-10-31,Cartella Retail,Chat,1124,1193,1104,928,20,499,91.7,111,92,0
+2026-10-31,Cartella Retail,Back office,196,188,194,192,0,575,83.3,0,0,0
+2026-10-31,Meridian Health Admin,Data entry,1083,1018,1075,1044,0,92,89.1,0,0,6
+2026-10-31,Meridian Health Admin,Back office,31,30,30,28,0,1139,90.4,0,0,0
+2026-11-01,Halcyon Mobile,Inbound voice,959,1012,916,735,43,384,91.9,77,66,0
+2026-11-01,Halcyon Mobile,Chat,749,705,731,665,18,534,90.4,71,62,0
+2026-11-01,Brightpath Insurance,Inbound voice,238,222,228,189,10,455,89.4,24,19,0
+2026-11-01,Brightpath Insurance,Back office,40,41,39,37,0,890,85.5,0,0,0
+2026-11-01,Cartella Retail,Chat,1218,1189,1193,1053,25,470,90.7,142,120,0
+2026-11-01,Cartella Retail,Back office,178,199,181,179,0,636,90.8,0,0,0
+2026-11-01,Meridian Health Admin,Data entry,978,1078,981,952,0,99,91.9,0,0,5
+2026-11-01,Meridian Health Admin,Back office,30,30,30,28,0,1100,88.7,0,0,0
+2026-11-02,Halcyon Mobile,Inbound voice,1545,1397,1490,1238,55,400,86.3,176,143,0
+2026-11-02,Halcyon Mobile,Chat,861,962,835,746,26,540,89.0,79,62,0
+2026-11-02,Brightpath Insurance,Inbound voice,680,657,657,529,23,451,90.5,61,51,0
+2026-11-02,Brightpath Insurance,Back office,441,436,441,419,0,860,83.9,0,0,0
+2026-11-02,Cartella Retail,Chat,1196,1139,1158,981,38,479,83.0,137,110,0
+2026-11-02,Cartella Retail,Back office,407,381,395,387,0,632,85.5,0,0,0
+2026-11-02,Meridian Health Admin,Data entry,5542,5273,5621,5493,0,92,88.6,0,0,20
+2026-11-02,Meridian Health Admin,Back office,322,304,323,311,0,1045,87.3,0,0,0
+2026-11-03,Halcyon Mobile,Inbound voice,1318,1362,1278,1075,40,390,90.4,153,126,0
+2026-11-03,Halcyon Mobile,Chat,847,861,822,718,25,519,85.8,95,75,0
+2026-11-03,Brightpath Insurance,Inbound voice,678,666,644,507,34,444,87.8,52,44,0
+2026-11-03,Brightpath Insurance,Back office,416,429,403,390,0,896,89.2,0,0,0
+2026-11-03,Cartella Retail,Chat,1163,1055,1128,954,35,487,86.5,134,109,0
+2026-11-03,Cartella Retail,Back office,358,372,356,336,0,610,88.5,0,0,0
+2026-11-03,Meridian Health Admin,Data entry,5432,5299,5429,5402,0,93,89.7,0,0,25
+2026-11-03,Meridian Health Admin,Back office,312,294,316,293,0,1161,87.5,0,0,0
+2026-11-04,Halcyon Mobile,Inbound voice,1313,1400,1260,1053,53,402,91.9,148,117,0
+2026-11-04,Halcyon Mobile,Chat,952,906,925,807,27,558,91.6,103,81,0
+2026-11-04,Brightpath Insurance,Inbound voice,605,635,586,458,19,477,87.6,62,51,0
+2026-11-04,Brightpath Insurance,Back office,414,428,411,384,0,916,85.5,0,0,0
+2026-11-04,Cartella Retail,Chat,1067,1101,1034,881,33,484,86.5,109,94,0
+2026-11-04,Cartella Retail,Back office,391,364,392,385,0,626,83.5,0,0,0
+2026-11-04,Meridian Health Admin,Data entry,4856,5166,4839,4753,0,93,91.7,0,0,28
+2026-11-04,Meridian Health Admin,Back office,282,306,273,264,0,1160,87.7,0,0,0
+2026-11-05,Halcyon Mobile,Inbound voice,1463,1431,1415,1146,48,394,85.4,163,140,0
+2026-11-05,Halcyon Mobile,Chat,832,928,818,709,14,555,88.2,68,56,0
+2026-11-05,Brightpath Insurance,Inbound voice,635,650,611,497,24,450,83.9,63,54,0
+2026-11-05,Brightpath Insurance,Back office,402,420,407,380,0,879,87.2,0,0,0
+2026-11-05,Cartella Retail,Chat,1079,1062,1044,935,35,485,91.2,114,94,0
+2026-11-05,Cartella Retail,Back office,369,377,360,354,0,575,86.4,0,0,0
+2026-11-05,Meridian Health Admin,Data entry,5202,5409,5245,5065,0,101,93.6,0,0,12
+2026-11-05,Meridian Health Admin,Back office,298,293,292,285,0,1112,83.1,0,0,0
+2026-11-06,Halcyon Mobile,Inbound voice,1333,1409,1276,1044,57,380,88.3,127,109,0
+2026-11-06,Halcyon Mobile,Chat,856,936,839,751,17,513,86.7,75,61,0
+2026-11-06,Brightpath Insurance,Inbound voice,685,675,664,556,21,470,90.6,72,57,0
+2026-11-06,Brightpath Insurance,Back office,422,409,407,391,0,954,89.4,0,0,0
+2026-11-06,Cartella Retail,Chat,1028,1146,1002,896,26,493,86.4,119,94,0
+2026-11-06,Cartella Retail,Back office,355,366,342,338,0,607,86.9,0,0,0
+2026-11-06,Meridian Health Admin,Data entry,5586,5063,5468,5308,0,99,91.3,0,0,31
+2026-11-06,Meridian Health Admin,Back office,291,293,283,263,0,1139,88.3,0,0,0
+2026-11-07,Halcyon Mobile,Inbound voice,926,947,891,738,35,383,91.7,79,64,0
+2026-11-07,Halcyon Mobile,Chat,693,693,673,578,20,562,89.3,55,47,0
+2026-11-07,Brightpath Insurance,Inbound voice,221,218,213,169,8,463,89.1,19,17,0
+2026-11-07,Brightpath Insurance,Back office,39,42,39,37,0,880,87.2,0,0,0
+2026-11-07,Cartella Retail,Chat,1269,1166,1229,1033,40,508,84.2,139,114,0
+2026-11-07,Cartella Retail,Back office,194,193,189,184,0,624,83.2,0,0,0
+2026-11-07,Meridian Health Admin,Data entry,968,1082,937,920,0,100,92.5,0,0,3
+2026-11-07,Meridian Health Admin,Back office,28,30,28,26,0,1144,86.6,0,0,0
+2026-11-08,Halcyon Mobile,Inbound voice,906,998,875,709,31,369,85.5,101,79,0
+2026-11-08,Halcyon Mobile,Chat,734,702,717,622,17,546,83.5,65,52,0
+2026-11-08,Brightpath Insurance,Inbound voice,217,236,208,169,9,478,90.2,25,21,0
+2026-11-08,Brightpath Insurance,Back office,41,42,42,40,0,905,86.5,0,0,0
+2026-11-08,Cartella Retail,Chat,1148,1188,1110,947,38,497,83.5,133,111,0
+2026-11-08,Cartella Retail,Back office,198,199,191,190,0,613,85.4,0,0,0
+2026-11-08,Meridian Health Admin,Data entry,1093,1083,1115,1069,0,93,92.6,0,0,7
+2026-11-08,Meridian Health Admin,Back office,29,31,28,27,0,1117,90.3,0,0,0
+2026-11-09,Halcyon Mobile,Inbound voice,1502,1516,1436,1151,66,401,88.1,147,117,0
+2026-11-09,Halcyon Mobile,Chat,1009,972,988,869,21,542,83.8,88,71,0
+2026-11-09,Brightpath Insurance,Inbound voice,679,642,656,548,23,444,89.5,77,67,0
+2026-11-09,Brightpath Insurance,Back office,424,416,430,415,0,932,90.6,0,0,0
+2026-11-09,Cartella Retail,Chat,1210,1197,1169,1008,41,477,83.9,108,86,0
+2026-11-09,Cartella Retail,Back office,374,413,381,376,0,613,84.6,0,0,0
+2026-11-09,Meridian Health Admin,Data entry,5814,5513,5856,5827,0,93,90.3,0,0,17
+2026-11-09,Meridian Health Admin,Back office,302,318,303,283,0,1160,91.5,0,0,0
+2026-11-10,Halcyon Mobile,Inbound voice,1376,1469,1334,1144,42,386,91.3,158,127,0
+2026-11-10,Halcyon Mobile,Chat,909,939,882,757,27,527,91.8,76,66,0
+2026-11-10,Brightpath Insurance,Inbound voice,607,664,578,473,29,460,85.4,52,41,0
+2026-11-10,Brightpath Insurance,Back office,404,404,397,369,0,928,91.7,0,0,0
+2026-11-10,Cartella Retail,Chat,1168,1099,1138,982,30,461,87.3,130,110,0
+2026-11-10,Cartella Retail,Back office,391,367,395,373,0,589,85.9,0,0,0
+2026-11-10,Meridian Health Admin,Data entry,5576,4979,5479,5288,0,98,89.9,0,0,36
+2026-11-10,Meridian Health Admin,Back office,280,303,277,266,0,1049,91.5,0,0,0
+2026-11-11,Halcyon Mobile,Inbound voice,1325,1455,1283,1038,42,370,84.7,138,118,0
+2026-11-11,Halcyon Mobile,Chat,933,879,915,793,18,516,88.1,104,83,0
+2026-11-11,Brightpath Insurance,Inbound voice,636,645,608,485,28,467,84.8,49,39,0
+2026-11-11,Brightpath Insurance,Back office,406,402,397,389,0,894,87.4,0,0,0
+2026-11-11,Cartella Retail,Chat,1128,1055,1107,966,21,503,86.3,108,87,0
+2026-11-11,Cartella Retail,Back office,378,370,364,348,0,620,89.0,0,0,0
+2026-11-11,Meridian Health Admin,Data entry,4855,5119,4944,4882,0,96,90.0,0,0,31
+2026-11-11,Meridian Health Admin,Back office,315,298,319,305,0,1102,90.9,0,0,0
+2026-11-12,Halcyon Mobile,Inbound voice,1395,1341,1333,1139,62,382,91.1,149,126,0
+2026-11-12,Halcyon Mobile,Chat,917,866,900,806,17,571,91.7,101,80,0
+2026-11-12,Brightpath Insurance,Inbound voice,642,682,610,492,32,469,90.5,55,48,0
+2026-11-12,Brightpath Insurance,Back office,448,402,441,420,0,887,85.5,0,0,0
+2026-11-12,Cartella Retail,Chat,1093,1141,1063,943,30,484,86.8,103,82,0
+2026-11-12,Cartella Retail,Back office,385,390,391,389,0,607,83.9,0,0,0
+2026-11-12,Meridian Health Admin,Data entry,5022,5219,4945,4825,0,94,89.4,0,0,25
+2026-11-12,Meridian Health Admin,Back office,278,293,277,259,0,1129,83.3,0,0,0
+2026-11-13,Halcyon Mobile,Inbound voice,1487,1376,1420,1156,67,399,91.1,115,99,0
+2026-11-13,Halcyon Mobile,Chat,872,880,847,745,25,519,90.8,72,63,0
+2026-11-13,Brightpath Insurance,Inbound voice,644,671,619,493,25,470,84.7,55,47,0
+2026-11-13,Brightpath Insurance,Back office,436,431,440,432,0,906,84.4,0,0,0
+2026-11-13,Cartella Retail,Chat,1067,1101,1033,876,34,502,83.3,91,79,0
+2026-11-13,Cartella Retail,Back office,400,370,406,393,0,617,85.5,0,0,0
+2026-11-13,Meridian Health Admin,Data entry,5469,5203,5291,5255,0,91,88.4,0,0,26
+2026-11-13,Meridian Health Admin,Back office,285,311,280,269,0,1065,91.1,0,0,0
+2026-11-14,Halcyon Mobile,Inbound voice,1019,999,981,802,38,368,88.2,116,100,0
+2026-11-14,Halcyon Mobile,Chat,737,733,720,624,17,514,90.0,80,62,0
+2026-11-14,Brightpath Insurance,Inbound voice,242,231,235,192,7,450,90.2,22,19,0
+2026-11-14,Brightpath Insurance,Back office,43,42,42,40,0,880,87.2,0,0,0
+2026-11-14,Cartella Retail,Chat,1244,1249,1223,1056,21,483,89.0,139,114,0
+2026-11-14,Cartella Retail,Back office,194,192,187,179,0,574,91.9,0,0,0
+2026-11-14,Meridian Health Admin,Data entry,1063,1078,1066,1035,0,100,87.7,0,0,3
+2026-11-14,Meridian Health Admin,Back office,31,31,31,30,0,1118,88.9,0,0,0
+2026-11-15,Halcyon Mobile,Inbound voice,1008,1002,958,804,50,372,86.8,92,72,0
+2026-11-15,Halcyon Mobile,Chat,744,725,722,622,22,526,87.8,80,70,0
+2026-11-15,Brightpath Insurance,Inbound voice,234,228,223,185,11,481,84.6,19,15,0
+2026-11-15,Brightpath Insurance,Back office,40,43,39,38,0,922,86.0,0,0,0
+2026-11-15,Cartella Retail,Chat,1130,1192,1106,978,24,498,86.0,100,81,0
+2026-11-15,Cartella Retail,Back office,201,189,200,198,0,632,83.6,0,0,0
+2026-11-15,Meridian Health Admin,Data entry,1105,1040,1086,1081,0,93,85.5,0,0,7
+2026-11-15,Meridian Health Admin,Back office,28,29,28,27,0,1155,87.1,0,0,0
+2026-11-16,Halcyon Mobile,Inbound voice,1413,1487,1357,1149,56,387,84.6,143,112,0
+2026-11-16,Halcyon Mobile,Chat,902,960,875,753,27,542,89.9,73,61,0
+2026-11-16,Brightpath Insurance,Inbound voice,690,669,664,556,26,439,84.8,63,49,0
+2026-11-16,Brightpath Insurance,Back office,424,451,424,399,0,917,85.2,0,0,0
+2026-11-16,Cartella Retail,Chat,1179,1126,1152,977,27,487,84.5,130,105,0
+2026-11-16,Cartella Retail,Back office,382,404,374,365,0,629,92.0,0,0,0
+2026-11-16,Meridian Health Admin,Data entry,5272,5625,5121,5001,0,100,93.3,0,0,21
+2026-11-16,Meridian Health Admin,Back office,298,319,299,279,0,1116,84.5,0,0,0
+2026-11-17,Halcyon Mobile,Inbound voice,1370,1421,1305,1047,65,372,87.8,107,94,0
+2026-11-17,Halcyon Mobile,Chat,923,914,896,763,27,538,86.4,91,75,0
+2026-11-17,Brightpath Insurance,Inbound voice,614,663,592,484,22,470,89.0,54,45,0
+2026-11-17,Brightpath Insurance,Back office,396,434,397,372,0,867,84.0,0,0,0
+2026-11-17,Cartella Retail,Chat,1031,1067,1010,861,21,484,84.8,109,88,0
+2026-11-17,Cartella Retail,Back office,352,380,358,341,0,592,83.0,0,0,0
+2026-11-17,Meridian Health Admin,Data entry,5343,5412,5344,5317,0,92,85.8,0,0,24
+2026-11-17,Meridian Health Admin,Back office,311,288,303,285,0,1165,85.7,0,0,0
+2026-11-18,Halcyon Mobile,Inbound voice,1392,1344,1349,1093,43,373,90.2,125,107,0
+2026-11-18,Halcyon Mobile,Chat,842,923,815,695,27,552,84.5,77,63,0
+2026-11-18,Brightpath Insurance,Inbound voice,663,675,632,496,31,446,86.6,75,61,0
+2026-11-18,Brightpath Insurance,Back office,412,435,412,403,0,934,84.0,0,0,0
+2026-11-18,Cartella Retail,Chat,1135,1051,1114,999,21,478,88.3,125,106,0
+2026-11-18,Cartella Retail,Back office,361,375,347,334,0,615,90.5,0,0,0
+2026-11-18,Meridian Health Admin,Data entry,5594,5008,5408,5381,0,95,85.4,0,0,18
+2026-11-18,Meridian Health Admin,Back office,291,306,293,283,0,1115,88.1,0,0,0
+2026-11-19,Halcyon Mobile,Inbound voice,1507,1424,1446,1186,61,390,83.9,154,124,0
+2026-11-19,Halcyon Mobile,Chat,878,916,850,742,28,546,91.9,70,59,0
+2026-11-19,Brightpath Insurance,Inbound voice,614,673,585,486,29,441,87.4,52,46,0
+2026-11-19,Brightpath Insurance,Back office,390,408,384,372,0,878,87.1,0,0,0
+2026-11-19,Cartella Retail,Chat,1153,1094,1125,1003,28,462,87.5,119,94,0
+2026-11-19,Cartella Retail,Back office,375,382,362,340,0,610,88.6,0,0,0
+2026-11-19,Meridian Health Admin,Data entry,5037,5204,5038,4874,0,100,88.3,0,0,11
+2026-11-19,Meridian Health Admin,Back office,287,299,286,274,0,1102,88.9,0,0,0
+2026-11-20,Halcyon Mobile,Inbound voice,1448,1346,1398,1182,50,375,90.5,166,134,0
+2026-11-20,Halcyon Mobile,Chat,903,918,886,756,17,521,89.5,96,76,0
+2026-11-20,Brightpath Insurance,Inbound voice,662,630,637,532,25,460,90.0,69,55,0
+2026-11-20,Brightpath Insurance,Back office,414,438,412,404,0,931,87.1,0,0,0
+2026-11-20,Cartella Retail,Chat,1128,1150,1100,933,28,484,83.4,129,111,0
+2026-11-20,Cartella Retail,Back office,379,380,368,366,0,608,89.6,0,0,0
+2026-11-20,Meridian Health Admin,Data entry,4891,5141,4954,4910,0,96,88.5,0,0,34
+2026-11-20,Meridian Health Admin,Back office,320,308,326,307,0,1162,87.1,0,0,0
+2026-11-21,Halcyon Mobile,Inbound voice,923,971,881,742,42,373,89.3,101,86,0
+2026-11-21,Halcyon Mobile,Chat,770,730,749,646,21,530,86.1,80,70,0
+2026-11-21,Brightpath Insurance,Inbound voice,233,238,223,181,10,453,84.0,21,17,0
+2026-11-21,Brightpath Insurance,Back office,42,43,42,40,0,938,85.6,0,0,0
+2026-11-21,Cartella Retail,Chat,1277,1247,1257,1095,20,464,89.0,111,95,0
+2026-11-21,Cartella Retail,Back office,180,186,182,174,0,616,85.7,0,0,0
+2026-11-21,Meridian Health Admin,Data entry,1082,991,1045,1040,0,99,91.7,0,0,7
+2026-11-21,Meridian Health Admin,Back office,31,30,31,29,0,1142,85.6,0,0,0
+2026-11-22,Halcyon Mobile,Inbound voice,1006,1022,957,788,49,402,85.8,98,77,0
+2026-11-22,Halcyon Mobile,Chat,691,729,669,600,22,562,91.2,72,61,0
+2026-11-22,Brightpath Insurance,Inbound voice,237,229,226,184,11,486,85.6,20,17,0
+2026-11-22,Brightpath Insurance,Back office,40,41,39,37,0,897,88.0,0,0,0
+2026-11-22,Cartella Retail,Chat,1138,1220,1113,952,25,493,84.4,96,78,0
+2026-11-22,Cartella Retail,Back office,176,198,176,172,0,602,88.2,0,0,0
+2026-11-22,Meridian Health Admin,Data entry,1016,1070,989,963,0,92,85.6,0,0,4
+2026-11-22,Meridian Health Admin,Back office,30,30,29,27,0,1071,86.0,0,0,0
+2026-11-23,Halcyon Mobile,Inbound voice,1424,1415,1366,1154,58,403,90.4,163,127,0
+2026-11-23,Halcyon Mobile,Chat,961,931,935,845,26,550,91.6,100,81,0
+2026-11-23,Brightpath Insurance,Inbound voice,721,706,692,556,29,451,91.2,78,64,0
+2026-11-23,Brightpath Insurance,Back office,458,434,464,398,0,874,87.6,0,0,0
+2026-11-23,Cartella Retail,Chat,1226,1106,1194,1071,32,456,83.6,128,110,0
+2026-11-23,Cartella Retail,Back office,418,392,415,393,0,616,91.8,0,0,0
+2026-11-23,Meridian Health Admin,Data entry,5646,5487,5673,5645,0,92,89.1,0,0,21
+2026-11-23,Meridian Health Admin,Back office,291,298,289,281,0,1115,85.0,0,0,0
+2026-11-24,Halcyon Mobile,Inbound voice,1952,1384,1642,883,310,391,85.1,166,115,0
+2026-11-24,Halcyon Mobile,Chat,1330,923,1132,662,198,559,87.4,95,67,0
+2026-11-24,Brightpath Insurance,Inbound voice,629,623,605,500,24,457,88.9,60,50,0
+2026-11-24,Brightpath Insurance,Back office,396,415,393,353,0,950,84.3,0,0,0
+2026-11-24,Cartella Retail,Chat,1131,1146,1098,975,33,476,91.5,112,94,0
+2026-11-24,Cartella Retail,Back office,357,361,354,345,0,633,85.7,0,0,0
+2026-11-24,Meridian Health Admin,Data entry,5407,5410,5325,5195,0,97,89.6,0,0,15
+2026-11-24,Meridian Health Admin,Back office,287,310,279,261,0,1142,90.7,0,0,0
+2026-11-25,Halcyon Mobile,Inbound voice,2144,1461,1803,1009,341,415,81.6,149,95,0
+2026-11-25,Halcyon Mobile,Chat,1352,899,1166,664,186,596,79.9,122,88,0
+2026-11-25,Brightpath Insurance,Inbound voice,631,647,608,497,23,467,88.1,58,47,0
+2026-11-25,Brightpath Insurance,Back office,415,399,404,348,0,928,86.9,0,0,0
+2026-11-25,Cartella Retail,Chat,1160,1060,1122,992,38,480,86.2,103,86,0
+2026-11-25,Cartella Retail,Back office,360,384,364,361,0,579,87.8,0,0,0
+2026-11-25,Meridian Health Admin,Data entry,5003,5401,4826,4631,0,90,89.6,0,0,10
+2026-11-25,Meridian Health Admin,Back office,304,297,308,296,0,1112,87.9,0,0,0
+2026-11-26,Halcyon Mobile,Inbound voice,2192,1396,1847,1009,345,400,85.9,202,133,0
+2026-11-26,Halcyon Mobile,Chat,1298,901,1110,637,188,597,86.6,125,86,0
+2026-11-26,Brightpath Insurance,Inbound voice,615,651,594,479,21,485,88.9,71,61,0
+2026-11-26,Brightpath Insurance,Back office,419,414,414,354,0,861,86.3,0,0,0
+2026-11-26,Cartella Retail,Chat,1020,1068,997,892,23,481,87.1,82,72,0
+2026-11-26,Cartella Retail,Back office,369,388,373,362,0,625,85.4,0,0,0
+2026-11-26,Meridian Health Admin,Data entry,5237,5030,5142,5112,0,97,92.5,0,0,24
+2026-11-26,Meridian Health Admin,Back office,294,312,288,275,0,1150,87.4,0,0,0
+2026-11-27,Halcyon Mobile,Inbound voice,1396,1415,1350,1121,46,368,83.7,143,115,0
+2026-11-27,Halcyon Mobile,Chat,855,888,840,750,15,527,90.3,91,75,0
+2026-11-27,Brightpath Insurance,Inbound voice,648,631,618,488,30,438,83.4,64,51,0
+2026-11-27,Brightpath Insurance,Back office,429,401,413,360,0,881,84.6,0,0,0
+2026-11-27,Cartella Retail,Chat,1594,1444,1569,1261,25,494,89.0,143,113,0
+2026-11-27,Cartella Retail,Back office,509,518,494,490,0,625,88.4,0,0,0
+2026-11-27,Meridian Health Admin,Data entry,5445,5367,5443,5257,0,93,91.5,0,0,20
+2026-11-27,Meridian Health Admin,Back office,298,303,293,275,0,1058,84.8,0,0,0
+2026-11-28,Halcyon Mobile,Inbound voice,1036,980,1002,827,34,365,87.3,105,82,0
+2026-11-28,Halcyon Mobile,Chat,753,720,734,629,19,521,88.4,83,72,0
+2026-11-28,Brightpath Insurance,Inbound voice,238,231,229,186,9,439,87.8,20,17,0
+2026-11-28,Brightpath Insurance,Back office,44,42,44,42,0,930,89.3,0,0,0
+2026-11-28,Cartella Retail,Chat,1528,1515,1498,1196,30,501,85.5,172,141,0
+2026-11-28,Cartella Retail,Back office,244,252,243,240,0,578,83.1,0,0,0
+2026-11-28,Meridian Health Admin,Data entry,1066,1060,1047,1020,0,92,90.9,0,0,3
+2026-11-28,Meridian Health Admin,Back office,32,30,31,29,0,1127,89.8,0,0,0
+2026-11-29,Halcyon Mobile,Inbound voice,966,1008,930,771,36,384,85.3,86,70,0
+2026-11-29,Halcyon Mobile,Chat,744,737,723,652,21,557,87.0,78,62,0
+2026-11-29,Brightpath Insurance,Inbound voice,217,225,208,166,9,472,89.4,18,16,0
+2026-11-29,Brightpath Insurance,Back office,39,40,40,38,0,898,83.6,0,0,0
+2026-11-29,Cartella Retail,Chat,1561,1507,1526,1178,35,508,88.5,154,131,0
+2026-11-29,Cartella Retail,Back office,261,258,261,258,0,599,84.8,0,0,0
+2026-11-29,Meridian Health Admin,Data entry,1066,1072,1026,997,0,97,89.6,0,0,3
+2026-11-29,Meridian Health Admin,Back office,28,29,27,25,0,1064,92.0,0,0,0
+2026-11-30,Halcyon Mobile,Inbound voice,1521,1435,1458,1201,63,383,89.6,121,95,0
+2026-11-30,Halcyon Mobile,Chat,904,967,884,800,20,570,85.5,92,74,0
+2026-11-30,Brightpath Insurance,Inbound voice,722,681,694,552,28,442,83.7,64,56,0
+2026-11-30,Brightpath Insurance,Back office,458,457,462,404,0,912,89.2,0,0,0
+2026-11-30,Cartella Retail,Chat,1660,1497,1610,1314,50,507,87.1,158,133,0
+2026-11-30,Cartella Retail,Back office,493,494,492,464,0,636,89.1,0,0,0
+2026-11-30,Meridian Health Admin,Data entry,5174,5308,5127,5101,0,90,92.5,0,0,17
+2026-11-30,Meridian Health Admin,Back office,292,317,282,275,0,1158,87.3,0,0,0
+2026-12-01,Halcyon Mobile,Inbound voice,1367,1455,1300,1061,67,390,91.2,130,104,0
+2026-12-01,Halcyon Mobile,Chat,934,934,916,790,18,528,88.6,79,62,0
+2026-12-01,Brightpath Insurance,Inbound voice,694,661,665,545,29,476,87.9,54,45,0
+2026-12-01,Brightpath Insurance,Back office,428,420,434,381,0,941,87.4,0,0,0
+2026-12-01,Cartella Retail,Chat,1185,1146,1162,996,23,486,83.5,130,108,0
+2026-12-01,Cartella Retail,Back office,382,380,382,368,0,582,91.8,0,0,0
+2026-12-01,Meridian Health Admin,Data entry,5365,5179,5154,5128,0,92,90.2,0,0,19
+2026-12-01,Meridian Health Admin,Back office,305,293,297,285,0,1102,88.5,0,0,0
+2026-12-02,Halcyon Mobile,Inbound voice,1370,1400,1310,1065,60,377,90.7,119,95,0
+2026-12-02,Halcyon Mobile,Chat,847,907,833,719,14,529,85.1,81,66,0
+2026-12-02,Brightpath Insurance,Inbound voice,613,680,585,462,28,446,87.5,70,61,0
+2026-12-02,Brightpath Insurance,Back office,421,429,412,354,0,911,88.1,0,0,0
+2026-12-02,Cartella Retail,Chat,1082,1121,1048,884,34,481,88.7,103,84,0
+2026-12-02,Cartella Retail,Back office,372,382,363,361,0,571,84.1,0,0,0
+2026-12-02,Meridian Health Admin,Data entry,5506,5441,5476,5295,0,97,86.6,0,0,32
+2026-12-02,Meridian Health Admin,Back office,293,305,294,281,0,1153,86.4,0,0,0
+2026-12-03,Halcyon Mobile,Inbound voice,1352,1418,1307,1057,45,395,86.0,138,116,0
+2026-12-03,Halcyon Mobile,Chat,950,861,931,800,19,532,85.6,84,71,0
+2026-12-03,Brightpath Insurance,Inbound voice,626,646,603,502,23,467,91.7,58,46,0
+2026-12-03,Brightpath Insurance,Back office,388,430,394,334,0,924,83.7,0,0,0
+2026-12-03,Cartella Retail,Chat,1041,1056,1007,850,34,485,83.2,97,83,0
+2026-12-03,Cartella Retail,Back office,355,371,355,337,0,628,85.8,0,0,0
+2026-12-03,Meridian Health Admin,Data entry,4990,5088,4830,4794,0,99,85.3,0,0,26
+2026-12-03,Meridian Health Admin,Back office,317,295,323,308,0,1110,85.5,0,0,0
+2026-12-04,Halcyon Mobile,Inbound voice,1388,1466,1341,1129,47,386,88.7,141,118,0
+2026-12-04,Halcyon Mobile,Chat,903,913,883,767,20,545,90.2,86,70,0
+2026-12-04,Brightpath Insurance,Inbound voice,625,637,596,465,29,480,86.1,59,46,0
+2026-12-04,Brightpath Insurance,Back office,448,439,430,358,0,898,85.6,0,0,0
+2026-12-04,Cartella Retail,Chat,1053,1046,1029,887,24,486,86.6,89,76,0
+2026-12-04,Cartella Retail,Back office,373,375,368,352,0,586,89.9,0,0,0
+2026-12-04,Meridian Health Admin,Data entry,5541,5360,5414,5387,0,98,92.3,0,0,22
+2026-12-04,Meridian Health Admin,Back office,317,290,316,298,0,1120,85.4,0,0,0
+2026-12-05,Halcyon Mobile,Inbound voice,999,949,968,776,31,383,84.7,81,65,0
+2026-12-05,Halcyon Mobile,Chat,745,736,732,632,13,542,86.1,68,58,0
+2026-12-05,Brightpath Insurance,Inbound voice,246,227,237,196,9,480,91.6,19,16,0
+2026-12-05,Brightpath Insurance,Back office,39,42,39,37,0,936,90.5,0,0,0
+2026-12-05,Cartella Retail,Chat,1137,1242,1102,942,35,479,89.6,90,74,0
+2026-12-05,Cartella Retail,Back office,198,190,196,195,0,615,85.8,0,0,0
+2026-12-05,Meridian Health Admin,Data entry,1011,1053,1027,983,0,96,87.3,0,0,5
+2026-12-05,Meridian Health Admin,Back office,29,31,28,27,0,1059,88.7,0,0,0
+2026-12-06,Halcyon Mobile,Inbound voice,952,947,921,752,31,394,83.1,75,64,0
+2026-12-06,Halcyon Mobile,Chat,717,727,705,615,12,522,83.8,74,65,0
+2026-12-06,Brightpath Insurance,Inbound voice,246,230,235,184,11,472,90.1,20,16,0
+2026-12-06,Brightpath Insurance,Back office,45,43,45,44,0,898,84.7,0,0,0
+2026-12-06,Cartella Retail,Chat,1247,1193,1206,1023,41,482,86.9,111,94,0
+2026-12-06,Cartella Retail,Back office,181,184,182,175,0,588,90.5,0,0,0
+2026-12-06,Meridian Health Admin,Data entry,1109,1046,1075,1031,0,93,87.4,0,0,4
+2026-12-06,Meridian Health Admin,Back office,28,30,27,26,0,1047,90.7,0,0,0
+2026-12-07,Halcyon Mobile,Inbound voice,1520,1418,1454,1226,66,384,86.5,147,122,0
+2026-12-07,Halcyon Mobile,Chat,944,947,918,798,26,520,87.7,76,66,0
+2026-12-07,Brightpath Insurance,Inbound voice,636,701,611,484,25,442,88.1,69,58,0
+2026-12-07,Brightpath Insurance,Back office,439,446,431,347,0,915,83.6,0,0,0
+2026-12-07,Cartella Retail,Chat,1223,1111,1183,1029,40,460,90.2,98,82,0
+2026-12-07,Cartella Retail,Back office,423,392,424,408,0,624,85.4,0,0,0
+2026-12-07,Meridian Health Admin,Data entry,5011,5176,5095,4959,0,100,85.9,0,0,29
+2026-12-07,Meridian Health Admin,Back office,314,302,306,293,0,1121,84.6,0,0,0
+2026-12-08,Halcyon Mobile,Inbound voice,1456,1388,1394,1124,62,376,87.1,149,129,0
+2026-12-08,Halcyon Mobile,Chat,852,871,833,728,19,522,92.0,81,66,0
+2026-12-08,Brightpath Insurance,Inbound voice,631,682,607,485,24,476,86.9,66,55,0
+2026-12-08,Brightpath Insurance,Back office,424,408,431,358,0,880,91.7,0,0,0
+2026-12-08,Cartella Retail,Chat,1091,1089,1053,930,38,487,87.7,126,102,0
+2026-12-08,Cartella Retail,Back office,368,369,354,351,0,624,89.2,0,0,0
+2026-12-08,Meridian Health Admin,Data entry,5014,5228,5092,5033,0,92,85.3,0,0,19
+2026-12-08,Meridian Health Admin,Back office,283,296,276,265,0,1143,83.8,0,0,0
+2026-12-09,Halcyon Mobile,Inbound voice,1378,1459,1317,1112,61,394,84.6,149,126,0
+2026-12-09,Halcyon Mobile,Chat,911,937,892,790,19,556,88.2,74,58,0
+2026-12-09,Brightpath Insurance,Inbound voice,678,640,652,541,26,481,90.8,58,49,0
+2026-12-09,Brightpath Insurance,Back office,427,399,420,347,0,885,83.4,0,0,0
+2026-12-09,Cartella Retail,Chat,1107,1061,1086,945,21,459,89.6,104,86,0
+2026-12-09,Cartella Retail,Back office,386,380,377,359,0,596,84.2,0,0,0
+2026-12-09,Meridian Health Admin,Data entry,4853,5237,4775,4574,0,91,89.5,0,0,28
+2026-12-09,Meridian Health Admin,Back office,282,289,279,267,0,1124,84.8,0,0,0
+2026-12-10,Halcyon Mobile,Inbound voice,1426,1433,1381,1125,45,393,85.9,162,128,0
+2026-12-10,Halcyon Mobile,Chat,925,893,905,788,20,548,83.2,83,73,0
+2026-12-10,Brightpath Insurance,Inbound voice,662,682,640,516,22,439,90.4,56,46,0
+2026-12-10,Brightpath Insurance,Back office,437,435,421,329,0,949,91.3,0,0,0
+2026-12-10,Cartella Retail,Chat,1165,1135,1131,951,34,462,87.1,92,74,0
+2026-12-10,Cartella Retail,Back office,382,369,373,362,0,602,89.6,0,0,0
+2026-12-10,Meridian Health Admin,Data entry,4902,5303,4877,4663,0,97,85.4,0,0,14
+2026-12-10,Meridian Health Admin,Back office,290,309,279,268,0,1124,83.1,0,0,0
+2026-12-11,Halcyon Mobile,Inbound voice,1375,1368,1316,1120,59,397,83.2,151,128,0
+2026-12-11,Halcyon Mobile,Chat,861,889,846,769,15,532,90.8,86,69,0
+2026-12-11,Brightpath Insurance,Inbound voice,650,647,630,526,20,450,87.8,59,48,0
+2026-12-11,Brightpath Insurance,Back office,397,414,396,313,0,878,91.8,0,0,0
+2026-12-11,Cartella Retail,Chat,1100,1134,1064,934,36,503,90.3,86,72,0
+2026-12-11,Cartella Retail,Back office,367,367,367,365,0,576,86.4,0,0,0
+2026-12-11,Meridian Health Admin,Data entry,5583,5258,5436,5395,0,93,86.4,0,0,37
+2026-12-11,Meridian Health Admin,Back office,320,295,311,298,0,1062,87.9,0,0,0

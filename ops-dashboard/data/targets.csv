@@ -1,0 +1,9 @@
+account,lob,sl_target,aht_target,qa_target,csat_target,accuracy_target
+Halcyon Mobile,Inbound voice,80,380,85,82,
+Halcyon Mobile,Chat,85,540,85,80,
+Brightpath Insurance,Inbound voice,80,460,85,82,
+Brightpath Insurance,Back office,95,900,88,,
+Cartella Retail,Chat,85,480,85,80,
+Cartella Retail,Back office,95,600,88,,
+Meridian Health Admin,Data entry,98,95,90,,99.5
+Meridian Health Admin,Back office,95,1100,88,,

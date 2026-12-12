@@ -1,0 +1,49 @@
+month,account,headcount,hires,exits,scheduled_hours,absent_hours,shrinkage_hours
+2025-12,Halcyon Mobile,128,5,4,21094,771,6180
+2026-01,Halcyon Mobile,129,6,5,21386,1245,5952
+2026-02,Halcyon Mobile,130,6,5,21756,1220,6857
+2026-03,Halcyon Mobile,131,4,4,21384,988,6354
+2026-04,Halcyon Mobile,131,5,4,21942,1065,6409
+2026-05,Halcyon Mobile,132,5,6,22099,831,6485
+2026-06,Halcyon Mobile,131,3,3,21445,847,6053
+2026-07,Halcyon Mobile,131,6,5,21661,1031,6807
+2026-08,Halcyon Mobile,132,6,5,21856,985,6660
+2026-09,Halcyon Mobile,133,5,5,22041,1074,6701
+2026-10,Halcyon Mobile,133,3,3,21867,1320,6099
+2026-11,Halcyon Mobile,133,3,3,21796,878,6811
+2025-12,Brightpath Insurance,74,3,2,12273,592,3586
+2026-01,Brightpath Insurance,75,3,3,12392,796,3743
+2026-02,Brightpath Insurance,75,4,3,12573,499,4127
+2026-03,Brightpath Insurance,76,2,2,12756,735,4205
+2026-04,Brightpath Insurance,76,3,3,12428,614,3385
+2026-05,Brightpath Insurance,76,3,3,12522,561,3838
+2026-06,Brightpath Insurance,76,3,3,12417,751,3857
+2026-07,Brightpath Insurance,76,2,2,12581,461,3900
+2026-08,Brightpath Insurance,76,2,2,12517,554,3714
+2026-09,Brightpath Insurance,76,3,3,12554,501,3938
+2026-10,Brightpath Insurance,76,7,6,12440,549,4097
+2026-11,Brightpath Insurance,77,6,6,12550,680,3594
+2025-12,Cartella Retail,86,4,4,14375,628,4304
+2026-01,Cartella Retail,86,4,3,14112,829,3941
+2026-02,Cartella Retail,87,2,2,14304,578,4640
+2026-03,Cartella Retail,87,4,3,14440,662,4315
+2026-04,Cartella Retail,88,5,4,14506,827,3932
+2026-05,Cartella Retail,89,3,3,14664,537,4277
+2026-06,Cartella Retail,89,2,2,14538,593,4473
+2026-07,Cartella Retail,89,2,2,14882,878,4261
+2026-08,Cartella Retail,89,3,3,14565,633,4613
+2026-09,Cartella Retail,89,8,2,14876,876,4515
+2026-10,Cartella Retail,95,11,4,15865,754,5156
+2026-11,Cartella Retail,102,3,3,16693,806,5496
+2025-12,Meridian Health Admin,92,4,3,15047,585,4689
+2026-01,Meridian Health Admin,93,4,4,15513,595,4206
+2026-02,Meridian Health Admin,93,2,2,15433,757,5008
+2026-03,Meridian Health Admin,93,2,2,15437,812,4353
+2026-04,Meridian Health Admin,93,4,4,15427,703,4957
+2026-05,Meridian Health Admin,93,2,2,15513,789,4855
+2026-06,Meridian Health Admin,93,2,2,15588,976,5005
+2026-07,Meridian Health Admin,93,3,3,15547,1002,4593
+2026-08,Meridian Health Admin,93,3,3,15399,768,4492
+2026-09,Meridian Health Admin,93,3,3,15369,877,4783
+2026-10,Meridian Health Admin,93,4,4,15557,962,4949
+2026-11,Meridian Health Admin,93,3,3,15341,777,4765

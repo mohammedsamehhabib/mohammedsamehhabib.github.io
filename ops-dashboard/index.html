@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPO operations control room</title>
+<meta name="description" content="Multi-account BPO operations dashboard on synthetic data: service level, intraday staffing, backlog, people, quality and finance, with a ranked priority list and an SLA heatmap.">
+<meta name="theme-color" content="#0d1726">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600&family=Big+Shoulders+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--color-bg:light-dark(#f3f6fa,#0d1726);--color-panel:light-dark(#ffffff,#132239);
+--color-fg:light-dark(#0f1b2b,#e6edf5);--color-fg-muted:light-dark(#53657b,#93a7be);--color-border-line:light-dark(#d5dde8,#243a58);
+--color-ok:light-dark(#1d8a66,#4cc9a0);--color-warn:light-dark(#a86800,#f5b544);--color-bad:light-dark(#c2453a,#f0705f);
+--font-anthropic-sans:"Alexandria",system-ui,sans-serif;--font-anthropic-serif:"Big Shoulders Display","Alexandria",sans-serif;
+--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:24px;--cds-font-weight-medium:500;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-md:12px;
+--cds-chart-muted:light-dark(#9fb0c4,#3b5577);--cds-chart-status-critical:var(--color-bad);--cds-chart-grid:light-dark(#e6ebf2,#1d3150);
+--cds-chart-axis:light-dark(#8a9bb0,#5d7392);--cds-chart-reference:var(--color-fg-muted);--cds-text-secondary:var(--color-fg-muted);
+--cds-surface-popover:var(--color-panel);--cds-border:var(--color-border-line);--cds-shadow-popover:0 10px 28px rgb(0 0 0 / .28);
+--cds-dur-slow:240ms;--cds-ease-out:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(16px,3vw,36px);background:var(--color-bg);color:var(--color-fg);font:15px/1.5 var(--font-anthropic-sans);overflow-x:clip}
+.dash-select{font:inherit;font-size:14px;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:10px;padding:8px 12px;min-height:40px}
+.dash-select:focus-visible{outline:2px solid var(--ops-indigo,#6366f1);outline-offset:2px}
+.dash-skeleton{opacity:.55}
+.ops-crumb{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ops-back{font-size:13px;color:var(--color-fg-muted);text-decoration:none;padding:4px 12px;border:1px solid var(--color-border-line);border-radius:999px}
+.ops-back::before{content:"\2190  "}
+[dir=rtl] .ops-back::before{content:"\2192  "}
+.ops-back:hover{color:var(--color-fg)}
+.ops-back:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+
+
+.ops { --ops-r: 20px; --ops-indigo: #6366f1; --ops-violet: #8b5cf6; --ops-pink: #ec4899; --ops-grad: linear-gradient(135deg, var(--ops-indigo), var(--ops-violet) 55%, var(--ops-pink)); --ops-shadow: 0 1px 2px rgb(15 23 42 / 0.05), 0 12px 32px -18px rgb(15 23 42 / 0.25); --ops-shadow-hi: 0 2px 6px rgb(15 23 42 / 0.06), 0 24px 48px -20px rgb(79 70 229 / 0.4); --ops-tint: color-mix(in srgb, var(--color-fg) 5%, transparent); --ops-line: color-mix(in srgb, var(--color-fg) 10%, transparent); position: relative; display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 28px; align-items: start; font-family: var(--font-anthropic-sans); color: var(--color-fg); -webkit-font-smoothing: antialiased; }
+.ops::before { content: ""; position: absolute; inset: -32px -32px auto; height: 460px; pointer-events: none; background: radial-gradient(620px 300px at 18% 0%, color-mix(in srgb, var(--ops-indigo) 13%, transparent), transparent 70%), radial-gradient(520px 260px at 92% 6%, color-mix(in srgb, var(--ops-pink) 9%, transparent), transparent 70%); }
+.ops > * { position: relative; }
+
+/* sidebar */
+.ops-side { position: sticky; top: 12px; z-index: 5; display: flex; flex-direction: column; gap: 14px; padding: 16px 12px; border-radius: var(--ops-r); background: color-mix(in srgb, var(--color-panel) 84%, transparent); -webkit-backdrop-filter: saturate(180%) blur(18px); backdrop-filter: saturate(180%) blur(18px); border: 1px solid var(--ops-line); box-shadow: var(--ops-shadow); }
+.ops-brand { display: flex; align-items: center; gap: 10px; padding: 2px 6px 6px; }
+.ops-logo { width: 36px; height: 36px; flex: none; border-radius: 11px; background: var(--ops-grad); display: grid; place-items: center; color: #fff; box-shadow: 0 8px 18px -8px var(--ops-violet); }
+.ops-logo svg { width: 19px; height: 19px; }
+.ops-brand-name { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); line-height: 1.2; letter-spacing: -0.01em; }
+.ops-brand-sub { font-size: 12px; color: var(--color-fg-muted); }
+.ops-nav { display: flex; flex-direction: column; gap: 2px; }
+.ops-nav-h { font-size: 11px; font-weight: var(--cds-font-weight-medium); letter-spacing: 0.09em; text-transform: uppercase; color: var(--color-fg-muted); padding: 6px 10px; }
+.ops-tab { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; appearance: none; border: 0; background: none; border-radius: 10px; padding: 8px 10px; color: var(--color-fg-muted); font: inherit; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); text-align: left; cursor: pointer; white-space: nowrap; }
+.ops-tab svg { width: 17px; height: 17px; flex: none; }
+.ops-tab:hover { background: var(--ops-tint); color: var(--color-fg); }
+.ops-tab-on, .ops-tab-on:hover { color: var(--color-fg); background: color-mix(in srgb, var(--ops-indigo) 14%, transparent); }
+.ops-tab-on svg { color: var(--ops-indigo); }
+.ops-tab-on::before { content: ""; position: absolute; left: -12px; top: 8px; bottom: 8px; width: 3px; border-radius: 0 3px 3px 0; background: var(--ops-grad); }
+.ops-tab:focus-visible, .ops-btn:focus-visible, .ops-hchip:focus-visible { outline: 2px solid var(--ops-indigo); outline-offset: 2px; }
+.ops-badge { margin-left: auto; min-width: 22px; padding: 1px 7px; border-radius: 999px; background: var(--color-bad); color: #fff; font-size: 11px; line-height: 18px; text-align: center; font-variant-numeric: tabular-nums; }
+.ops-side-foot { margin: 0; padding: 8px 10px 0; border-top: 1px solid var(--ops-line); font-size: 12px; line-height: 1.5; color: var(--color-fg-muted); }
+
+/* main column */
+.ops-main { display: flex; flex-direction: column; gap: 24px; min-width: 0; scroll-margin-top: 12px; }
+.ops-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.ops-live { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px; border-radius: 999px; background: var(--ops-tint); border: 1px solid var(--ops-line); font-size: 12px; color: var(--color-fg-muted); }
+.ops-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--color-ok); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-ok) 22%, transparent); }
+.ops-live b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.ops-filter { display: flex; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+
+/* hero */
+.ops-hero { overflow: hidden; border-radius: 26px; padding: 30px 32px 26px; color: #f8fafc; background: radial-gradient(520px 260px at 100% 0%, rgb(236 72 153 / 0.32), transparent 62%), radial-gradient(640px 340px at 0% 100%, rgb(99 102 241 / 0.5), transparent 62%), linear-gradient(135deg, #0b1024, #19164a 55%, #2b1242); box-shadow: 0 30px 60px -32px rgb(49 46 129 / 0.65); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.ops-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.045) 1px, transparent 1px); background-size: 28px 28px; -webkit-mask-image: linear-gradient(180deg, #000, transparent 80%); mask-image: linear-gradient(180deg, #000, transparent 80%); }
+.ops-hero > * { position: relative; z-index: 1; }
+.ops-eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: var(--cds-font-weight-medium); letter-spacing: 0.1em; text-transform: uppercase; color: rgb(255 255 255 / 0.7); }
+.ops-eyebrow::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #a5b4fc, #f0abfc); }
+.ops-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(30px, 4.2vw, 46px); line-height: 1.04; letter-spacing: -0.03em; margin: 12px 0 0; color: #fff; }
+.ops-title em { font-style: normal; background: linear-gradient(90deg, #a5b4fc, #f0abfc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ops-take { margin: 14px 0 0; max-width: 72ch; font-size: var(--cds-font-size-body); line-height: 1.6; color: rgb(255 255 255 / 0.72); }
+.ops-take b { color: #fff; font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.ops-take b.ops-good { color: #6ee7b7; }
+.ops-take b.ops-bad { color: #fca5a5; }
+.ops-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 1px; margin-top: 24px; border-radius: 16px; overflow: hidden; background: rgb(255 255 255 / 0.1); border: 1px solid rgb(255 255 255 / 0.12); }
+.ops-stat { padding: 14px 16px; background: rgb(10 14 34 / 0.5); }
+.ops-stat-v { font-family: var(--font-anthropic-serif); font-size: 30px; line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: #fff; white-space: nowrap; }
+.ops-stat-v small { font-size: 0.6em; color: rgb(255 255 255 / 0.55); }
+.ops-stat-l { font-size: 12px; color: rgb(255 255 255 / 0.62); margin-top: 4px; }
+.ops-hero-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.ops-hchip { appearance: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.18); background: rgb(255 255 255 / 0.08); color: #fff; font: inherit; font-size: 13px; font-weight: var(--cds-font-weight-medium); }
+.ops-hchip:hover { background: rgb(255 255 255 / 0.18); }
+.ops-hchip i { width: 8px; height: 8px; border-radius: 50%; }
+.ops-hchip b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+
+/* sections and cards */
+.ops-section { display: flex; flex-direction: column; gap: 18px; }
+.ops-section[hidden] { display: none; }
+.ops-h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
+.ops-lede { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; font-size: var(--cds-font-size-caption); line-height: 1.55; max-width: 80ch; }
+.ops-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--cds-gap-md); }
+.ops-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+.ops-card { background: var(--color-panel); border: 1px solid var(--ops-line); border-radius: var(--ops-r); padding: 20px; min-width: 0; box-shadow: var(--ops-shadow); }
+.ops-card-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ops-kpis .ops-card { display: flex; flex-direction: column; gap: 4px; padding: 18px 18px 12px; overflow: hidden; }
+.ops-kpi-label { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+.ops-kpi-val { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 36px; line-height: 1.1; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; margin: 4px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ops-kpi-val.ops-small { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); line-height: 1.35; letter-spacing: 0; white-space: normal; }
+.ops-kpi-foot { font-size: 12px; color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.ops-kpis .ops-card > .ops-kpi-foot:last-child { margin-top: auto; padding-bottom: 6px; }
+.ops-good { color: var(--color-ok); }
+.ops-bad { color: var(--color-bad); }
+.ops-muted { color: var(--color-fg-muted); }
+.ops-kpi-foot .ops-good, .ops-kpi-foot .ops-bad { display: inline-block; padding: 1px 8px; border-radius: 999px; font-weight: var(--cds-font-weight-medium); }
+.ops-kpi-foot .ops-good { background: color-mix(in srgb, var(--color-ok) 14%, transparent); }
+.ops-kpi-foot .ops-bad { background: color-mix(in srgb, var(--color-bad) 14%, transparent); }
+.ops-spark { height: 38px; margin: 8px -4px 0; }
+.ops-spark svg, .ops-acct-spark svg { display: block; overflow: visible; }
+.ops-spark-line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ops-spark-area { fill-opacity: 0.12; stroke: none; }
+.ops-sev-card { border-top: 3px solid var(--sev); }
+.ops-sev-card .ops-kpi-label { color: var(--sev); }
+.ops-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
+.ops-grid-wide { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(300px, 1fr); gap: 14px; align-items: start; }
+.ops-card h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); letter-spacing: -0.01em; margin: 0; }
+.ops-card .ops-lede { margin-bottom: 14px; }
+
+/* charts */
+.ops-chart { position: relative; min-height: 260px; }
+.ops-chart svg { display: block; overflow: visible; }
+.ops-grid line { stroke: var(--cds-chart-grid); shape-rendering: crispEdges; }
+.ops-axis text { fill: var(--cds-text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
+.ops-line { fill: none; stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
+.ops-area { fill-opacity: 0.1; stroke: none; }
+.ops-ref { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; stroke-width: 1.5; }
+.ops-hover { stroke: var(--cds-chart-axis); stroke-dasharray: 2 3; }
+.ops-dots circle { stroke: var(--color-panel); stroke-width: 2; }
+.ops-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: 12px; color: var(--color-fg-muted); margin-bottom: var(--cds-gap-sm); }
+.ops-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.ops-sw { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.ops-sw-line { height: 3px; border-radius: 2px; }
+.ops-sw-ref { height: 0; border-radius: 0; border-top: 2px dashed var(--cds-chart-reference); }
+.ops-tip { position: absolute; z-index: 3; pointer-events: none; display: flex; flex-direction: column; gap: 3px; min-width: 160px; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 12px; padding: 8px 12px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.ops-tip[hidden] { display: none; }
+.ops-tip-h { font-weight: var(--cds-font-weight-medium); margin-bottom: 2px; }
+.ops-tip-row { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+
+/* tables */
+.ops-table-wrap { overflow-x: auto; }
+.ops-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.ops-table th { text-align: left; font-weight: var(--cds-font-weight-medium); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-fg-muted); padding: 8px; border-bottom: 1px solid var(--ops-line); white-space: nowrap; }
+.ops-table td { padding: 11px 8px; border-bottom: 1px solid var(--ops-line); white-space: nowrap; }
+.ops-table tbody tr:last-child td { border-bottom: 0; }
+.ops-table tbody tr:hover td { background: var(--ops-tint); }
+.ops-table th.ops-num, .ops-table td.ops-num { text-align: right; }
+.ops-table th[data-sort] { cursor: pointer; user-select: none; }
+.ops-table th[data-sort]:hover { color: var(--color-fg); }
+.ops-table th[aria-sort="ascending"]::after { content: " ▲"; }
+.ops-table th[aria-sort="descending"]::after { content: " ▼"; }
+.ops-scroll { max-height: 520px; overflow-y: auto; }
+.ops-scroll thead th { position: sticky; top: 0; z-index: 1; background: var(--color-panel); }
+.ops-pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 8px; border-radius: 999px; font-size: 12px; font-weight: var(--cds-font-weight-medium); white-space: nowrap; background: color-mix(in srgb, currentColor 13%, transparent); }
+.ops-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.ops-pill-ontarget { color: var(--color-ok); }
+.ops-pill-atrisk { color: var(--color-warn); }
+.ops-pill-breach { color: var(--color-bad); }
+.ops-bl-row { display: grid; grid-template-columns: minmax(120px, 34%) 1fr 52px; align-items: center; gap: var(--cds-gap-sm); padding: 6px 0; font-size: var(--cds-font-size-caption); }
+.ops-bl-label { display: flex; flex-direction: column; min-width: 0; }
+.ops-bl-label span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ops-bl-label span:first-child { font-weight: var(--cds-font-weight-medium); }
+.ops-bl-track { position: relative; height: 8px; background: var(--ops-tint); border-radius: 999px; }
+.ops-bl-bar { position: absolute; inset: 0 auto 0 0; background: var(--cds-chart-muted); border-radius: 999px; }
+.ops-bl-bad { background: var(--cds-chart-status-critical); }
+.ops-bl-tgt { position: absolute; top: -4px; bottom: -4px; width: 2px; border-radius: 1px; background: var(--color-fg); }
+.ops-bl-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+
+/* priorities */
+.ops-alerts { display: flex; flex-direction: column; gap: 10px; }
+.ops-alert { --sev: var(--color-fg-muted); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--sev) 5%, var(--color-panel)); border: 1px solid color-mix(in srgb, var(--sev) 22%, transparent); }
+.ops-alert-high { --sev: var(--color-bad); }
+.ops-alert-medium { --sev: var(--color-warn); }
+.ops-alert-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--sev); box-shadow: 0 0 0 4px color-mix(in srgb, var(--sev) 20%, transparent); }
+.ops-alert-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; margin-bottom: 4px; }
+.ops-chip { padding: 1px 8px; border-radius: 999px; font-weight: var(--cds-font-weight-medium); color: var(--sev); background: color-mix(in srgb, var(--sev) 14%, transparent); }
+.ops-alert-title { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); line-height: 1.35; }
+.ops-alert-detail { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 3px; line-height: 1.45; }
+.ops-alerts-compact .ops-alert { grid-template-columns: auto minmax(0, 1fr); padding: 12px 14px; }
+.ops-alerts-compact .ops-btn, .ops-alerts-compact .ops-alert-detail { display: none; }
+.ops-btn { appearance: none; cursor: pointer; border: 1px solid var(--ops-line); background: var(--color-panel); color: var(--color-fg); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 13px; font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.ops-btn:hover { border-color: transparent; background: var(--color-fg); color: var(--color-bg); }
+
+/* account cards */
+.ops-accts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 16px; }
+.ops-acct { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 22px 20px 20px; border-radius: var(--ops-r); background: var(--color-panel); border: 1px solid var(--ops-line); box-shadow: var(--ops-shadow); }
+.ops-acct::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--acc); }
+.ops-acct-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.ops-acct h3 { margin: 0; font-size: 18px; font-weight: var(--cds-font-weight-medium); letter-spacing: -0.015em; }
+.ops-acct-q { font-size: 12px; margin-top: 3px; }
+.ops-acct-mid { display: flex; gap: 18px; align-items: center; }
+.ops-ring { position: relative; width: 84px; height: 84px; flex: none; }
+.ops-ring svg { display: block; transform: rotate(-90deg); }
+.ops-ring-track { fill: none; stroke: var(--ops-line); stroke-width: 9; }
+.ops-ring-arc { fill: none; stroke-width: 9; stroke-linecap: round; }
+.ops-ring-tgt { stroke: var(--color-fg); stroke-width: 2.5; stroke-linecap: round; }
+.ops-ring-v { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-anthropic-serif); font-size: 19px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.ops-acct-ringtext { display: flex; flex-direction: column; gap: 3px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.ops-acct-spark { height: 46px; }
+.ops-acct-cap { font-size: 11px; margin-top: -8px; }
+.ops-acct-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; padding-top: 14px; border-top: 1px solid var(--ops-line); }
+.ops-acct-stats dt { font-size: 11px; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.ops-acct-stats dd { margin: 3px 0 0; font-family: var(--font-anthropic-serif); font-size: 19px; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.ops-acct .ops-btn { align-self: flex-start; }
+
+/* heatmap */
+.ops-heat-wrap { overflow-x: auto; }
+.ops-heat { display: grid; gap: 3px; min-width: 640px; align-items: center; font-size: 12px; }
+.ops-heat-day { height: 18px; font-size: 11px; color: var(--color-fg-muted); white-space: nowrap; overflow: visible; }
+.ops-heat-label { display: flex; flex-direction: column; min-width: 0; padding-right: 12px; line-height: 1.25; }
+.ops-heat-label span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ops-heat-label span:first-child { font-weight: var(--cds-font-weight-medium); }
+.ops-heat-cell { height: 28px; border-radius: 5px; }
+.ops-heat-cell:hover { outline: 2px solid var(--color-fg); outline-offset: 1px; }
+.ops-heat-miss { text-align: right; font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.ops-heat-legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; font-size: 12px; color: var(--color-fg-muted); }
+.ops-heat-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
+
+/* definitions */
+.ops-notes { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); border-top: 1px solid var(--ops-line); padding-top: var(--cds-pad-md); }
+.ops-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.ops-notes dl { display: grid; grid-template-columns: minmax(120px, max-content) 1fr; gap: var(--cds-gap-sm) var(--cds-gap-md); line-height: 1.5; }
+.ops-notes dt { color: var(--color-fg); }
+.ops-notes dd { margin: 0; }
+
+@media (max-width: 1100px) { .ops-grid-wide { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) {
+.ops { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.ops-side { top: 8px; flex-direction: row; align-items: center; gap: 2px; padding: 5px; border-radius: 999px; overflow-x: auto; scrollbar-width: none; }
+.ops-side::-webkit-scrollbar { display: none; }
+.ops-brand, .ops-nav-h, .ops-side-foot { display: none; }
+.ops-nav { flex-direction: row; gap: 2px; }
+.ops-tab { width: auto; border-radius: 999px; padding: 7px 12px; }
+.ops-tab-on::before { display: none; }
+.ops-hero { padding: 22px 20px; border-radius: 22px; }
+}
+@media (max-width: 560px) {
+.ops-alert { grid-template-columns: auto minmax(0, 1fr); }
+.ops-alert > .ops-btn { grid-column: 2; justify-self: start; }
+.ops-acct-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+.ops-line-in { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ops-draw calc(var(--cds-dur-slow) * 4) var(--cds-ease-out) forwards; }
+@keyframes ops-draw { to { stroke-dashoffset: 0; } }
+.ops-ring-in { animation: ops-ring calc(var(--cds-dur-slow) * 4) var(--cds-ease-out) both; }
+@keyframes ops-ring { from { stroke-dasharray: 0 100; } }
+.ops-section:not([hidden]) { animation: ops-in var(--cds-dur-slow) var(--cds-ease-out); }
+@keyframes ops-in { from { opacity: 0; transform: translateY(8px); } }
+.ops-tab, .ops-btn, .ops-hchip, .ops-table td { transition: background-color var(--cds-dur-slow) var(--cds-ease-out), color var(--cds-dur-slow) var(--cds-ease-out); }
+.ops-kpis .ops-card, .ops-acct { transition: transform var(--cds-dur-slow) var(--cds-ease-out), box-shadow var(--cds-dur-slow) var(--cds-ease-out); }
+.ops-kpis .ops-card:hover, .ops-acct:hover { transform: translateY(-3px); box-shadow: var(--ops-shadow-hi); }
+}
+@media print {
+.ops { display: block; }
+.ops-side, .ops-top, .ops-hero-actions, .ops-btn { display: none; }
+.ops-section[hidden] { display: flex; }
+.ops-section { break-before: page; margin-top: 16px; }
+.ops-scroll { max-height: none; }
+.ops-card, .ops-acct { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+
+
+<div class="ops">
+<aside class="ops-side" aria-label="Dashboard navigation">
+<div class="ops-brand">
+<span class="ops-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+<div><div class="ops-brand-name">Ops control room</div><div class="ops-brand-sub">Multi-account BPO</div></div>
+</div>
+<nav class="ops-nav" aria-label="Command views">
+<div class="ops-nav-h">Command</div>
+<button class="ops-tab" type="button" data-tab="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Overview</button>
+<button class="ops-tab" type="button" data-tab="priorities"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 1-1h12l-2.5 4.5L17 12H5"/></svg>Priorities<span class="ops-badge" data-draw="val" data-source="scope" data-field="alerts" data-row="0" data-fmt="int">—</span></button>
+<button class="ops-tab" type="button" data-tab="accounts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg>Accounts</button>
+<button class="ops-tab" type="button" data-tab="heatmap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>SLA heatmap</button>
+</nav>
+<nav class="ops-nav" aria-label="Reports">
+<div class="ops-nav-h">Reports</div>
+<button class="ops-tab" type="button" data-tab="service"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>Service &amp; forecast</button>
+<button class="ops-tab" type="button" data-tab="intraday"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Intraday</button>
+<button class="ops-tab" type="button" data-tab="backlog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.8 4H7.2a2 2 0 0 0-1.7 1.1z"/></svg>Backlog &amp; data entry</button>
+<button class="ops-tab" type="button" data-tab="people"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>People</button>
+<button class="ops-tab" type="button" data-tab="quality"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Quality</button>
+<button class="ops-tab" type="button" data-tab="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Finance</button>
+</nav>
+<p class="ops-side-foot">Sample data. Every account, person and number is made up.</p>
+</aside>
+
+<main class="ops-main">
+<div class="ops-top">
+<div class="ops-crumb"><a class="ops-back" href="../#c-control">Back to portfolio</a><span class="ops-live">Data to <b data-draw="val" data-source="kpi" data-field="window_end" data-row="0" data-fmt="day">—</b></span></div>
+<label class="ops-filter">Account
+<select class="dash-select" id="acct-select" aria-label="Account">
+<option value="">All accounts</option>
+<option value="Halcyon Mobile">Halcyon Mobile</option>
+<option value="Brightpath Insurance">Brightpath Insurance</option>
+<option value="Cartella Retail">Cartella Retail</option>
+<option value="Meridian Health Admin">Meridian Health Admin</option>
+</select>
+</label>
+</div>
+
+<header class="ops-hero" id="hero" data-embeddable>
+<div class="ops-eyebrow">Operations manager portfolio</div>
+<h1 class="ops-title" id="page-title">BPO operations <em>control room</em></h1>
+<p class="ops-take" id="takeaway">From <b data-draw="val" data-source="kpi" data-field="window_start" data-row="0" data-fmt="day" class="dash-skeleton">—</b> to <b data-draw="val" data-source="kpi" data-field="window_end" data-row="0" data-fmt="day" class="dash-skeleton">—</b> the floor handled <b data-draw="val" data-source="kpi" data-field="handled" data-row="0" data-fmt="int" class="dash-skeleton">—</b> items. Voice and chat answered <b data-draw="val" data-source="kpi" data-field="sl" data-row="0" data-fmt="pct" class="dash-skeleton">—</b> within target time, <b data-draw="val" data-source="kpi" data-field="sl_chg" data-row="0" data-fmt="pts" data-good="up" class="dash-skeleton">—</b> on the previous 28 days. <b data-draw="val" data-source="kpi" data-field="queues_below" data-row="0" data-fmt="int" class="dash-skeleton">—</b> of <b data-draw="val" data-source="kpi" data-field="queues_total" data-row="0" data-fmt="int" class="dash-skeleton">—</b> queues are under their SLA target. Furthest behind: <b data-draw="val" data-source="kpi" data-field="worst_queue" data-row="0" class="dash-skeleton">—</b>.</p>
+<div class="ops-stats">
+<div class="ops-stat"><div class="ops-stat-v" data-draw="val" data-source="scope" data-field="accounts" data-row="0" data-fmt="int">—</div><div class="ops-stat-l">Client accounts</div></div>
+<div class="ops-stat"><div class="ops-stat-v"><span data-draw="val" data-source="scope" data-field="on_target" data-row="0" data-fmt="int">—</span><small>/<span data-draw="val" data-source="scope" data-field="queues" data-row="0" data-fmt="int">—</span></small></div><div class="ops-stat-l">Queues on target</div></div>
+<div class="ops-stat"><div class="ops-stat-v" data-draw="val" data-source="scope" data-field="headcount" data-row="0" data-fmt="int">—</div><div class="ops-stat-l">People on the floor</div></div>
+<div class="ops-stat"><div class="ops-stat-v" data-draw="val" data-source="scope" data-field="handled" data-row="0" data-fmt="short">—</div><div class="ops-stat-l">Items in 28 days</div></div>
+<div class="ops-stat"><div class="ops-stat-v" data-draw="val" data-source="scope" data-field="revenue" data-row="0" data-fmt="usd">—</div><div class="ops-stat-l">Revenue last month</div></div>
+</div>
+<div class="ops-hero-actions">
+<button class="ops-hchip" type="button" data-goto="priorities"><i style="background: var(--color-bad)"></i><b data-draw="val" data-source="scope" data-field="high" data-row="0" data-fmt="int">—</b> to act on today</button>
+<button class="ops-hchip" type="button" data-goto="accounts"><i style="background: #a5b4fc"></i>Account health</button>
+<button class="ops-hchip" type="button" data-goto="heatmap"><i style="background: #f0abfc"></i>28-day SLA heatmap</button>
+</div>
+</header>
+
+<!-- OVERVIEW -->
+<section class="ops-section" id="overview">
+<div class="ops-kpis">
+<div class="ops-card" id="kpi-handled" data-embeddable>
+<div class="ops-kpi-label">Items handled, last 28 days</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="handled" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="handled_chg" data-row="0" data-fmt="chg" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="handled"></div>
+</div>
+<div class="ops-card" id="kpi-sl" data-embeddable>
+<div class="ops-kpi-label">Service level, voice and chat</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="sl" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="sl_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="sl"></div>
+</div>
+<div class="ops-card" id="kpi-tat" data-embeddable>
+<div class="ops-kpi-label">Within TAT, back office and data entry</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="tat" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="tat_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="tat"></div>
+</div>
+<div class="ops-card" id="kpi-abandon" data-embeddable>
+<div class="ops-kpi-label">Abandon rate</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="abandon" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="abandon_chg" data-row="0" data-fmt="pts" data-good="down">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="abandon"></div>
+</div>
+<div class="ops-card" id="kpi-qa" data-embeddable>
+<div class="ops-kpi-label">QA score</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="qa" data-row="0" data-fmt="num1">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="qa_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="qa"></div>
+</div>
+<div class="ops-card" id="kpi-csat" data-embeddable>
+<div class="ops-kpi-label">CSAT, voice and chat</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="csat" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="csat_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="csat"></div>
+</div>
+<div class="ops-card" id="kpi-fa" data-embeddable>
+<div class="ops-kpi-label">Forecast accuracy</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="fa" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="fa_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+<div class="ops-spark" data-draw="spark" data-source="daily_kpi" data-field="fa"></div>
+</div>
+</div>
+
+<div class="ops-grid-wide">
+<div class="ops-card" id="sl-trend-card" data-embeddable>
+<h3 id="sl-trend-title">Service level by channel, daily</h3>
+<p class="ops-lede">Last 56 days. Voice and chat show the share answered within target time; back office and data entry show the share closed within TAT.</p>
+<div class="ops-chart dash-skeleton" data-draw="sl-chart" data-source="trend"></div>
+</div>
+<div class="ops-card" id="prio-preview" data-embeddable>
+<div class="ops-card-h"><h3>Top priorities</h3><button class="ops-btn" type="button" data-goto="priorities">See all</button></div>
+<p class="ops-lede">The most urgent items across every report.</p>
+<div class="ops-alerts ops-alerts-compact dash-skeleton" data-draw="alerts" data-source="alerts" data-limit="4"></div>
+</div>
+</div>
+<div class="ops-card" id="scorecard-card" data-embeddable>
+<h3 id="scorecard-title">Account scorecard, last 28 days</h3>
+<p class="ops-lede">Every queue against its contract. At risk means within 3 points of the SLA target; breach means further below.</p>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="scorecard" data-row-key="account,lob">
+<thead><tr>
+<th data-field="account">Account</th><th data-field="lob">Queue</th><th class="ops-num" data-field="handled">Handled</th>
+<th class="ops-num" data-field="sl">SL / TAT</th><th class="ops-num" data-field="sl_target">Target</th><th class="ops-num" data-field="aht">AHT</th>
+<th class="ops-num" data-field="qa">QA</th><th class="ops-num" data-field="csat">CSAT</th><th class="ops-num" data-field="abandon">Abandon</th><th data-field="status">Status</th>
+</tr></thead>
+<tbody data-draw="scorecard"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- PRIORITIES -->
+<section class="ops-section" id="priorities" hidden>
+<div>
+<h2 class="ops-h2">Priorities</h2>
+<p class="ops-lede">Checked against every report: SLA breach or risk, understaffed half hours, backlog over 20% past TAT, teams with two or more agents under QA target, margin under 20% and forecast accuracy under 93%.</p>
+</div>
+<div class="ops-kpis">
+<div class="ops-card ops-sev-card" id="prio-high" data-embeddable style="--sev: var(--color-bad)">
+<div class="ops-kpi-label">Act today</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="scope" data-field="high" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot">Breaches, aging backlog, short staffing</div>
+</div>
+<div class="ops-card ops-sev-card" id="prio-medium" data-embeddable style="--sev: var(--color-warn)">
+<div class="ops-kpi-label">This week</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="scope" data-field="medium" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot">At-risk queues, coaching, thin margin</div>
+</div>
+<div class="ops-card ops-sev-card" id="prio-low" data-embeddable style="--sev: var(--color-fg-muted)">
+<div class="ops-kpi-label">Watch</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="scope" data-field="low" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot">Forecast drift</div>
+</div>
+</div>
+<div class="ops-card" id="prio-list" data-embeddable>
+<h3>Everything that needs a decision</h3>
+<p class="ops-lede">Most urgent first. Open report takes you to the numbers behind each item.</p>
+<div class="ops-alerts dash-skeleton" data-draw="alerts" data-source="alerts"></div>
+</div>
+</section>
+
+<!-- ACCOUNTS -->
+<section class="ops-section" id="accounts" hidden>
+<div>
+<h2 class="ops-h2">Account health</h2>
+<p class="ops-lede">One card per client. The ring is the weakest queue's service level over 28 days, and the tick marks its contract target. Margin and people are for the last closed month.</p>
+</div>
+<div class="ops-accts dash-skeleton" id="acct-grid" data-draw="acct-cards" data-source="acct_cards acct_trend"></div>
+</section>
+
+<!-- HEATMAP -->
+<section class="ops-section" id="heatmap" hidden>
+<div>
+<h2 class="ops-h2">SLA heatmap</h2>
+<p class="ops-lede">Every queue, every day of the last 28. Point at a square for the exact figure. Missed counts the days under target.</p>
+</div>
+<div class="ops-card" id="heat-card" data-embeddable>
+<div class="ops-heat-wrap dash-skeleton" data-draw="heat" data-source="heat" role="img" aria-label="Daily service level against target for each queue over the last 28 days"></div>
+<div class="ops-heat-legend" aria-hidden="true">
+<span><i style="background: color-mix(in srgb, var(--color-ok) 70%, transparent)"></i>On or above target</span>
+<span><i style="background: color-mix(in srgb, var(--color-warn) 60%, transparent)"></i>Within 3 points</span>
+<span><i style="background: color-mix(in srgb, var(--color-bad) 80%, transparent)"></i>More than 3 points under</span>
+</div>
+</div>
+</section>
+
+<!-- SERVICE -->
+<section class="ops-section" id="service" hidden>
+<div class="ops-row">
+<div>
+<h2 class="ops-h2">Service and forecast</h2>
+<p class="ops-lede">Daily volume against the workforce plan, and how close each channel ran to its target.</p>
+</div>
+<label class="ops-filter">Channel
+<select class="dash-select ops-lob-select" aria-label="Channel">
+<option>Inbound voice</option><option>Chat</option><option>Back office</option><option>Data entry</option>
+</select>
+</label>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="vol-card" data-embeddable>
+<h3>Offered vs forecast</h3>
+<p class="ops-lede">Last 56 days. Gaps between the bars and the dashed line are forecast misses.</p>
+<div class="ops-chart dash-skeleton" data-draw="vol-chart" data-source="trend"></div>
+</div>
+<div class="ops-card" id="sl-lob-card" data-embeddable>
+<h3>Service level against target</h3>
+<p class="ops-lede">Last 56 days. The dashed line is the contract target for this channel.</p>
+<div class="ops-chart dash-skeleton" data-draw="sl-lob-chart" data-source="trend targets"></div>
+</div>
+</div>
+<div class="ops-card" id="fcst-card" data-embeddable>
+<h3>Forecast accuracy by channel, last 28 days</h3>
+<p class="ops-lede">Accuracy under 95% is flagged. Worst day is the largest single-day overrun against forecast.</p>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="fcst" data-row-key="lob">
+<thead><tr>
+<th data-field="lob">Channel</th><th class="ops-num" data-field="offered">Offered</th><th class="ops-num" data-field="forecast">Forecast</th>
+<th class="ops-num" data-field="variance_pct">Variance</th><th class="ops-num" data-field="accuracy">Accuracy</th><th class="ops-num" data-field="worst_day_pct">Worst day</th>
+</tr></thead>
+<tbody data-draw="fcst"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- INTRADAY -->
+<section class="ops-section" id="intraday" hidden>
+<div class="ops-row">
+<div>
+<h2 class="ops-h2">Intraday, last day</h2>
+<p class="ops-lede">Half-hour intervals from 08:00 to 20:00 for voice and chat.</p>
+</div>
+<label class="ops-filter">Channel
+<select class="dash-select" id="iv-lob-select" aria-label="Intraday channel">
+<option>Inbound voice</option><option>Chat</option>
+</select>
+</label>
+</div>
+<div class="ops-kpis">
+<div class="ops-card" id="iv-offered" data-embeddable>
+<div class="ops-kpi-label">Contacts offered today</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="intraday_sum" data-field="offered" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="intraday_sum" data-field="variance_pct" data-row="0" data-fmt="chg">—</span> against forecast</div>
+</div>
+<div class="ops-card" id="iv-short" data-embeddable>
+<div class="ops-kpi-label">Understaffed intervals</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="intraday_sum" data-field="short_intervals" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot">of <span data-draw="val" data-source="intraday_sum" data-field="intervals" data-row="0" data-fmt="int">—</span>, short by more than half an agent</div>
+</div>
+<div class="ops-card" id="iv-worst" data-embeddable>
+<div class="ops-kpi-label">Worst interval</div>
+<div class="ops-kpi-val ops-small dash-skeleton" data-draw="val" data-source="intraday_sum" data-field="worst" data-row="0">—</div>
+<div class="ops-kpi-foot">Service level <span data-draw="val" data-source="intraday_sum" data-field="worst_sl" data-row="0" data-fmt="pct">—</span></div>
+</div>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="iv-card" data-embeddable>
+<h3>Offered vs forecast by half hour</h3>
+<p class="ops-lede">Selected channel, all accounts in the filter.</p>
+<div class="ops-chart dash-skeleton" data-draw="iv-chart" data-source="intraday_by"></div>
+</div>
+<div class="ops-card" id="gap-card" data-embeddable>
+<h3>Staffing gap and service level</h3>
+<p class="ops-lede">Bars are scheduled minus required agents; red bars are short. The line is service level.</p>
+<div class="ops-chart dash-skeleton" data-draw="gap-chart" data-source="intraday_by"></div>
+</div>
+</div>
+<div class="ops-card" id="iv-table-card" data-embeddable>
+<h3>Interval detail</h3>
+<div class="ops-table-wrap ops-scroll">
+<table class="ops-table" data-source="intraday_by" data-row-key="interval,lob">
+<thead><tr>
+<th data-field="interval">Interval</th><th class="ops-num" data-field="forecast">Forecast</th><th class="ops-num" data-field="offered">Offered</th>
+<th class="ops-num" data-field="required_fte">Required</th><th class="ops-num" data-field="scheduled_fte">Scheduled</th><th class="ops-num" data-field="gap_fte">Gap</th><th class="ops-num" data-field="sl">SL</th>
+</tr></thead>
+<tbody data-draw="iv-table"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- BACKLOG -->
+<section class="ops-section" id="backlog" hidden>
+<div>
+<h2 class="ops-h2">Backlog and data entry</h2>
+<p class="ops-lede">Open tickets and records right now, and data-entry output over the last 28 days. TAT is 2 days for back office and 1 day for data entry.</p>
+</div>
+<div class="ops-kpis">
+<div class="ops-card" id="bl-open" data-embeddable>
+<div class="ops-kpi-label">Open items</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="backlog_tot" data-field="open_items" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="backlog_tot" data-field="past_tat" data-row="0" data-fmt="int">—</span> past TAT</div>
+</div>
+<div class="ops-card" id="bl-past" data-embeddable>
+<div class="ops-kpi-label">Share past TAT</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="backlog_tot" data-field="past_pct" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot">of open items</div>
+</div>
+<div class="ops-card" id="de-acc" data-embeddable>
+<div class="ops-kpi-label">Data entry accuracy</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="backlog_tot" data-field="de_accuracy" data-row="0" data-fmt="pct2">—</div>
+<div class="ops-kpi-foot">Target 99.50%, last 28 days</div>
+</div>
+<div class="ops-card" id="de-rec" data-embeddable>
+<div class="ops-kpi-label">Records keyed, last 28 days</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="backlog_tot" data-field="de_records" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="backlog_tot" data-field="de_tat" data-row="0" data-fmt="pct">—</span> within TAT · <span data-draw="val" data-source="backlog_tot" data-field="de_per_hour" data-row="0" data-fmt="int">—</span> per productive hour</div>
+</div>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="age-card" data-embeddable>
+<h3>Backlog by age</h3>
+<p class="ops-lede">Red is work already past turnaround time.</p>
+<div class="ops-chart dash-skeleton" data-draw="age-chart" data-source="backlog_age"></div>
+</div>
+<div class="ops-card" id="bl-table-card" data-embeddable>
+<h3>Backlog by queue</h3>
+<p class="ops-lede">Worst first. More than 20% past TAT is flagged.</p>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="backlog_q" data-row-key="account,lob">
+<thead><tr>
+<th data-field="account">Account</th><th data-field="lob">Queue</th><th class="ops-num" data-field="open_items">Open</th>
+<th class="ops-num" data-field="past_tat">Past TAT</th><th class="ops-num" data-field="past_pct">Share</th><th class="ops-num" data-field="over_5_days">5+ days</th>
+</tr></thead>
+<tbody data-draw="backlog-table"></tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PEOPLE -->
+<section class="ops-section" id="people" hidden>
+<div>
+<h2 class="ops-h2">People</h2>
+<p class="ops-lede">Headcount and attrition by month, then team and agent performance month to date.</p>
+</div>
+<div class="ops-kpis">
+<div class="ops-card" id="wf-hc" data-embeddable>
+<div class="ops-kpi-label">Headcount, <span data-draw="val" data-source="wf_sum" data-field="month" data-row="0" data-fmt="month">—</span></div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="wf_sum" data-field="headcount" data-row="0" data-fmt="int">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="wf_sum" data-field="headcount_chg" data-row="0" data-fmt="signed">—</span> on the month before</div>
+</div>
+<div class="ops-card" id="wf-attr" data-embeddable>
+<div class="ops-kpi-label">Attrition, last 12 months</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="wf_sum" data-field="annual_attrition" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="wf_sum" data-field="exits" data-row="0" data-fmt="int">—</span> exits and <span data-draw="val" data-source="wf_sum" data-field="hires" data-row="0" data-fmt="int">—</span> hires last month</div>
+</div>
+<div class="ops-card" id="wf-abs" data-embeddable>
+<div class="ops-kpi-label">Absenteeism, last month</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="wf_sum" data-field="absent_pct" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="wf_sum" data-field="absent_chg" data-row="0" data-fmt="pts" data-good="down">—</span> on the month before</div>
+</div>
+<div class="ops-card" id="wf-shrink" data-embeddable>
+<div class="ops-kpi-label">Shrinkage, last month</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="wf_sum" data-field="shrinkage_pct" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot">Planned at 30%</div>
+</div>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="wf-card" data-embeddable>
+<h3>Attrition and absenteeism by month</h3>
+<p class="ops-lede">Monthly exits over headcount, and absent hours over scheduled hours.</p>
+<div class="ops-chart dash-skeleton" data-draw="wf-chart" data-source="wf"></div>
+</div>
+<div class="ops-card" id="teams-card" data-embeddable>
+<h3>Team leads, month to date</h3>
+<p class="ops-lede">Lowest QA first. Below QA counts agents under their queue's QA target.</p>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="teams" data-row-key="team_lead">
+<thead><tr>
+<th data-field="team_lead">Team lead</th><th class="ops-num" data-field="agents">Agents</th><th class="ops-num" data-field="qa">QA</th>
+<th class="ops-num" data-field="adherence">Adherence</th><th class="ops-num" data-field="absent_days">Absent days</th><th class="ops-num" data-field="below_qa">Below QA</th>
+</tr></thead>
+<tbody data-draw="teams"></tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="ops-card" id="agents-card" data-embeddable>
+<h3>Agent scorecard, month to date</h3>
+<p class="ops-lede">Click a column to sort. Red marks QA under target, adherence under 90% or two or more absent days.</p>
+<div class="ops-table-wrap ops-scroll">
+<table class="ops-table" id="agents-table" data-source="agents" data-row-key="agent_id">
+<thead><tr>
+<th data-field="agent_id" data-sort="agent_id" aria-sort="none">ID</th><th data-field="agent" data-sort="agent" aria-sort="none">Agent</th>
+<th data-field="team_lead" data-sort="team_lead" aria-sort="none">Team lead</th><th data-field="account" data-sort="account" aria-sort="none">Account</th>
+<th data-field="lob" data-sort="lob" aria-sort="none">Queue</th><th class="ops-num" data-field="tenure_months" data-sort="tenure_months" aria-sort="none">Tenure (mo)</th>
+<th class="ops-num" data-field="handled_mtd" data-sort="handled_mtd" aria-sort="none">Handled</th><th class="ops-num" data-sort="aht_sec" aria-sort="none">AHT</th>
+<th class="ops-num" data-field="qa_score" data-sort="qa_score" aria-sort="ascending">QA</th><th class="ops-num" data-field="csat_pct" data-sort="csat_pct" aria-sort="none">CSAT %</th>
+<th class="ops-num" data-field="adherence_pct" data-sort="adherence_pct" aria-sort="none">Adherence %</th><th class="ops-num" data-field="utilization_pct" data-sort="utilization_pct" aria-sort="none">Utilization %</th>
+<th class="ops-num" data-field="absent_days_mtd" data-sort="absent_days_mtd" aria-sort="none">Absent days</th>
+</tr></thead>
+<tbody data-draw="agents"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- QUALITY -->
+<section class="ops-section" id="quality" hidden>
+<div>
+<h2 class="ops-h2">Quality</h2>
+<p class="ops-lede">QA evaluations and customer feedback over the last 28 days.</p>
+</div>
+<div class="ops-kpis">
+<div class="ops-card" id="q-qa" data-embeddable>
+<div class="ops-kpi-label">QA score</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="qa" data-row="0" data-fmt="num1">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="qa_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+</div>
+<div class="ops-card" id="q-csat" data-embeddable>
+<div class="ops-kpi-label">CSAT, voice and chat</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="kpi" data-field="csat" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="kpi" data-field="csat_chg" data-row="0" data-fmt="pts" data-good="up">—</span> vs prior 28 days</div>
+</div>
+<div class="ops-card" id="q-top" data-embeddable>
+<div class="ops-kpi-label">Top defect</div>
+<div class="ops-kpi-val ops-small dash-skeleton" data-draw="val" data-source="pareto" data-field="category" data-row="0">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="pareto" data-field="defects" data-row="0" data-fmt="int">—</span> defects, <span data-draw="val" data-source="pareto" data-field="cum_pct" data-row="0" data-fmt="pct">—</span> of all</div>
+</div>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="qa-card" data-embeddable>
+<h3>QA score by queue</h3>
+<p class="ops-lede">The black tick is the contract QA target. Red bars are under it.</p>
+<div class="dash-skeleton" data-draw="qa-bars" data-source="scorecard" style="min-height: 200px"></div>
+</div>
+<div class="ops-card" id="pareto-card" data-embeddable>
+<h3>Defects by category</h3>
+<p class="ops-lede">Fix the categories at the top first; the running share shows how much of the problem they cover.</p>
+<div class="ops-chart dash-skeleton" data-draw="pareto-chart" data-source="pareto"></div>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="pareto" data-row-key="category">
+<thead><tr><th data-field="category">Category</th><th class="ops-num" data-field="defects">Defects</th><th class="ops-num" data-field="cum_pct">Running share</th></tr></thead>
+<tbody data-draw="pareto-table"></tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FINANCE -->
+<section class="ops-section" id="finance" hidden>
+<div>
+<h2 class="ops-h2">Finance</h2>
+<p class="ops-lede">Billing, direct cost and margin by month, in US dollars.</p>
+</div>
+<div class="ops-kpis">
+<div class="ops-card" id="f-rev" data-embeddable>
+<div class="ops-kpi-label">Revenue, <span data-draw="val" data-source="fin_sum" data-field="month" data-row="0" data-fmt="month">—</span></div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="fin_sum" data-field="revenue" data-row="0" data-fmt="usd">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="fin_sum" data-field="revenue_chg" data-row="0" data-fmt="chg" data-good="up">—</span> on the month before</div>
+</div>
+<div class="ops-card" id="f-margin" data-embeddable>
+<div class="ops-kpi-label">Gross margin</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="fin_sum" data-field="margin_pct" data-row="0" data-fmt="pct">—</div>
+<div class="ops-kpi-foot"><span data-draw="val" data-source="fin_sum" data-field="margin_chg" data-row="0" data-fmt="pts" data-good="up">—</span> on the month before</div>
+</div>
+<div class="ops-card" id="f-pen" data-embeddable>
+<div class="ops-kpi-label">SLA penalties, last month</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="fin_sum" data-field="penalties" data-row="0" data-fmt="usdint">—</div>
+<div class="ops-kpi-foot">Credits paid to clients for missed SLAs</div>
+</div>
+<div class="ops-card" id="f-ytd" data-embeddable>
+<div class="ops-kpi-label">Revenue, 2026 to date</div>
+<div class="ops-kpi-val dash-skeleton" data-draw="val" data-source="fin_sum" data-field="ytd_revenue" data-row="0" data-fmt="usd">—</div>
+<div class="ops-kpi-foot">January to last closed month</div>
+</div>
+</div>
+<div class="ops-grid2">
+<div class="ops-card" id="fin-card" data-embeddable>
+<h3>Revenue and direct cost by month</h3>
+<p class="ops-lede">Direct cost is agent labour plus other delivery cost.</p>
+<div class="ops-chart dash-skeleton" data-draw="fin-chart" data-source="fin"></div>
+</div>
+<div class="ops-card" id="margin-card" data-embeddable>
+<h3>Gross margin by month</h3>
+<p class="ops-lede">After labour, other direct cost and SLA penalties.</p>
+<div class="ops-chart dash-skeleton" data-draw="margin-chart" data-source="fin"></div>
+</div>
+</div>
+<div class="ops-card" id="fin-table-card" data-embeddable>
+<h3>Account P&amp;L, last closed month</h3>
+<p class="ops-lede">Margin under 15% is flagged.</p>
+<div class="ops-table-wrap">
+<table class="ops-table" data-source="fin_acct" data-row-key="account">
+<thead><tr>
+<th data-field="account">Account</th><th class="ops-num" data-field="billable_hours">Billable hours</th><th class="ops-num" data-field="revenue">Revenue</th>
+<th class="ops-num" data-field="labour">Labour</th><th class="ops-num" data-field="other">Other cost</th><th class="ops-num" data-field="penalties">Penalties</th>
+<th class="ops-num" data-field="margin">Margin</th><th class="ops-num" data-field="margin_pct">Margin %</th><th class="ops-num" data-field="rev_per_hour">Rate / hour</th>
+</tr></thead>
+<tbody data-draw="fin-table"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<details class="ops-notes" id="definitions">
+<summary>How each number is worked out</summary>
+<dl>
+<dt>Service level (SL)</dt><dd>Share of handled contacts answered within target time: 20 seconds for voice, 30 seconds for chat.</dd>
+<dt>Within TAT</dt><dd>Share of back-office tickets closed within 2 days, and data-entry records keyed within 1 day.</dd>
+<dt>AHT</dt><dd>Average handle time per item, weighted by volume. Talk, hold and wrap for voice; full session for chat.</dd>
+<dt>Abandon rate</dt><dd>Contacts that hung up or left the chat queue before an agent answered, over contacts offered.</dd>
+<dt>Forecast accuracy</dt><dd>100 minus the sum of daily absolute errors as a share of forecast volume.</dd>
+<dt>QA score</dt><dd>Average evaluation score out of 100, weighted by volume handled.</dd>
+<dt>CSAT</dt><dd>Satisfied survey responses (4 or 5 out of 5) over all responses.</dd>
+<dt>Shrinkage</dt><dd>Paid hours not available for work (absence, breaks, training, coaching, meetings) over scheduled hours.</dd>
+<dt>Gross margin</dt><dd>Revenue minus agent labour, other delivery cost and SLA penalties.</dd>
+<dt>Data</dt><dd>Every account, person and number here is made up for a portfolio sample. Daily data runs 84 days; finance and workforce run 12 months.</dd>
+</dl>
+</details>
+</main>
+</div>
+<script src="d3.v7.9.2.min.js"></script>
+<script src="dash-lite.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
