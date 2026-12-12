@@ -471,6 +471,7 @@ section{padding-top:clamp(80px,11vw,140px)}
         <li><a href="#c-tabby" style="--c:var(--green)"><i></i><span data-i18n="q2">Tabby: at-risk partner unit</span></a></li>
         <li><a href="#c-sla" style="--c:var(--amber)"><i></i><span data-i18n="q3">SLA exclusions dashboard</span></a></li>
         <li><a href="#c-portal" style="--c:var(--amber)"><i></i><span data-i18n="q6">Agent portal for a BPO account</span></a></li>
+        <li><a href="#c-control" style="--c:var(--amber)"><i></i><span data-i18n="q7">Multi-account control room</span></a></li>
         <li><a href="#c-crm" style="--c:var(--amber)"><i></i><span data-i18n="q4">CRM Beta for a KSA healthcare provider</span></a></li>
         <li><a href="#c-genena" style="--c:var(--green)"><i></i><span data-i18n="q5">Genena: four platforms live</span></a></li>
       </ul>
@@ -591,6 +592,35 @@ section{padding-top:clamp(80px,11vw,140px)}
             <p class="role-txt" data-i18n="c6.t0">Their own numbers, rank and failed QA points, plus the team's adherence and quality. No exports.</p>
             <p class="role-txt" hidden data-i18n="c6.t1">Every dashboard for the whole team. No admin page.</p>
             <p class="role-txt" hidden data-i18n="c6.t2">Everything, plus user approval, roles, a live access log and a preview of any agent's view.</p>
+          </div>
+        </article>
+
+        <!-- Control room -->
+        <article class="case" id="c-control">
+          <div class="rv">
+            <span class="tag" data-i18n="tag.built">Built by me</span>
+            <p class="meta"><span data-i18n="c7.m1">Multi-account BPO</span><span>claude.ai</span><span>D3</span></p>
+            <h3 data-i18n="c7.h">A control room that tells an operations manager what needs a decision today</h3>
+            <dl>
+              <div><dt data-i18n="lbl.ch">Challenge</dt><dd data-i18n="c7.ch">Running several BPO accounts means reading six tools every morning: the phone system, chat, ticketing, workforce plans, QA forms and the finance pack. Problems that cross those tools are the easiest to miss. A lunch staffing gap becomes an SLA miss, and the miss turns up a month later as a penalty on the invoice.</dd></div>
+              <div><dt data-i18n="lbl.ap">Approach</dt><dd data-i18n="c7.ap">Designed a control room around how a multi-account manager actually works, and built it on claude.ai with Claude. Ten views run off one account filter: an overview with 28-day trend lines, a ranked priority list, a health card per client, a 28-day SLA heatmap, and reports for service and forecast, intraday staffing, backlog and data entry, people, quality and finance. Status follows the contract: on target, at risk within 3 points, breach beyond that. Priorities come from written rules, and every figure opens to the data and calculation behind it.</dd></div>
+              <div><dt data-i18n="lbl.rs">Result</dt><dd data-i18n="c7.rs">A working demo on synthetic data: four client accounts, eight queues and 405 agents across voice, chat, back office and data entry. On that data it catches the same back-office breach from two sides, an 87.6% SLA against a 95% target and 303 of 824 items past TAT. It also shows that the thinnest margin, 18.9%, sits on an account where every queue hits target, which points to the rate card. The dashboard opens for people I invite.</dd></div>
+            </dl>
+            <div class="cta"><a class="btn primary" href="https://claude.ai/artifact/AfXj5nzxiUkpMKG8egGKvm" target="_blank" rel="noopener"><span data-i18n="c7.demo">Open the dashboard</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+          </div>
+          <div class="viz rv">
+            <div class="viz-cap"><span data-i18n="c7.v">Today's priorities, ranked by written rules</span><em data-i18n="syn">Synthetic data</em></div>
+            <div class="flow">
+              <div class="step"><b>1</b><span data-i18n="c7.f1">Back office in SLA breach: 87.6% against 95%</span></div>
+              <div class="step"><b>2</b><span data-i18n="c7.f2">303 of 824 back-office items past TAT</span></div>
+              <div class="step"><b>3</b><span data-i18n="c7.f3">9 understaffed half hours, worst at 12:00 on voice</span></div>
+              <div class="route"><span data-i18n="c7.r1">Accounts</span><span data-i18n="c7.r2">Heatmap</span><span data-i18n="c7.r3">Intraday</span><span data-i18n="c7.r4">Finance</span></div>
+            </div>
+            <div class="sla-total">
+              <div><div class="big">10</div><div class="lbl" data-i18n="c7.t1">views</div></div>
+              <div style="text-align:end"><div class="big" style="color:var(--amber)">22</div><div class="lbl" data-i18n="c7.t2">calculations, each open to inspect</div></div>
+            </div>
+            <div class="chips"><span class="chip" data-i18n="c7.k1">Contract SLA rules</span><span class="chip" data-i18n="c7.k2">Intraday staffing</span><span class="chip" data-i18n="c7.k3">Backlog aging</span><span class="chip" data-i18n="c7.k4">Account P&amp;L</span></div>
           </div>
         </article>
 
@@ -825,6 +855,27 @@ var AR={
 "c6.t0":"أرقامه وترتيبه ونقاط الجودة التي رسب فيها، إضافة إلى التزام الفريق وجودته. دون تصدير.",
 "c6.t1":"كل لوحات الفريق كاملة. دون صفحة الإدارة.",
 "c6.t2":"كل شيء، إضافة إلى الموافقة على المستخدمين والأدوار وسجل دخول مباشر ومعاينة ما يراه أي موظف.",
+"q7":"غرفة تحكم لعدة حسابات",
+"c7.m1":"تعهيد متعدد الحسابات",
+"c7.h":"غرفة تحكم تخبر مدير العمليات بما يحتاج إلى قرار اليوم",
+"c7.ch":"إدارة عدة حسابات تعهيد تعني قراءة ست أدوات كل صباح: نظام الهاتف والمحادثات والتذاكر وخطط القوى العاملة ونماذج الجودة والتقارير المالية. والمشكلات التي تمتد بين هذه الأدوات هي الأسهل في أن تفوت. نقص الموظفين وقت الغداء يصبح إخفاقًا في مستوى الخدمة، ثم يظهر الإخفاق بعد شهر غرامةً في الفاتورة.",
+"c7.ap":"صممت غرفة تحكم حول الطريقة التي يعمل بها مدير عدة حسابات فعلًا، وبنيتها على claude.ai بمساعدة Claude. عشر شاشات يحركها فلتر حساب واحد: نظرة عامة باتجاهات 28 يومًا، وقائمة أولويات مرتبة، وبطاقة صحة لكل عميل، وخريطة حرارية لمستوى الخدمة على 28 يومًا، وتقارير للخدمة والتوقعات، والتوظيف خلال اليوم، والأعمال المتراكمة وإدخال البيانات، والموظفين، والجودة، والمالية. الحالة تتبع العقد: ضمن الهدف، أو معرّض للخطر في حدود 3 نقاط، أو إخلال بما يتجاوز ذلك. الأولويات تأتي من قواعد مكتوبة، وكل رقم يفتح على البيانات والحساب الذي وراءه.",
+"c7.rs":"نسخة تعمل على بيانات تجريبية: أربعة حسابات عملاء وثماني قوائم انتظار و405 موظفين عبر الهاتف والمحادثات والمكتب الخلفي وإدخال البيانات. على هذه البيانات ترصد اللوحة إخلال المكتب الخلفي نفسه من جهتين: مستوى خدمة 87.6% مقابل هدف 95%، و303 من 824 عنصرًا تجاوزت مدة الإنجاز. وتبيّن كذلك أن أضعف هامش ربح، 18.9%، يقع على حساب تحقق كل قوائمه أهدافها، ما يشير إلى التسعير. اللوحة تُفتح لمن أدعوهم فقط.",
+"c7.demo":"افتح لوحة البيانات",
+"c7.v":"أولويات اليوم مرتبة بقواعد مكتوبة",
+"c7.f1":"المكتب الخلفي في إخلال بمستوى الخدمة: 87.6% مقابل 95%",
+"c7.f2":"303 من 824 عنصرًا في المكتب الخلفي تجاوزت مدة الإنجاز",
+"c7.f3":"9 فترات نصف ساعة بنقص في الموظفين، أسوأها 12:00 على الهاتف",
+"c7.r1":"الحسابات",
+"c7.r2":"الخريطة الحرارية",
+"c7.r3":"خلال اليوم",
+"c7.r4":"المالية",
+"c7.t1":"شاشات",
+"c7.t2":"عملية حسابية، كلها قابلة للفحص",
+"c7.k1":"قواعد مستوى الخدمة التعاقدية",
+"c7.k2":"التوظيف خلال اليوم",
+"c7.k3":"تقادم الأعمال المتراكمة",
+"c7.k4":"ربحية الحساب",
 "c4.h":"نظام CRM يضمن ألا تُنسى أي متابعة",
 "c4.ch":"لم يكن لدى فريق مقدم الخدمة أي نظام CRM. ومع غياب سجل مشترك لمحادثات العملاء، كان الموظفون يفوّتون المتابعات.",
 "c4.ap":"بنيت «CRM Beta»، تطبيق ويب على Google Apps Script وGoogle Sheets. لكل عميل سجل تواصل واحد، وكل مكالمة يمكن أن تُنشئ متابعة بتاريخ محدد، ويبدأ كل موظف يومه بقائمة المتابعات المستحقة. وتعرض لوحات البيانات المتابعات المفتوحة والمستحقة والمتأخرة لكل موظف.",
