@@ -376,9 +376,143 @@ section{padding-top:clamp(80px,11vw,140px)}
   .js .rv,.js .board .tile{opacity:1!important;transform:none!important}
   .ticker-track{flex-wrap:wrap;width:auto;gap:8px 24px}
 }
+
+/* ===================================================================
+   GLASS LAYER (Midnight aurora). Sits on top of the original styles.
+   Delete this block and the .aurora div to go back to the old look.
+   =================================================================== */
+:root{
+  --ink:#081222;
+  --glass:rgba(255,255,255,.055);
+  --glass-2:rgba(255,255,255,.085);
+  --glass-line:rgba(255,255,255,.13);
+  --glass-hi:rgba(255,255,255,.17);
+  --glass-shadow:0 30px 60px -32px rgba(0,0,0,.65);
+  --blur:blur(26px) saturate(170%);
+  --a1:#f5a524;--a2:#22c3b5;--a3:#5b5bf0;--a-op:.30;
+  --r-md:16px;--r-lg:26px;
+}
+[data-theme=light]{
+  --ink:#eef2f8;
+  --glass:rgba(255,255,255,.55);
+  --glass-2:rgba(255,255,255,.7);
+  --glass-line:rgba(255,255,255,.9);
+  --glass-hi:rgba(255,255,255,1);
+  --glass-shadow:0 24px 48px -28px rgba(30,50,90,.32);
+  --a1:#ffc79e;--a2:#9fe3d4;--a3:#b9c3ff;--a-op:.75;
+}
+
+/* the colour field the glass blurs */
+.aurora{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.aurora i{position:absolute;border-radius:50%;filter:blur(130px);opacity:var(--a-op)}
+.aurora i:nth-child(1){width:62vmax;height:62vmax;left:-18vmax;top:-26vmax;background:var(--a1)}
+.aurora i:nth-child(2){width:56vmax;height:56vmax;right:-20vmax;top:6vmax;background:var(--a2)}
+.aurora i:nth-child(3){width:58vmax;height:58vmax;left:22vmax;bottom:-30vmax;background:var(--a3)}
+body::before{opacity:.07}
+[data-theme=light] body::before{opacity:.12}
+
+/* shared glass surface */
+.board,.viz,.calc,.path,.case,.queue,.rec,.cert,.cbox,.svc,.kit,.tl{
+  background:var(--glass);border:1px solid var(--glass-line);
+  backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
+  box-shadow:inset 0 1px 0 var(--glass-hi),var(--glass-shadow)}
+
+/* nav: floating glass pill */
+.nav{top:14px;background:transparent;backdrop-filter:none;border:0;padding-inline:clamp(12px,3vw,28px)}
+.nav.scrolled{border:0}
+.nav .wrap{max-width:calc(var(--wrap) + 16px);height:62px;padding-inline:20px 10px;border-radius:999px;
+  background:var(--glass);border:1px solid var(--glass-line);
+  backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);box-shadow:inset 0 1px 0 var(--glass-hi),var(--glass-shadow)}
+.nav ul a{border-radius:999px;padding:8px 13px}
+.nav ul a:hover,.nav ul a.on{background:var(--glass-2)}
+.lang,.theme,.menu-btn{border-radius:999px;border-color:var(--glass-line);background:var(--glass)}
+.theme{width:40px;height:40px}
+.nav .call{border-radius:999px;padding:10px 18px}
+@media (max-width:1180px){
+  /* the pill's blur makes it the menu's frame, so the menu sits just under it with a near-solid fill */
+  .nav ul{inset:72px 0 auto 0;border-radius:24px;border:1px solid var(--glass-line);
+    background:var(--ink) linear-gradient(var(--glass),var(--glass));box-shadow:var(--glass-shadow);
+    transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .25s,opacity .25s,visibility .25s}
+  .nav ul.open{transform:none;opacity:1;visibility:visible}
+}
+
+/* buttons */
+.btn{border-radius:14px;background:var(--glass);border-color:var(--glass-line);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur)}
+.btn:hover{border-color:var(--glass-hi);background:var(--glass-2)}
+.btn.primary{backdrop-filter:none;box-shadow:0 10px 30px -10px color-mix(in srgb,var(--amber) 70%,transparent)}
+
+/* hero */
+.status{padding:7px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-line);color:var(--text);font-size:14px}
+.creds{gap:8px}
+.creds li{padding:6px 12px;border-radius:10px;background:var(--glass);border:1px solid var(--glass-line)}
+.creds li::before{display:none}
+.board{border-radius:28px;padding:22px}
+.board::after{display:none}
+.board-head{border-bottom-color:var(--glass-line)}
+.tile,.res .tile{background:var(--glass);border:1px solid var(--glass-line);border-radius:18px}
+.tile::before{width:auto;inset:auto 14px 0 14px;height:2px;border-radius:2px;opacity:.9}
+.ticker{border-top-color:var(--glass-line)}
+
+/* entry cards */
+.path{border-radius:26px}
+.path:hover{border-color:var(--glass-hi);background:var(--glass-2)}
+
+/* case studies: each case becomes its own glass panel */
+.cases-layout{gap:32px}
+.queue{border-radius:22px;padding:10px;top:96px}
+.queue a{padding:10px 12px;border-radius:12px}
+.queue a::before{display:none}
+.queue a.on{background:var(--amber);color:var(--on-accent)}
+.queue a.on i{background:var(--on-accent)}
+.case,.case:first-child{padding:clamp(22px,3.5vw,36px);border-radius:28px;margin-bottom:20px;border-top:1px solid var(--glass-line)}
+.case .tag{border-radius:999px}
+.viz{background:color-mix(in srgb,var(--ink) 45%,transparent);border-radius:22px;box-shadow:none;top:100px}
+.chip,.seg,.markets button,.flow .step,.fu label,.golive li,.sla-row .bar{background:var(--glass);border-color:var(--glass-line)}
+.flow .route span{border-color:var(--glass-line)}
+.sla-total,.fu-foot{border-color:var(--glass-line)}
+
+/* tools, toolkit, timeline */
+.calc{border-radius:28px}
+.svc{border-radius:20px}
+.kit{border-radius:26px;overflow:hidden}
+.kit div{border-color:var(--glass-line)}
+.tl{padding:32px 32px 6px 68px;border-radius:28px}
+[dir=rtl] .tl{padding:32px 68px 6px 32px}
+.tl::before,.tl .fill{inset-inline-start:39px;top:38px}
+.job::before{background:var(--ink)}
+
+/* recs, creds, contact */
+.rec{border-radius:24px}
+.cert{border-radius:20px}
+.contact{background:transparent;border-top:1px solid var(--glass-line)}
+.cbox{border-radius:20px}
+.cbox.main{background:var(--amber);border-color:var(--amber);backdrop-filter:none}
+.cbox:hover{border-color:var(--glass-hi)}
+
+/* light theme: keep text crisp on milky glass */
+[data-theme=light] .viz{background:rgba(255,255,255,.45)}
+[data-theme=light] .queue a.on{color:#fff}
+
+/* phones and low-power: lighter blur, fewer layers */
+@media (max-width:700px){
+  :root{--blur:blur(16px) saturate(150%)}
+  .btn,.status,.creds li{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .aurora i{filter:blur(90px)}
+  .tl{padding:24px 18px 4px 52px}
+  [dir=rtl] .tl{padding:24px 52px 4px 18px}
+  .tl::before,.tl .fill{inset-inline-start:25px;top:30px}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .board,.viz,.calc,.path,.case,.queue,.rec,.cert,.cbox,.svc,.kit,.tl,.nav .wrap{background:color-mix(in srgb,var(--ink) 80%,#fff 6%)}
+}
+@media (prefers-reduced-transparency:reduce){
+  .board,.viz,.calc,.path,.case,.queue,.rec,.cert,.cbox,.svc,.kit,.tl,.nav .wrap{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--panel)}
+  .aurora{display:none}
+}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
 <nav class="nav" id="nav" aria-label="Main">
