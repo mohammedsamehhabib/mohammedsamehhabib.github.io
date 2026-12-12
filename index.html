@@ -33,7 +33,7 @@
   --on-accent:#0d1726;
   --board-end:#0f1d31;
   --glow:rgba(245,181,68,.12);
-  --amber-hover:#ffc65e;
+  --amber-hover:#ffc65e;--cta:#4cc9a0;--cta-hover:#6fd8b5;
   --ink:#0d1726;      /* night shift */
   --panel:#132239;    /* wallboard panel */
   --panel-2:#182b47;
@@ -52,7 +52,7 @@
   --ink:#f2f4f7;--panel:#ffffff;--panel-2:#f3f6fa;--line:#d5dde8;
   --text:#0f1b2b;--muted:#53657b;
   --amber:#a86800;--green:#1d8a66;--red:#c2453a;
-  --on-accent:#ffffff;--board-end:#f6f8fb;--glow:rgba(168,104,0,.10);--amber-hover:#8f5900;
+  --on-accent:#ffffff;--board-end:#f6f8fb;--glow:rgba(168,104,0,.10);--amber-hover:#8f5900;--cta:#1d8a66;--cta-hover:#166e51;
   color-scheme:light;
 }
 :root{color-scheme:dark}
@@ -97,7 +97,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
 [data-theme=light] .board::after{opacity:.4}
 [data-theme=light] body::before{opacity:.35}
 html.swap *{transition:background-color .35s,border-color .35s,color .35s!important}
-.nav .call{background:var(--amber);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:var(--r-sm);white-space:nowrap}
+.nav .call{background:var(--cta);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:var(--r-sm);white-space:nowrap}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:var(--r-sm);width:40px;height:40px;cursor:pointer}
 .menu-btn svg{margin:auto}
 @media (max-width:1180px){
@@ -116,8 +116,8 @@ html,body{max-width:100%}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:var(--r-md);text-decoration:none;font-weight:500;font-size:16px;border:1px solid var(--line);transition:transform .15s,border-color .2s,background .2s}
 .btn:hover{border-color:var(--muted)}
 .btn:active{transform:scale(.98)}
-.btn.primary{background:var(--amber);color:var(--on-accent);border-color:var(--amber);font-weight:600}
-.btn.primary:hover{background:var(--amber-hover);border-color:var(--amber-hover)}
+.btn.primary{background:var(--cta);color:var(--on-accent);border-color:var(--cta);font-weight:600}
+.btn.primary:hover{background:var(--cta-hover);border-color:var(--cta-hover)}
 .btn svg{width:18px;height:18px;flex:none}
 
 /* ---------- hero ---------- */
@@ -336,7 +336,7 @@ section{padding-top:clamp(80px,11vw,140px)}
 .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
 .cbox{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;transition:border-color .2s,transform .2s}
 .cbox:hover{border-color:var(--amber);transform:translateY(-2px)}
-.cbox.main{background:var(--amber);color:var(--on-accent);border-color:var(--amber)}
+.cbox.main{background:var(--cta);color:var(--on-accent);border-color:var(--cta)}
 .cbox small{font-size:13px;opacity:.75}
 .cbox strong{font-size:17px;font-weight:600;direction:ltr;unicode-bidi:isolate;text-align:start}
 .fine{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:56px;font-size:13px;color:var(--muted)}
@@ -442,7 +442,7 @@ body::before{opacity:.07}
 /* buttons */
 .btn{border-radius:14px;background:var(--glass);border-color:var(--glass-line);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur)}
 .btn:hover{border-color:var(--glass-hi);background:var(--glass-2)}
-.btn.primary{backdrop-filter:none;box-shadow:0 10px 30px -10px color-mix(in srgb,var(--amber) 70%,transparent)}
+.btn.primary{backdrop-filter:none;box-shadow:0 10px 30px -10px color-mix(in srgb,var(--cta) 70%,transparent)}
 
 /* hero */
 .status{padding:7px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-line);color:var(--text);font-size:14px}
@@ -492,7 +492,7 @@ body::before{opacity:.07}
 .cert{border-radius:20px}
 .contact{background:transparent;border-top:1px solid var(--glass-line)}
 .cbox{border-radius:20px}
-.cbox.main{background:var(--amber);border-color:var(--amber);backdrop-filter:none}
+.cbox.main{background:var(--cta);border-color:var(--cta);backdrop-filter:none}
 .cbox:hover{border-color:var(--glass-hi)}
 
 /* light theme: keep text crisp on milky glass */
