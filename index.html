@@ -470,6 +470,8 @@ body::before{opacity:.07}
 .case,.case:first-child{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3vw,40px);padding:clamp(22px,3vw,36px);border-radius:28px;margin-bottom:24px;border-top:1px solid var(--glass-line)}
 .case h3{font-size:clamp(22px,1.9vw,27px)}
 .case .tag{border-radius:999px}
+/* the panel is the unit now: show its contents with it instead of fading them in after */
+.js .case .rv{opacity:1;transform:none}
 .viz{background:color-mix(in srgb,var(--ink) 45%,transparent);border-radius:22px;box-shadow:none;top:100px}
 .chip,.seg,.markets button,.flow .step,.fu label,.golive li,.sla-row .bar{background:var(--glass);border-color:var(--glass-line)}
 .flow .route span{border-color:var(--glass-line)}
