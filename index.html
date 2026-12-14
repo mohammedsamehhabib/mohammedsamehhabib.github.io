@@ -621,6 +621,7 @@ body::before{opacity:.07}
         <li><a href="#c-sla" style="--c:var(--amber)"><i></i><span data-i18n="q3">SLA exclusions dashboard</span></a></li>
         <li><a href="#c-portal" style="--c:var(--amber)"><i></i><span data-i18n="q6">Agent portal for a BPO account</span></a></li>
         <li><a href="#c-control" style="--c:var(--amber)"><i></i><span data-i18n="q7">Multi-account control room</span></a></li>
+        <li><a href="#c-gap" style="--c:var(--amber)"><i></i><span data-i18n="q8">Evening staffing gap</span></a></li>
         <li><a href="#c-crm" style="--c:var(--amber)"><i></i><span data-i18n="q4">CRM Beta for a KSA healthcare provider</span></a></li>
         <li><a href="#c-genena" style="--c:var(--green)"><i></i><span data-i18n="q5">Genena: four platforms live</span></a></li>
       </ul>
@@ -770,6 +771,35 @@ body::before{opacity:.07}
               <div style="text-align:end"><div class="big" style="color:var(--amber)">22</div><div class="lbl" data-i18n="c7.t2">calculations, each open to inspect</div></div>
             </div>
             <div class="chips"><span class="chip" data-i18n="c7.k1">Contract SLA rules</span><span class="chip" data-i18n="c7.k2">Intraday staffing</span><span class="chip" data-i18n="c7.k3">Backlog aging</span><span class="chip" data-i18n="c7.k4">Account P&amp;L</span></div>
+          </div>
+        </article>
+
+        <!-- Evening gap -->
+        <article class="case" id="c-gap">
+          <div class="rv">
+            <span class="tag" data-i18n="tag.built">Built by me</span>
+            <p class="meta"><span data-i18n="c8.m1">Motor and health insurance</span><span>React + Mantine</span><span>GitHub Pages</span></p>
+            <h3 data-i18n="c8.h">Found an evening staffing gap the SLA report was hiding, and closed most of it</h3>
+            <dl>
+              <div><dt data-i18n="lbl.ch">Challenge</dt><dd data-i18n="c8.ch">Policy Review reported 84% SLA against an 85% goal, close enough that nobody looked further. The report counted SLA after exclusions, and 13% of cases were being excluded without approval. Counting every case, the queue was at 74.5%, with breaches clustered between 19:00 and 22:00, when arrivals peak and the rota had thinned out.</dd></div>
+              <div><dt data-i18n="lbl.ap">Approach</dt><dd data-i18n="c8.ap">Rebuilt the dashboard so it opens on every record and shows the after-exclusion figure beside it. Moved two start times from 07:00 and 09:00 to 12:00 and 14:00 to cover the evening peak without adding headcount. Exclusions now need a supervisor's approval and are capped at 10% of a queue, and a live alert fires when a case has used 70% of its SLA. Built with Claude as my coding partner, in React with Mantine.</dd></div>
+              <div><dt data-i18n="lbl.rs">Result</dt><dd data-i18n="c8.rs">On synthetic data for about 33,000 requests: real SLA rose from 74.5% to 80.7%, evening SLA from 73.0% to 82.7%, and exclusions fell from 13.1% to 4.8%. Breaches dropped from about 70 a day to 48. The queue is still 4.3 points short of its goal, and 08:00 to 10:00 lost about 5 points when the early starts moved, so the next step is one extra 08:00 start.</dd></div>
+            </dl>
+            <div class="cta"><a class="btn primary" href="gap-dashboard/"><span data-i18n="c7.demo">Open the dashboard</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+          </div>
+          <div class="viz rv">
+            <div class="viz-cap"><span data-i18n="c8.v">Policy Review, before and after the rota change</span><em data-i18n="syn">Synthetic data</em></div>
+            <div class="flow">
+              <div class="step"><b>1</b><span data-i18n="c8.f1">Reported 84.1%, real 74.5%: exclusions hid 9.6 points</span></div>
+              <div class="step"><b>2</b><span data-i18n="c8.f2">Breaches cluster between 19:00 and 22:00</span></div>
+              <div class="step"><b>3</b><span data-i18n="c8.f3">Two later starts and capped exclusions from 17 Nov</span></div>
+              <div class="route"><span data-i18n="c8.r1">Gap and fix</span><span data-i18n="c8.r2">Live now</span><span data-i18n="c8.r3">Exclusions</span><span data-i18n="c8.r4">Team</span></div>
+            </div>
+            <div class="sla-total">
+              <div><div class="big">+6.2</div><div class="lbl" data-i18n="c8.t1">points of real SLA</div></div>
+              <div style="text-align:end"><div class="big" style="color:var(--amber)">4.8%</div><div class="lbl" data-i18n="c8.t2">of cases excluded, down from 13.1%</div></div>
+            </div>
+            <div class="chips"><span class="chip" data-i18n="c8.k1">Exclusion governance</span><span class="chip" data-i18n="c8.k2">Rota redesign</span><span class="chip" data-i18n="c8.k3">Live breach alerts</span><span class="chip" data-i18n="c8.k4">Mix-adjusted agent SLA</span></div>
           </div>
         </article>
 
@@ -1025,6 +1055,26 @@ var AR={
 "c7.k2":"التوظيف خلال اليوم",
 "c7.k3":"تقادم الأعمال المتراكمة",
 "c7.k4":"ربحية الحساب",
+"q8":"فجوة التوظيف المسائية",
+"c8.m1":"تأمين المركبات والتأمين الصحي",
+"c8.h":"كشفت فجوة توظيف مسائية كان تقرير مستوى الخدمة يخفيها، وأغلقت معظمها",
+"c8.ch":"كان تقرير قائمة مراجعة الوثائق يُظهر مستوى خدمة 84% مقابل هدف 85%، وهو قريب بما يكفي ليتوقف الجميع عن البحث. كان التقرير يحسب مستوى الخدمة بعد الاستثناءات، وكانت 13% من الحالات تُستثنى دون موافقة. وعند احتساب كل الحالات كان مستوى الخدمة 74.5%، وتتركز الإخفاقات بين 19:00 و22:00، حين تبلغ الطلبات ذروتها ويقل عدد الموظفين في الجدول.",
+"c8.ap":"أعدت بناء لوحة البيانات لتفتح على كل السجلات وتعرض الرقم بعد الاستثناءات بجانبه. نقلت موعدَي بدء من 07:00 و09:00 إلى 12:00 و14:00 لتغطية ذروة المساء دون زيادة عدد الموظفين. أصبحت الاستثناءات تحتاج إلى موافقة مشرف بحد أقصى 10% من كل قائمة، ويظهر تنبيه مباشر حين تستهلك حالة 70% من مهلتها. بنيتها مع Claude شريكًا في البرمجة، باستخدام React وMantine.",
+"c8.rs":"على بيانات تجريبية لنحو 33,000 طلب: ارتفع مستوى الخدمة الفعلي من 74.5% إلى 80.7%، والمسائي من 73.0% إلى 82.7%، وانخفضت الاستثناءات من 13.1% إلى 4.8%. وتراجعت الإخفاقات من نحو 70 يوميًا إلى 48. ما زالت القائمة أقل من هدفها بـ4.3 نقطة، وخسرت الفترة من 08:00 إلى 10:00 نحو 5 نقاط بعد نقل موعدَي البدء، لذا فالخطوة التالية موعد بدء إضافي في 08:00.",
+"c8.v":"مراجعة الوثائق قبل تغيير الجدول وبعده",
+"c8.f1":"المعلن 84.1% والفعلي 74.5%: الاستثناءات أخفت 9.6 نقطة",
+"c8.f2":"الإخفاقات تتركز بين 19:00 و22:00",
+"c8.f3":"موعدا بدء لاحقان واستثناءات بسقف محدد منذ 17 نوفمبر",
+"c8.r1":"الفجوة والحل",
+"c8.r2":"الآن مباشرة",
+"c8.r3":"الاستثناءات",
+"c8.r4":"الفريق",
+"c8.t1":"نقطة زيادة في مستوى الخدمة الفعلي",
+"c8.t2":"من الحالات مستثناة، بعد أن كانت 13.1%",
+"c8.k1":"حوكمة الاستثناءات",
+"c8.k2":"إعادة تصميم الجدول",
+"c8.k3":"تنبيهات الإخفاق المباشرة",
+"c8.k4":"مستوى خدمة الموظف المعدّل حسب المزيج",
 "c4.h":"نظام CRM يضمن ألا تُنسى أي متابعة",
 "c4.ch":"لم يكن لدى فريق مقدم الخدمة أي نظام CRM. ومع غياب سجل مشترك لمحادثات العملاء، كان الموظفون يفوّتون المتابعات.",
 "c4.ap":"بنيت «CRM Beta»، تطبيق ويب على Google Apps Script وGoogle Sheets. لكل عميل سجل تواصل واحد، وكل مكالمة يمكن أن تُنشئ متابعة بتاريخ محدد، ويبدأ كل موظف يومه بقائمة المتابعات المستحقة. وتعرض لوحات البيانات المتابعات المفتوحة والمستحقة والمتأخرة لكل موظف.",
