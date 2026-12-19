@@ -244,6 +244,7 @@ section{padding-top:clamp(80px,11vw,140px)}
 .sla-total{display:flex;justify-content:space-between;align-items:flex-end;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
 .sla-total .lbl{font-size:13px;color:var(--muted)}
 #c-portal .sla-total>div:last-child .big{font-size:clamp(28px,4vw,40px);white-space:nowrap}
+[dir=rtl] .sla-total>div:first-child .big{text-align:right}[dir=rtl] .sla-total>div:last-child .big{text-align:left}
 .lb .bar::after{display:none}.lb .me{font-weight:700}.role-txt{font-size:14px;color:var(--muted);margin:0}
 
 /* CRM */
@@ -622,6 +623,7 @@ body::before{opacity:.07}
         <li><a href="#c-portal" style="--c:var(--amber)"><i></i><span data-i18n="q6">Agent portal for a BPO account</span></a></li>
         <li><a href="#c-control" style="--c:var(--amber)"><i></i><span data-i18n="q7">Multi-account control room</span></a></li>
         <li><a href="#c-gap" style="--c:var(--amber)"><i></i><span data-i18n="q8">Evening staffing gap</span></a></li>
+        <li><a href="#c-paper" style="--c:var(--amber)"><i></i><span data-i18n="q9">A morning paper run by an AI newsroom</span></a></li>
         <li><a href="#c-crm" style="--c:var(--amber)"><i></i><span data-i18n="q4">CRM Beta for a KSA healthcare provider</span></a></li>
         <li><a href="#c-genena" style="--c:var(--green)"><i></i><span data-i18n="q5">Genena: four platforms live</span></a></li>
       </ul>
@@ -800,6 +802,35 @@ body::before{opacity:.07}
               <div style="text-align:end"><div class="big" style="color:var(--amber)">4.8%</div><div class="lbl" data-i18n="c8.t2">of cases excluded, down from 13.1%</div></div>
             </div>
             <div class="chips"><span class="chip" data-i18n="c8.k1">Exclusion governance</span><span class="chip" data-i18n="c8.k2">Rota redesign</span><span class="chip" data-i18n="c8.k3">Live breach alerts</span><span class="chip" data-i18n="c8.k4">Mix-adjusted agent SLA</span></div>
+          </div>
+        </article>
+
+        <!-- Morning paper -->
+        <article class="case" id="c-paper">
+          <div class="rv">
+            <span class="tag" data-i18n="tag.own">Personal project</span>
+            <p class="meta"><span data-i18n="c9.m1">News and media</span><span>Gemini API</span><span>Vercel + Firebase</span></p>
+            <h3 data-i18n="c9.h">All my news in one organised morning paper, run by an AI newsroom on free plans</h3>
+            <dl>
+              <div><dt data-i18n="lbl.si">Situation</dt><dd data-i18n="c9.si">I wanted all the news I follow in one organised place every morning: Egypt and the world, business, football, tech, health, arts and my horoscope, in Arabic, sorted by what matters and short enough to read in under an hour. My news came from many sites and feeds, in no order, and I couldn't be sure a summary said only what the source said.</dd></div>
+              <div><dt data-i18n="lbl.ap">Approach</dt><dd data-i18n="c9.ap">Built "Sabah El Kheir" (Good Morning), a daily paper in Arabic and English, with Claude as my coding partner. Every morning a scheduled job reads about 40 news, sports, arts and culture sources, plus weather, currencies and charts. Gemini then works as an editorial team of written roles: a picker, headline editors, a summary desk, reviewers, simulated readers and newsroom veterans, about 40 calls an issue. The code has the last word: links and dates come from the source, a story with a number its source doesn't have is cut, and nothing is published unless every check passes. A health check runs an hour before each issue and raises an alert if a source or key breaks. I then opened it to other readers: they sign in with Google, answer a few setup questions and get the paper with their name on the masthead, their sign, their city's weather, their sections and one of four styles.</dd></div>
+              <div><dt data-i18n="lbl.rs">Result</dt><dd data-i18n="c9.rs">My own paper and a reader edition are both live, with morning alerts, share cards and links to earlier stories on the same subject. Everything runs on free plans. One shared issue a day keeps the AI calls the same however many people read it, so it stays inside the free daily limits. When scheduled runs started arriving hours late, the morning start moved to a second timer, with a guard against duplicate issues. Reader data is kept small: no email or birth date is stored, setup asks how you like to read rather than anything about health, and readers can delete their data with one button.</dd></div>
+            </dl>
+            <div class="cta"><a class="btn primary" href="https://sabah-elkheir-readers.vercel.app/" target="_blank" rel="noopener"><span data-i18n="c9.demo">Open the paper</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+          </div>
+          <div class="viz rv">
+            <div class="viz-cap"><span data-i18n="c9.v">How each morning's issue is made</span></div>
+            <div class="flow">
+              <div class="step"><b>1</b><span data-i18n="c9.f1">5:00 Cairo: health check on sources, AI key and database</span></div>
+              <div class="step"><b>2</b><span data-i18n="c9.f2">6:00: about 40 sources read, then the AI editorial desks</span></div>
+              <div class="step"><b>3</b><span data-i18n="c9.f3">Code checks every link, date and number, then publishes</span></div>
+              <div class="route"><span data-i18n="c9.r1">Your name</span><span data-i18n="c9.r2">Your sign</span><span data-i18n="c9.r3">Your city</span><span data-i18n="c9.r4">Your sections</span></div>
+            </div>
+            <div class="sla-total">
+              <div><div class="big">40</div><div class="lbl" data-i18n="c9.t1">AI desk calls in a typical issue</div></div>
+              <div style="text-align:end"><div class="big" style="color:var(--amber)">0</div><div class="lbl" data-i18n="c9.t2">paid services</div></div>
+            </div>
+            <div class="chips"><span class="chip" data-i18n="c9.k1">Written role briefs</span><span class="chip" data-i18n="c9.k2">Source checks</span><span class="chip" data-i18n="c9.k3">Pre-run health check</span><span class="chip" data-i18n="c9.k4">Minimal reader data</span></div>
           </div>
         </article>
 
@@ -1075,6 +1106,29 @@ var AR={
 "c8.k2":"إعادة تصميم الجدول",
 "c8.k3":"تنبيهات الإخفاق المباشرة",
 "c8.k4":"مستوى خدمة الموظف المعدّل حسب المزيج",
+"q9":"جريدة صباحية يديرها فريق تحرير بالذكاء الاصطناعي",
+"tag.own":"مشروع شخصي",
+"lbl.si":"الموقف",
+"c9.m1":"الأخبار والإعلام",
+"c9.h":"كل أخباري في جريدة صباحية واحدة منظمة، يديرها فريق تحرير بالذكاء الاصطناعي على خطط مجانية",
+"c9.si":"أردت أن أجد كل الأخبار التي أتابعها في مكان واحد منظم كل صباح: مصر والعالم، والاقتصاد، وكرة القدم، والتقنية، والصحة، والفنون، وبرجي، بالعربية، مرتبة حسب الأهمية وقصيرة بما يكفي لأقرأها في أقل من ساعة. كانت أخباري تأتي من مواقع وصفحات كثيرة بلا ترتيب، ولم أكن أضمن أن الملخص يقول ما في المصدر فقط.",
+"c9.ap":"بنيت «صباح الخير»، جريدة يومية بالعربية والإنجليزية، مع Claude شريكًا في البرمجة. كل صباح تقرأ مهمة مجدولة نحو 40 مصدرًا للأخبار والرياضة والفنون والثقافة، إلى جانب الطقس والعملات وقوائم الأكثر رواجًا. ثم يعمل Gemini كفريق تحرير من أدوار مكتوبة: منتقٍ، ومحررو عناوين، وديسك للملخصات، ومراجعون، وقراء افتراضيون، وصحفيون مخضرمون، بنحو 40 طلبًا لكل عدد. والكلمة الأخيرة للكود: الروابط والتواريخ تُؤخذ من المصدر، والخبر الذي فيه رقم غير موجود في مصدره يُحذف، ولا يُنشر شيء ما لم تنجح كل الفحوص. ويعمل فحص فني قبل كل عدد بساعة، ويرسل تنبيهًا إذا تعطل مصدر أو مفتاح. بعد ذلك فتحتها لقراء آخرين: يدخل القارئ بحساب جوجل، ويجيب عن أسئلة قليلة، فتصله الجريدة باسمه في رأس الصفحة، وببرجه، وطقس مدينته، وأقسامه المفضلة، وبواحد من أربعة أشكال.",
+"c9.rs":"جريدتي الخاصة ونسخة القراء تعملان الآن، مع تنبيه صباحي، وبطاقات للمشاركة، وروابط لأخبار سابقة عن الموضوع نفسه. كل شيء يعمل على خطط مجانية. عدد واحد مشترك كل يوم يجعل طلبات الذكاء الاصطناعي ثابتة مهما زاد عدد القراء، فيبقى ضمن الحدود اليومية المجانية. وحين بدأت المهام المجدولة تتأخر ساعات، نُقل تشغيل الصباح إلى مؤقت ثانٍ مع حماية من تكرار العدد. وبيانات القراء في أضيق حد: لا يُحفظ بريد إلكتروني ولا تاريخ ميلاد، وأسئلة الإعداد تسأل عن طريقة القراءة المفضلة لا عن الصحة، ويستطيع القارئ مسح بياناته بزر واحد.",
+"c9.demo":"افتح الجريدة",
+"c9.v":"كيف يُجهَّز عدد كل صباح",
+"c9.f1":"5:00 بتوقيت القاهرة: فحص فني للمصادر ومفتاح الذكاء الاصطناعي وقاعدة البيانات",
+"c9.f2":"6:00: قراءة نحو 40 مصدرًا، ثم ديسكات التحرير بالذكاء الاصطناعي",
+"c9.f3":"الكود يفحص كل رابط وتاريخ ورقم، ثم ينشر",
+"c9.r1":"اسمك",
+"c9.r2":"برجك",
+"c9.r3":"مدينتك",
+"c9.r4":"أقسامك",
+"c9.t1":"طلبًا للذكاء الاصطناعي في العدد المعتاد",
+"c9.t2":"خدمات مدفوعة",
+"c9.k1":"أدوار مكتوبة لكل محرر",
+"c9.k2":"مطابقة المصادر",
+"c9.k3":"فحص فني قبل التشغيل",
+"c9.k4":"أقل قدر من بيانات القراء",
 "c4.h":"نظام CRM يضمن ألا تُنسى أي متابعة",
 "c4.ch":"لم يكن لدى فريق مقدم الخدمة أي نظام CRM. ومع غياب سجل مشترك لمحادثات العملاء، كان الموظفون يفوّتون المتابعات.",
 "c4.ap":"بنيت «CRM Beta»، تطبيق ويب على Google Apps Script وGoogle Sheets. لكل عميل سجل تواصل واحد، وكل مكالمة يمكن أن تُنشئ متابعة بتاريخ محدد، ويبدأ كل موظف يومه بقائمة المتابعات المستحقة. وتعرض لوحات البيانات المتابعات المفتوحة والمستحقة والمتأخرة لكل موظف.",
