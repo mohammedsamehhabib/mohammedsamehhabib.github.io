@@ -518,6 +518,12 @@ body::before{opacity:.07}
   [dir=rtl] .tl{padding:24px 52px 4px 18px}
   .tl::before,.tl .fill{inset-inline-start:25px;top:30px}
 }
+.flags{display:grid;gap:8px}
+.flag{display:grid;grid-template-columns:8px 1fr auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel-2);font-size:14px}
+.flag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.flag em{font-style:normal;font-size:12px;padding:2px 8px;border-radius:99px;color:var(--c);border:1px solid currentColor;white-space:nowrap}
+#c-review .flow .step b{font-size:14px;min-width:24px}
+#c-review .rev-pane[hidden]{display:none}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .board,.viz,.calc,.path,.case,.queue,.rec,.cert,.cbox,.svc,.kit,.tl,.nav .wrap{background:color-mix(in srgb,var(--ink) 80%,#fff 6%)}
 }
@@ -621,6 +627,7 @@ body::before{opacity:.07}
         <li><a href="#c-tabby" style="--c:var(--green)"><i></i><span data-i18n="q2">Tabby: at-risk partner unit</span></a></li>
         <li><a href="#c-sla" style="--c:var(--amber)"><i></i><span data-i18n="q3">SLA exclusions dashboard</span></a></li>
         <li><a href="#c-portal" style="--c:var(--amber)"><i></i><span data-i18n="q6">Agent portal for a BPO account</span></a></li>
+        <li><a href="#c-review" style="--c:var(--amber)"><i></i><span data-i18n="q10">Ops review with an AI analyst team</span></a></li>
         <li><a href="#c-control" style="--c:var(--amber)"><i></i><span data-i18n="q7">Multi-account control room</span></a></li>
         <li><a href="#c-gap" style="--c:var(--amber)"><i></i><span data-i18n="q8">Evening staffing gap</span></a></li>
         <li><a href="#c-paper" style="--c:var(--amber)"><i></i><span data-i18n="q9">A morning paper run by an AI newsroom</span></a></li>
@@ -744,6 +751,46 @@ body::before{opacity:.07}
             <p class="role-txt" data-i18n="c6.t0">Their own numbers, rank and failed QA points, plus the team's adherence and quality. No exports.</p>
             <p class="role-txt" hidden data-i18n="c6.t1">Every dashboard for the whole team. No admin page.</p>
             <p class="role-txt" hidden data-i18n="c6.t2">Everything, plus user approval, roles, a live access log and a preview of any agent's view.</p>
+          </div>
+        </article>
+
+        <!-- Ops review -->
+        <article class="case" id="c-review">
+          <div class="rv">
+            <span class="tag" data-i18n="tag.built">Built by me</span>
+            <p class="meta"><span data-i18n="c10.m1">BPO account</span><span>Cloudflare</span><span data-i18n="c10.m2">AI analyst team</span></p>
+            <h3 data-i18n="c10.h">An ops review that explains the numbers, written by a team of AI analysts I set up</h3>
+            <dl>
+              <div><dt data-i18n="lbl.ch">Challenge</dt><dd data-i18n="c10.ch">A mid-month review meant pulling the same figures by hand from a workbook of tens of thousands of queue records. The reports said what happened, not why or what to do next. Review and escalation queues were being read on SLA when what matters for them is handling time, so the real story sat in the wrong number.</dd></div>
+              <div><dt data-i18n="lbl.ap">Approach</dt><dd data-i18n="c10.ap">Added an Ops Review page to the account portal, for team leaders and management only. Pick any period and it works everything out live from the source sheets, read only: volume, handling time per queue, SLA for the two time-bound queues, escalations a day, load per reviewer and QA. Every figure shows before and after exclusions and against the comparison period. Thirteen written rules raise flags, such as handling time moving 5% either way, exclusions lifting SLA by 5 points or more, or records over 24 hours with no exclusion reason. On top sits the work of an AI analyst team I designed with Claude: 17 written roles, from team leader, WFM and quality to reporting, a report writer and a CEO and COO reviewer. They read the same data, check each other's figures and write the summary, what needs me, the drivers and the actions with owners. The page checks their figures against the live ones and says when they differ.</dd></div>
+              <div><dt data-i18n="lbl.rs">Result</dt><dd data-i18n="c10.rs">Team leaders, management and I open one page for any period instead of rebuilding the numbers by hand. Handling time is worked out in seconds and shown as hours, minutes and seconds, nothing is filled in when data is missing, and CSV exports keep the seconds. Each run of the team also emails a short dashboard and a three-page management PDF. On its first runs it raised items for follow-up: a peak day with untagged exclusions, a 100% QA pass rate that needed a calibration check, and a schedule that listed only part of the team. The panel here uses made-up data.</dd></div>
+            </dl>
+            <div class="cta"><a class="btn" href="#contact"><span data-i18n="c4.demo">Ask me for a demo</span></a></div>
+          </div>
+          <div class="viz rv">
+            <div class="viz-cap"><span data-i18n="c10.v">What the page raises for a period</span><em data-i18n="syn">Synthetic data</em></div>
+            <div class="seg" id="revSeg" role="group" aria-label="Review view">
+              <button type="button" aria-pressed="true" data-p="0" data-i18n="c10.s0">Rule flags</button>
+              <button type="button" aria-pressed="false" data-p="1" data-i18n="c10.s1">Team analysis</button>
+            </div>
+            <div class="flags rev-pane">
+              <div class="flag" style="--c:var(--red)"><span data-i18n="c10.f1">Review queue handling time is 00:11:05, up 7.2% on the comparison period</span><em data-i18n="c10.bad">Act</em></div>
+              <div class="flag" style="--c:var(--red)"><span data-i18n="c10.f2">9 records took over 24 hours with no exclusion reason</span><em data-i18n="c10.bad">Act</em></div>
+              <div class="flag" style="--c:var(--amber)"><span data-i18n="c10.f3">Time-bound queue SLA is 91.4% on all records and 97.0% after exclusions</span><em data-i18n="c10.watch">Watch</em></div>
+              <div class="flag" style="--c:var(--amber)"><span data-i18n="c10.f4">QA pass rate is 100% on 600 audits, worth a calibration check</span><em data-i18n="c10.watch">Watch</em></div>
+              <div class="flag" style="--c:var(--green)"><span data-i18n="c10.f5">Escalations are down to 31.5 a day from 36.0</span><em data-i18n="c10.good">Good</em></div>
+            </div>
+            <div class="flow rev-pane" hidden>
+              <div class="step"><b>P1</b><span data-i18n="c10.a1">Tag the 9 long records before the client review. Owner: team leader</span></div>
+              <div class="step"><b>P2</b><span data-i18n="c10.a2">Add an afternoon start on the two heaviest days. Owner: WFM</span></div>
+              <div class="step"><b>P3</b><span data-i18n="c10.a3">Run a QA calibration session this week. Owner: quality lead</span></div>
+              <p class="role-txt" data-i18n="c10.coo">COO view: the slower days came from workload, not skill. Fix the rota before coaching.</p>
+            </div>
+            <div class="sla-total">
+              <div><div class="big">13</div><div class="lbl" data-i18n="c10.t1">written flag rules</div></div>
+              <div style="text-align:end"><div class="big" style="color:var(--amber)">17</div><div class="lbl" data-i18n="c10.t2">AI analyst roles, each with a brief</div></div>
+            </div>
+            <div class="chips"><span class="chip" data-i18n="c10.k1">AHT in seconds</span><span class="chip" data-i18n="c10.k2">Actual vs adjusted</span><span class="chip" data-i18n="c10.k3">Rule-based flags</span><span class="chip" data-i18n="c10.k4">Figures checked twice</span></div>
           </div>
         </article>
 
@@ -1129,6 +1176,34 @@ var AR={
 "c9.k2":"مطابقة المصادر",
 "c9.k3":"فحص فني قبل التشغيل",
 "c9.k4":"أقل قدر من بيانات القراء",
+"q10":"مراجعة تشغيلية بفريق محللين بالذكاء الاصطناعي",
+"c10.m1":"حساب تعهيد",
+"c10.m2":"فريق محللين بالذكاء الاصطناعي",
+"c10.h":"مراجعة تشغيلية تشرح الأرقام، يكتبها فريق محللين بالذكاء الاصطناعي صممته",
+"c10.ch":"كانت مراجعة منتصف الشهر تعني سحب الأرقام نفسها يدويًا من ملف فيه عشرات الآلاف من سجلات قوائم الانتظار. كانت التقارير تقول ما حدث، لا لماذا حدث ولا ما الخطوة التالية. وكانت قوائم المراجعة والتصعيد تُقرأ بمستوى الخدمة، بينما المهم فيها مدة المعالجة، فكانت الصورة الحقيقية في الرقم الخطأ.",
+"c10.ap":"أضفت صفحة «المراجعة التشغيلية» إلى بوابة الحساب، لقادة الفرق والإدارة فقط. تختار أي فترة فتحسب الصفحة كل شيء مباشرة من الملفات الأصلية دون تعديلها: الحجم، ومدة المعالجة لكل قائمة، ومستوى الخدمة للقائمتين المرتبطتين بحد زمني، والتصعيدات في اليوم، وحمل كل مراجع، والجودة. كل رقم يظهر قبل الاستثناءات وبعدها ومقارنة بالفترة السابقة. وتطلق 13 قاعدة مكتوبة تنبيهات، مثل تغير مدة المعالجة 5% في أي اتجاه، أو رفع الاستثناءات لمستوى الخدمة 5 نقاط أو أكثر، أو سجلات تجاوزت 24 ساعة بلا سبب استثناء. وفوق ذلك يظهر عمل فريق محللين بالذكاء الاصطناعي صممته مع Claude: 17 دورًا مكتوبًا، من قائد الفريق وتخطيط القوى العاملة والجودة إلى التقارير وكاتب التقرير ومراجعَين بعين الرئيس التنفيذي ومدير العمليات. يقرأ الفريق البيانات نفسها، ويراجع كل دور أرقام غيره، ثم يكتب الملخص وما يحتاج قراري والأسباب والإجراءات مع المسؤول عن كل منها. وتقارن الصفحة أرقامهم بالأرقام المباشرة وتنبّه إذا اختلفت.",
+"c10.rs":"قادة الفرق والإدارة وأنا نفتح صفحة واحدة لأي فترة بدل إعادة بناء الأرقام يدويًا. تُحسب مدة المعالجة بالثواني وتُعرض بالساعات والدقائق والثواني، ولا يُملأ أي رقم ناقص، وملفات CSV تحتفظ بالثواني. وكل تشغيل للفريق يرسل أيضًا لوحة مختصرة بالبريد وتقريرًا للإدارة من ثلاث صفحات. وفي أول تشغيلاته رصد بنودًا للمتابعة: يوم ذروة فيه استثناءات بلا سبب، ونسبة نجاح 100% في الجودة تحتاج جلسة معايرة، وجدول لا يضم إلا جزءًا من الفريق. اللوحة هنا ببيانات افتراضية.",
+"c10.v":"ما تطرحه الصفحة لفترة ما",
+"c10.s0":"تنبيهات القواعد",
+"c10.s1":"تحليل الفريق",
+"c10.f1":"مدة المعالجة في قائمة المراجعة 00:11:05، بزيادة 7.2% عن فترة المقارنة",
+"c10.f2":"9 سجلات تجاوزت 24 ساعة بلا سبب استثناء",
+"c10.f3":"مستوى الخدمة في القائمة المرتبطة بحد زمني 91.4% على كل السجلات و97.0% بعد الاستثناءات",
+"c10.f4":"نسبة النجاح في الجودة 100% على 600 تقييم، وتستحق جلسة معايرة",
+"c10.f5":"التصعيدات انخفضت إلى 31.5 في اليوم بعد أن كانت 36.0",
+"c10.bad":"إجراء",
+"c10.watch":"متابعة",
+"c10.good":"جيد",
+"c10.a1":"تصنيف السجلات الطويلة التسعة قبل مراجعة العميل. المسؤول: قائد الفريق",
+"c10.a2":"إضافة وردية تبدأ بعد الظهر في أثقل يومين. المسؤول: تخطيط القوى العاملة",
+"c10.a3":"جلسة معايرة للجودة هذا الأسبوع. المسؤول: قائد الجودة",
+"c10.coo":"رأي مدير العمليات: الأيام الأبطأ سببها حجم العمل لا المهارة. أصلحوا الجدول قبل التدريب.",
+"c10.t1":"قاعدة تنبيه مكتوبة",
+"c10.t2":"دورًا لمحللين بالذكاء الاصطناعي، لكل منها مهام مكتوبة",
+"c10.k1":"مدة المعالجة بالثواني",
+"c10.k2":"الفعلي مقابل المعدّل",
+"c10.k3":"تنبيهات بقواعد مكتوبة",
+"c10.k4":"الأرقام مراجعة مرتين",
 "c4.h":"نظام CRM يضمن ألا تُنسى أي متابعة",
 "c4.ch":"لم يكن لدى فريق مقدم الخدمة أي نظام CRM. ومع غياب سجل مشترك لمحادثات العملاء، كان الموظفون يفوّتون المتابعات.",
 "c4.ap":"بنيت «CRM Beta»، تطبيق ويب على Google Apps Script وGoogle Sheets. لكل عميل سجل تواصل واحد، وكل مكالمة يمكن أن تُنشئ متابعة بتاريخ محدد، ويبدأ كل موظف يومه بقائمة المتابعات المستحقة. وتعرض لوحات البيانات المتابعات المفتوحة والمستحقة والمتأخرة لكل موظف.",
@@ -1290,6 +1365,7 @@ once(slaRows,function(){if(reduce)return;setTimeout(function(){document.querySel
 
 /* ---------------- Portal roles ---------------- */
 document.getElementById('roleSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});document.querySelectorAll('#c-portal .role-txt').forEach(function(p,i){p.hidden=i!=b.dataset.r;});});
+document.getElementById('revSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});document.querySelectorAll('#c-review .rev-pane').forEach(function(p,i){p.hidden=i!=b.dataset.p;});});
 
 /* ---------------- CRM follow-ups ---------------- */
 var fu=document.getElementById('fu'),fuOpen=document.getElementById('fuOpen');
