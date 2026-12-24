@@ -1,0 +1,7211 @@
+d,queue_id,contact_reason,contacts_handled
+0,Q1,Card declined,498
+0,Q1,Transfer delayed,330
+0,Q1,Refund status,276
+0,Q1,Card replacement,257
+0,Q1,Fees and charges,170
+1,Q1,Card declined,550
+1,Q1,Transfer delayed,415
+1,Q1,Refund status,310
+1,Q1,Card replacement,256
+1,Q1,Fees and charges,195
+2,Q1,Card declined,493
+2,Q1,Transfer delayed,319
+2,Q1,Refund status,269
+2,Q1,Card replacement,226
+2,Q1,Fees and charges,154
+3,Q1,Card declined,482
+3,Q1,Transfer delayed,358
+3,Q1,Refund status,276
+3,Q1,Card replacement,216
+3,Q1,Fees and charges,174
+4,Q1,Card declined,475
+4,Q1,Transfer delayed,368
+4,Q1,Refund status,272
+4,Q1,Card replacement,216
+4,Q1,Fees and charges,154
+5,Q1,Card declined,337
+5,Q1,Transfer delayed,260
+5,Q1,Refund status,217
+5,Q1,Card replacement,137
+5,Q1,Fees and charges,131
+6,Q1,Card declined,376
+6,Q1,Transfer delayed,311
+6,Q1,Refund status,219
+6,Q1,Card replacement,189
+6,Q1,Fees and charges,124
+7,Q1,Card declined,520
+7,Q1,Transfer delayed,381
+7,Q1,Refund status,314
+7,Q1,Card replacement,234
+7,Q1,Fees and charges,177
+8,Q1,Card declined,495
+8,Q1,Transfer delayed,374
+8,Q1,Refund status,295
+8,Q1,Card replacement,224
+8,Q1,Fees and charges,164
+9,Q1,Card declined,510
+9,Q1,Transfer delayed,307
+9,Q1,Refund status,273
+9,Q1,Card replacement,211
+9,Q1,Fees and charges,172
+10,Q1,Card declined,437
+10,Q1,Transfer delayed,332
+10,Q1,Refund status,254
+10,Q1,Card replacement,207
+10,Q1,Fees and charges,156
+11,Q1,Card declined,508
+11,Q1,Transfer delayed,348
+11,Q1,Refund status,294
+11,Q1,Card replacement,233
+11,Q1,Fees and charges,153
+12,Q1,Card declined,339
+12,Q1,Transfer delayed,251
+12,Q1,Refund status,200
+12,Q1,Card replacement,156
+12,Q1,Fees and charges,138
+13,Q1,Card declined,450
+13,Q1,Transfer delayed,336
+13,Q1,Refund status,244
+13,Q1,Card replacement,189
+13,Q1,Fees and charges,136
+14,Q1,Card declined,489
+14,Q1,Transfer delayed,390
+14,Q1,Refund status,260
+14,Q1,Card replacement,240
+14,Q1,Fees and charges,154
+15,Q1,Card declined,537
+15,Q1,Transfer delayed,393
+15,Q1,Refund status,285
+15,Q1,Card replacement,239
+15,Q1,Fees and charges,167
+16,Q1,Card declined,461
+16,Q1,Transfer delayed,356
+16,Q1,Refund status,280
+16,Q1,Card replacement,234
+16,Q1,Fees and charges,132
+17,Q1,Card declined,485
+17,Q1,Transfer delayed,368
+17,Q1,Refund status,266
+17,Q1,Card replacement,239
+17,Q1,Fees and charges,182
+18,Q1,Card declined,486
+18,Q1,Transfer delayed,410
+18,Q1,Refund status,273
+18,Q1,Card replacement,244
+18,Q1,Fees and charges,204
+19,Q1,Card declined,360
+19,Q1,Transfer delayed,304
+19,Q1,Refund status,234
+19,Q1,Card replacement,168
+19,Q1,Fees and charges,105
+20,Q1,Card declined,413
+20,Q1,Transfer delayed,281
+20,Q1,Refund status,231
+20,Q1,Card replacement,209
+20,Q1,Fees and charges,132
+21,Q1,Card declined,566
+21,Q1,Transfer delayed,422
+21,Q1,Refund status,323
+21,Q1,Card replacement,228
+21,Q1,Fees and charges,203
+22,Q1,Card declined,460
+22,Q1,Transfer delayed,392
+22,Q1,Refund status,304
+22,Q1,Card replacement,267
+22,Q1,Fees and charges,168
+23,Q1,Card declined,479
+23,Q1,Transfer delayed,334
+23,Q1,Refund status,259
+23,Q1,Card replacement,221
+23,Q1,Fees and charges,145
+24,Q1,Card declined,504
+24,Q1,Transfer delayed,372
+24,Q1,Refund status,275
+24,Q1,Card replacement,220
+24,Q1,Fees and charges,162
+25,Q1,Card declined,524
+25,Q1,Transfer delayed,392
+25,Q1,Refund status,281
+25,Q1,Card replacement,247
+25,Q1,Fees and charges,144
+26,Q1,Card declined,413
+26,Q1,Transfer delayed,301
+26,Q1,Refund status,228
+26,Q1,Card replacement,187
+26,Q1,Fees and charges,139
+27,Q1,Card declined,428
+27,Q1,Transfer delayed,310
+27,Q1,Refund status,214
+27,Q1,Card replacement,221
+27,Q1,Fees and charges,156
+28,Q1,Card declined,503
+28,Q1,Transfer delayed,352
+28,Q1,Refund status,290
+28,Q1,Card replacement,231
+28,Q1,Fees and charges,179
+29,Q1,Card declined,513
+29,Q1,Transfer delayed,405
+29,Q1,Refund status,313
+29,Q1,Card replacement,252
+29,Q1,Fees and charges,177
+30,Q1,Card declined,377
+30,Q1,Transfer delayed,319
+30,Q1,Refund status,254
+30,Q1,Card replacement,215
+30,Q1,Fees and charges,157
+31,Q1,Card declined,487
+31,Q1,Transfer delayed,363
+31,Q1,Refund status,277
+31,Q1,Card replacement,210
+31,Q1,Fees and charges,157
+32,Q1,Card declined,513
+32,Q1,Transfer delayed,348
+32,Q1,Refund status,275
+32,Q1,Card replacement,239
+32,Q1,Fees and charges,170
+33,Q1,Card declined,376
+33,Q1,Transfer delayed,288
+33,Q1,Refund status,215
+33,Q1,Card replacement,179
+33,Q1,Fees and charges,149
+34,Q1,Card declined,493
+34,Q1,Transfer delayed,371
+34,Q1,Refund status,261
+34,Q1,Card replacement,235
+34,Q1,Fees and charges,140
+35,Q1,Card declined,572
+35,Q1,Transfer delayed,403
+35,Q1,Refund status,292
+35,Q1,Card replacement,237
+35,Q1,Fees and charges,173
+36,Q1,Card declined,525
+36,Q1,Transfer delayed,401
+36,Q1,Refund status,313
+36,Q1,Card replacement,244
+36,Q1,Fees and charges,170
+37,Q1,Card declined,477
+37,Q1,Transfer delayed,362
+37,Q1,Refund status,255
+37,Q1,Card replacement,208
+37,Q1,Fees and charges,158
+38,Q1,Card declined,504
+38,Q1,Transfer delayed,377
+38,Q1,Refund status,295
+38,Q1,Card replacement,219
+38,Q1,Fees and charges,176
+39,Q1,Card declined,437
+39,Q1,Transfer delayed,374
+39,Q1,Refund status,243
+39,Q1,Card replacement,215
+39,Q1,Fees and charges,168
+40,Q1,Card declined,392
+40,Q1,Transfer delayed,246
+40,Q1,Refund status,193
+40,Q1,Card replacement,164
+40,Q1,Fees and charges,108
+41,Q1,Card declined,460
+41,Q1,Transfer delayed,319
+41,Q1,Refund status,236
+41,Q1,Card replacement,211
+41,Q1,Fees and charges,150
+42,Q1,Card declined,545
+42,Q1,Transfer delayed,405
+42,Q1,Refund status,300
+42,Q1,Card replacement,247
+42,Q1,Fees and charges,209
+43,Q1,Card declined,454
+43,Q1,Transfer delayed,373
+43,Q1,Refund status,265
+43,Q1,Card replacement,226
+43,Q1,Fees and charges,160
+44,Q1,Card declined,398
+44,Q1,Transfer delayed,313
+44,Q1,Refund status,252
+44,Q1,Card replacement,202
+44,Q1,Fees and charges,126
+45,Q1,Card declined,489
+45,Q1,Transfer delayed,374
+45,Q1,Refund status,268
+45,Q1,Card replacement,224
+45,Q1,Fees and charges,164
+46,Q1,Card declined,487
+46,Q1,Transfer delayed,332
+46,Q1,Refund status,267
+46,Q1,Card replacement,225
+46,Q1,Fees and charges,146
+47,Q1,Card declined,411
+47,Q1,Transfer delayed,276
+47,Q1,Refund status,222
+47,Q1,Card replacement,188
+47,Q1,Fees and charges,143
+48,Q1,Card declined,400
+48,Q1,Transfer delayed,335
+48,Q1,Refund status,250
+48,Q1,Card replacement,172
+48,Q1,Fees and charges,144
+49,Q1,Card declined,513
+49,Q1,Transfer delayed,353
+49,Q1,Refund status,297
+49,Q1,Card replacement,253
+49,Q1,Fees and charges,176
+50,Q1,Card declined,607
+50,Q1,Transfer delayed,443
+50,Q1,Refund status,340
+50,Q1,Card replacement,283
+50,Q1,Fees and charges,201
+51,Q1,Card declined,451
+51,Q1,Transfer delayed,300
+51,Q1,Refund status,239
+51,Q1,Card replacement,200
+51,Q1,Fees and charges,158
+52,Q1,Card declined,455
+52,Q1,Transfer delayed,333
+52,Q1,Refund status,299
+52,Q1,Card replacement,218
+52,Q1,Fees and charges,166
+53,Q1,Card declined,452
+53,Q1,Transfer delayed,362
+53,Q1,Refund status,268
+53,Q1,Card replacement,200
+53,Q1,Fees and charges,162
+54,Q1,Card declined,389
+54,Q1,Transfer delayed,299
+54,Q1,Refund status,210
+54,Q1,Card replacement,173
+54,Q1,Fees and charges,138
+55,Q1,Card declined,381
+55,Q1,Transfer delayed,312
+55,Q1,Refund status,223
+55,Q1,Card replacement,181
+55,Q1,Fees and charges,137
+56,Q1,Card declined,483
+56,Q1,Transfer delayed,361
+56,Q1,Refund status,305
+56,Q1,Card replacement,214
+56,Q1,Fees and charges,170
+57,Q1,Card declined,588
+57,Q1,Transfer delayed,384
+57,Q1,Refund status,327
+57,Q1,Card replacement,231
+57,Q1,Fees and charges,207
+58,Q1,Card declined,468
+58,Q1,Transfer delayed,340
+58,Q1,Refund status,259
+58,Q1,Card replacement,219
+58,Q1,Fees and charges,146
+59,Q1,Card declined,452
+59,Q1,Transfer delayed,402
+59,Q1,Refund status,290
+59,Q1,Card replacement,221
+59,Q1,Fees and charges,161
+60,Q1,Card declined,447
+60,Q1,Transfer delayed,329
+60,Q1,Refund status,251
+60,Q1,Card replacement,203
+60,Q1,Fees and charges,155
+61,Q1,Card declined,360
+61,Q1,Transfer delayed,268
+61,Q1,Refund status,171
+61,Q1,Card replacement,149
+61,Q1,Fees and charges,122
+62,Q1,Card declined,430
+62,Q1,Transfer delayed,300
+62,Q1,Refund status,238
+62,Q1,Card replacement,166
+62,Q1,Fees and charges,128
+63,Q1,Card declined,503
+63,Q1,Transfer delayed,421
+63,Q1,Refund status,266
+63,Q1,Card replacement,244
+63,Q1,Fees and charges,160
+64,Q1,Card declined,530
+64,Q1,Transfer delayed,402
+64,Q1,Refund status,287
+64,Q1,Card replacement,244
+64,Q1,Fees and charges,162
+65,Q1,Card declined,412
+65,Q1,Transfer delayed,313
+65,Q1,Refund status,244
+65,Q1,Card replacement,212
+65,Q1,Fees and charges,156
+66,Q1,Card declined,450
+66,Q1,Transfer delayed,382
+66,Q1,Refund status,245
+66,Q1,Card replacement,216
+66,Q1,Fees and charges,158
+67,Q1,Card declined,413
+67,Q1,Transfer delayed,331
+67,Q1,Refund status,264
+67,Q1,Card replacement,193
+67,Q1,Fees and charges,169
+68,Q1,Card declined,349
+68,Q1,Transfer delayed,265
+68,Q1,Refund status,195
+68,Q1,Card replacement,144
+68,Q1,Fees and charges,120
+69,Q1,Card declined,430
+69,Q1,Transfer delayed,345
+69,Q1,Refund status,274
+69,Q1,Card replacement,231
+69,Q1,Fees and charges,153
+70,Q1,Card declined,585
+70,Q1,Transfer delayed,428
+70,Q1,Refund status,322
+70,Q1,Card replacement,271
+70,Q1,Fees and charges,190
+71,Q1,Card declined,518
+71,Q1,Transfer delayed,352
+71,Q1,Refund status,326
+71,Q1,Card replacement,233
+71,Q1,Fees and charges,175
+72,Q1,Card declined,437
+72,Q1,Transfer delayed,350
+72,Q1,Refund status,254
+72,Q1,Card replacement,218
+72,Q1,Fees and charges,129
+73,Q1,Card declined,483
+73,Q1,Transfer delayed,363
+73,Q1,Refund status,252
+73,Q1,Card replacement,215
+73,Q1,Fees and charges,180
+74,Q1,Card declined,509
+74,Q1,Transfer delayed,393
+74,Q1,Refund status,274
+74,Q1,Card replacement,236
+74,Q1,Fees and charges,170
+75,Q1,Card declined,433
+75,Q1,Transfer delayed,312
+75,Q1,Refund status,204
+75,Q1,Card replacement,177
+75,Q1,Fees and charges,112
+76,Q1,Card declined,447
+76,Q1,Transfer delayed,331
+76,Q1,Refund status,241
+76,Q1,Card replacement,205
+76,Q1,Fees and charges,145
+77,Q1,Card declined,544
+77,Q1,Transfer delayed,396
+77,Q1,Refund status,317
+77,Q1,Card replacement,235
+77,Q1,Fees and charges,193
+78,Q1,Card declined,551
+78,Q1,Transfer delayed,422
+78,Q1,Refund status,329
+78,Q1,Card replacement,279
+78,Q1,Fees and charges,192
+79,Q1,Card declined,422
+79,Q1,Transfer delayed,332
+79,Q1,Refund status,245
+79,Q1,Card replacement,200
+79,Q1,Fees and charges,147
+80,Q1,Card declined,448
+80,Q1,Transfer delayed,337
+80,Q1,Refund status,224
+80,Q1,Card replacement,227
+80,Q1,Fees and charges,164
+81,Q1,Card declined,393
+81,Q1,Transfer delayed,291
+81,Q1,Refund status,203
+81,Q1,Card replacement,181
+81,Q1,Fees and charges,147
+82,Q1,Card declined,417
+82,Q1,Transfer delayed,308
+82,Q1,Refund status,215
+82,Q1,Card replacement,190
+82,Q1,Fees and charges,115
+83,Q1,Card declined,419
+83,Q1,Transfer delayed,347
+83,Q1,Refund status,221
+83,Q1,Card replacement,223
+83,Q1,Fees and charges,160
+84,Q1,Card declined,476
+84,Q1,Transfer delayed,353
+84,Q1,Refund status,270
+84,Q1,Card replacement,225
+84,Q1,Fees and charges,159
+85,Q1,Card declined,540
+85,Q1,Transfer delayed,368
+85,Q1,Refund status,285
+85,Q1,Card replacement,217
+85,Q1,Fees and charges,181
+86,Q1,Card declined,433
+86,Q1,Transfer delayed,319
+86,Q1,Refund status,261
+86,Q1,Card replacement,211
+86,Q1,Fees and charges,162
+87,Q1,Card declined,509
+87,Q1,Transfer delayed,367
+87,Q1,Refund status,272
+87,Q1,Card replacement,210
+87,Q1,Fees and charges,159
+88,Q1,Card declined,436
+88,Q1,Transfer delayed,314
+88,Q1,Refund status,269
+88,Q1,Card replacement,211
+88,Q1,Fees and charges,147
+89,Q1,Card declined,370
+89,Q1,Transfer delayed,263
+89,Q1,Refund status,224
+89,Q1,Card replacement,176
+89,Q1,Fees and charges,129
+90,Q1,Card declined,394
+90,Q1,Transfer delayed,291
+90,Q1,Refund status,229
+90,Q1,Card replacement,204
+90,Q1,Fees and charges,145
+91,Q1,Card declined,531
+91,Q1,Transfer delayed,388
+91,Q1,Refund status,320
+91,Q1,Card replacement,260
+91,Q1,Fees and charges,193
+92,Q1,Card declined,456
+92,Q1,Transfer delayed,358
+92,Q1,Refund status,264
+92,Q1,Card replacement,187
+92,Q1,Fees and charges,172
+93,Q1,Card declined,467
+93,Q1,Transfer delayed,307
+93,Q1,Refund status,236
+93,Q1,Card replacement,215
+93,Q1,Fees and charges,165
+94,Q1,Card declined,476
+94,Q1,Transfer delayed,375
+94,Q1,Refund status,302
+94,Q1,Card replacement,259
+94,Q1,Fees and charges,176
+95,Q1,Card declined,412
+95,Q1,Transfer delayed,314
+95,Q1,Refund status,198
+95,Q1,Card replacement,224
+95,Q1,Fees and charges,131
+96,Q1,Card declined,338
+96,Q1,Transfer delayed,258
+96,Q1,Refund status,200
+96,Q1,Card replacement,174
+96,Q1,Fees and charges,124
+97,Q1,Card declined,432
+97,Q1,Transfer delayed,333
+97,Q1,Refund status,271
+97,Q1,Card replacement,228
+97,Q1,Fees and charges,170
+98,Q1,Card declined,529
+98,Q1,Transfer delayed,393
+98,Q1,Refund status,295
+98,Q1,Card replacement,253
+98,Q1,Fees and charges,195
+99,Q1,Card declined,475
+99,Q1,Transfer delayed,373
+99,Q1,Refund status,302
+99,Q1,Card replacement,244
+99,Q1,Fees and charges,177
+100,Q1,Card declined,472
+100,Q1,Transfer delayed,364
+100,Q1,Refund status,259
+100,Q1,Card replacement,209
+100,Q1,Fees and charges,169
+101,Q1,Card declined,471
+101,Q1,Transfer delayed,340
+101,Q1,Refund status,254
+101,Q1,Card replacement,211
+101,Q1,Fees and charges,172
+102,Q1,Card declined,456
+102,Q1,Transfer delayed,330
+102,Q1,Refund status,232
+102,Q1,Card replacement,198
+102,Q1,Fees and charges,149
+103,Q1,Card declined,348
+103,Q1,Transfer delayed,288
+103,Q1,Refund status,190
+103,Q1,Card replacement,198
+103,Q1,Fees and charges,128
+104,Q1,Card declined,427
+104,Q1,Transfer delayed,338
+104,Q1,Refund status,223
+104,Q1,Card replacement,199
+104,Q1,Fees and charges,129
+105,Q1,Card declined,502
+105,Q1,Transfer delayed,351
+105,Q1,Refund status,256
+105,Q1,Card replacement,245
+105,Q1,Fees and charges,177
+106,Q1,Card declined,489
+106,Q1,Transfer delayed,376
+106,Q1,Refund status,265
+106,Q1,Card replacement,209
+106,Q1,Fees and charges,179
+107,Q1,Card declined,402
+107,Q1,Transfer delayed,297
+107,Q1,Refund status,202
+107,Q1,Card replacement,183
+107,Q1,Fees and charges,121
+108,Q1,Card declined,438
+108,Q1,Transfer delayed,313
+108,Q1,Refund status,267
+108,Q1,Card replacement,206
+108,Q1,Fees and charges,147
+109,Q1,Card declined,441
+109,Q1,Transfer delayed,318
+109,Q1,Refund status,221
+109,Q1,Card replacement,197
+109,Q1,Fees and charges,118
+110,Q1,Card declined,339
+110,Q1,Transfer delayed,247
+110,Q1,Refund status,177
+110,Q1,Card replacement,171
+110,Q1,Fees and charges,113
+111,Q1,Card declined,384
+111,Q1,Transfer delayed,306
+111,Q1,Refund status,260
+111,Q1,Card replacement,186
+111,Q1,Fees and charges,137
+112,Q1,Card declined,522
+112,Q1,Transfer delayed,347
+112,Q1,Refund status,275
+112,Q1,Card replacement,222
+112,Q1,Fees and charges,175
+113,Q1,Card declined,486
+113,Q1,Transfer delayed,337
+113,Q1,Refund status,260
+113,Q1,Card replacement,194
+113,Q1,Fees and charges,157
+114,Q1,Card declined,411
+114,Q1,Transfer delayed,307
+114,Q1,Refund status,249
+114,Q1,Card replacement,201
+114,Q1,Fees and charges,139
+115,Q1,Card declined,455
+115,Q1,Transfer delayed,307
+115,Q1,Refund status,245
+115,Q1,Card replacement,226
+115,Q1,Fees and charges,143
+116,Q1,Card declined,407
+116,Q1,Transfer delayed,326
+116,Q1,Refund status,260
+116,Q1,Card replacement,196
+116,Q1,Fees and charges,165
+117,Q1,Card declined,351
+117,Q1,Transfer delayed,277
+117,Q1,Refund status,196
+117,Q1,Card replacement,154
+117,Q1,Fees and charges,124
+118,Q1,Card declined,383
+118,Q1,Transfer delayed,264
+118,Q1,Refund status,205
+118,Q1,Card replacement,191
+118,Q1,Fees and charges,115
+119,Q1,Card declined,426
+119,Q1,Transfer delayed,319
+119,Q1,Refund status,230
+119,Q1,Card replacement,226
+119,Q1,Fees and charges,168
+120,Q1,Card declined,437
+120,Q1,Transfer delayed,343
+120,Q1,Refund status,226
+120,Q1,Card replacement,228
+120,Q1,Fees and charges,135
+121,Q1,Card declined,338
+121,Q1,Transfer delayed,264
+121,Q1,Refund status,179
+121,Q1,Card replacement,161
+121,Q1,Fees and charges,124
+122,Q1,Card declined,425
+122,Q1,Transfer delayed,317
+122,Q1,Refund status,235
+122,Q1,Card replacement,233
+122,Q1,Fees and charges,122
+123,Q1,Card declined,369
+123,Q1,Transfer delayed,264
+123,Q1,Refund status,226
+123,Q1,Card replacement,177
+123,Q1,Fees and charges,121
+124,Q1,Card declined,267
+124,Q1,Transfer delayed,203
+124,Q1,Refund status,153
+124,Q1,Card replacement,125
+124,Q1,Fees and charges,92
+125,Q1,Card declined,315
+125,Q1,Transfer delayed,217
+125,Q1,Refund status,177
+125,Q1,Card replacement,131
+125,Q1,Fees and charges,99
+126,Q1,Card declined,383
+126,Q1,Transfer delayed,297
+126,Q1,Refund status,177
+126,Q1,Card replacement,186
+126,Q1,Fees and charges,115
+127,Q1,Card declined,457
+127,Q1,Transfer delayed,359
+127,Q1,Refund status,240
+127,Q1,Card replacement,198
+127,Q1,Fees and charges,133
+128,Q1,Card declined,395
+128,Q1,Transfer delayed,323
+128,Q1,Refund status,210
+128,Q1,Card replacement,198
+128,Q1,Fees and charges,142
+129,Q1,Card declined,401
+129,Q1,Transfer delayed,306
+129,Q1,Refund status,229
+129,Q1,Card replacement,205
+129,Q1,Fees and charges,138
+130,Q1,Card declined,410
+130,Q1,Transfer delayed,294
+130,Q1,Refund status,213
+130,Q1,Card replacement,198
+130,Q1,Fees and charges,153
+131,Q1,Card declined,309
+131,Q1,Transfer delayed,242
+131,Q1,Refund status,174
+131,Q1,Card replacement,142
+131,Q1,Fees and charges,101
+132,Q1,Card declined,305
+132,Q1,Transfer delayed,245
+132,Q1,Refund status,185
+132,Q1,Card replacement,127
+132,Q1,Fees and charges,115
+133,Q1,Card declined,441
+133,Q1,Transfer delayed,326
+133,Q1,Refund status,269
+133,Q1,Card replacement,182
+133,Q1,Fees and charges,152
+134,Q1,Card declined,448
+134,Q1,Transfer delayed,302
+134,Q1,Refund status,249
+134,Q1,Card replacement,188
+134,Q1,Fees and charges,142
+135,Q1,Card declined,440
+135,Q1,Transfer delayed,318
+135,Q1,Refund status,216
+135,Q1,Card replacement,190
+135,Q1,Fees and charges,149
+136,Q1,Card declined,412
+136,Q1,Transfer delayed,307
+136,Q1,Refund status,213
+136,Q1,Card replacement,184
+136,Q1,Fees and charges,136
+137,Q1,Card declined,459
+137,Q1,Transfer delayed,310
+137,Q1,Refund status,251
+137,Q1,Card replacement,226
+137,Q1,Fees and charges,155
+138,Q1,Card declined,261
+138,Q1,Transfer delayed,189
+138,Q1,Refund status,128
+138,Q1,Card replacement,121
+138,Q1,Fees and charges,88
+139,Q1,Card declined,381
+139,Q1,Transfer delayed,280
+139,Q1,Refund status,187
+139,Q1,Card replacement,157
+139,Q1,Fees and charges,132
+140,Q1,Card declined,467
+140,Q1,Transfer delayed,302
+140,Q1,Refund status,243
+140,Q1,Card replacement,212
+140,Q1,Fees and charges,149
+141,Q1,Card declined,487
+141,Q1,Transfer delayed,383
+141,Q1,Refund status,292
+141,Q1,Card replacement,223
+141,Q1,Fees and charges,188
+142,Q1,Card declined,366
+142,Q1,Transfer delayed,301
+142,Q1,Refund status,208
+142,Q1,Card replacement,185
+142,Q1,Fees and charges,125
+143,Q1,Card declined,407
+143,Q1,Transfer delayed,354
+143,Q1,Refund status,229
+143,Q1,Card replacement,198
+143,Q1,Fees and charges,131
+144,Q1,Card declined,425
+144,Q1,Transfer delayed,279
+144,Q1,Refund status,235
+144,Q1,Card replacement,227
+144,Q1,Fees and charges,136
+145,Q1,Card declined,371
+145,Q1,Transfer delayed,259
+145,Q1,Refund status,218
+145,Q1,Card replacement,172
+145,Q1,Fees and charges,121
+146,Q1,Card declined,403
+146,Q1,Transfer delayed,252
+146,Q1,Refund status,202
+146,Q1,Card replacement,185
+146,Q1,Fees and charges,120
+147,Q1,Card declined,509
+147,Q1,Transfer delayed,409
+147,Q1,Refund status,273
+147,Q1,Card replacement,215
+147,Q1,Fees and charges,163
+148,Q1,Card declined,485
+148,Q1,Transfer delayed,376
+148,Q1,Refund status,284
+148,Q1,Card replacement,228
+148,Q1,Fees and charges,167
+149,Q1,Card declined,463
+149,Q1,Transfer delayed,347
+149,Q1,Refund status,210
+149,Q1,Card replacement,226
+149,Q1,Fees and charges,131
+150,Q1,Card declined,495
+150,Q1,Transfer delayed,353
+150,Q1,Refund status,266
+150,Q1,Card replacement,255
+150,Q1,Fees and charges,171
+151,Q1,Card declined,480
+151,Q1,Transfer delayed,303
+151,Q1,Refund status,268
+151,Q1,Card replacement,203
+151,Q1,Fees and charges,160
+152,Q1,Card declined,339
+152,Q1,Transfer delayed,247
+152,Q1,Refund status,205
+152,Q1,Card replacement,133
+152,Q1,Fees and charges,130
+153,Q1,Card declined,365
+153,Q1,Transfer delayed,259
+153,Q1,Refund status,202
+153,Q1,Card replacement,155
+153,Q1,Fees and charges,133
+154,Q1,Card declined,491
+154,Q1,Transfer delayed,367
+154,Q1,Refund status,252
+154,Q1,Card replacement,220
+154,Q1,Fees and charges,167
+155,Q1,Card declined,568
+155,Q1,Transfer delayed,412
+155,Q1,Refund status,279
+155,Q1,Card replacement,247
+155,Q1,Fees and charges,176
+156,Q1,Card declined,524
+156,Q1,Transfer delayed,357
+156,Q1,Refund status,262
+156,Q1,Card replacement,201
+156,Q1,Fees and charges,167
+157,Q1,Card declined,489
+157,Q1,Transfer delayed,383
+157,Q1,Refund status,323
+157,Q1,Card replacement,232
+157,Q1,Fees and charges,169
+158,Q1,Card declined,428
+158,Q1,Transfer delayed,327
+158,Q1,Refund status,232
+158,Q1,Card replacement,189
+158,Q1,Fees and charges,144
+159,Q1,Card declined,372
+159,Q1,Transfer delayed,279
+159,Q1,Refund status,214
+159,Q1,Card replacement,175
+159,Q1,Fees and charges,151
+160,Q1,Card declined,397
+160,Q1,Transfer delayed,289
+160,Q1,Refund status,219
+160,Q1,Card replacement,183
+160,Q1,Fees and charges,128
+161,Q1,Card declined,406
+161,Q1,Transfer delayed,329
+161,Q1,Refund status,235
+161,Q1,Card replacement,184
+161,Q1,Fees and charges,133
+162,Q1,Card declined,495
+162,Q1,Transfer delayed,381
+162,Q1,Refund status,335
+162,Q1,Card replacement,228
+162,Q1,Fees and charges,165
+163,Q1,Card declined,440
+163,Q1,Transfer delayed,351
+163,Q1,Refund status,262
+163,Q1,Card replacement,196
+163,Q1,Fees and charges,159
+164,Q1,Card declined,508
+164,Q1,Transfer delayed,366
+164,Q1,Refund status,275
+164,Q1,Card replacement,249
+164,Q1,Fees and charges,162
+165,Q1,Card declined,413
+165,Q1,Transfer delayed,328
+165,Q1,Refund status,227
+165,Q1,Card replacement,202
+165,Q1,Fees and charges,156
+166,Q1,Card declined,355
+166,Q1,Transfer delayed,266
+166,Q1,Refund status,203
+166,Q1,Card replacement,196
+166,Q1,Fees and charges,129
+167,Q1,Card declined,412
+167,Q1,Transfer delayed,332
+167,Q1,Refund status,249
+167,Q1,Card replacement,201
+167,Q1,Fees and charges,150
+168,Q1,Card declined,529
+168,Q1,Transfer delayed,375
+168,Q1,Refund status,230
+168,Q1,Card replacement,217
+168,Q1,Fees and charges,160
+169,Q1,Card declined,500
+169,Q1,Transfer delayed,377
+169,Q1,Refund status,276
+169,Q1,Card replacement,216
+169,Q1,Fees and charges,174
+170,Q1,Card declined,501
+170,Q1,Transfer delayed,363
+170,Q1,Refund status,286
+170,Q1,Card replacement,219
+170,Q1,Fees and charges,150
+171,Q1,Card declined,477
+171,Q1,Transfer delayed,325
+171,Q1,Refund status,232
+171,Q1,Card replacement,235
+171,Q1,Fees and charges,169
+172,Q1,Card declined,422
+172,Q1,Transfer delayed,381
+172,Q1,Refund status,249
+172,Q1,Card replacement,231
+172,Q1,Fees and charges,145
+173,Q1,Card declined,424
+173,Q1,Transfer delayed,304
+173,Q1,Refund status,216
+173,Q1,Card replacement,189
+173,Q1,Fees and charges,131
+174,Q1,Card declined,359
+174,Q1,Transfer delayed,333
+174,Q1,Refund status,210
+174,Q1,Card replacement,191
+174,Q1,Fees and charges,133
+175,Q1,Card declined,884
+175,Q1,Transfer delayed,322
+175,Q1,Refund status,239
+175,Q1,Card replacement,192
+175,Q1,Fees and charges,140
+176,Q1,Card declined,846
+176,Q1,Transfer delayed,316
+176,Q1,Refund status,216
+176,Q1,Card replacement,189
+176,Q1,Fees and charges,143
+177,Q1,Card declined,760
+177,Q1,Transfer delayed,260
+177,Q1,Refund status,198
+177,Q1,Card replacement,158
+177,Q1,Fees and charges,138
+178,Q1,Card declined,780
+178,Q1,Transfer delayed,282
+178,Q1,Refund status,231
+178,Q1,Card replacement,186
+178,Q1,Fees and charges,145
+179,Q1,Card declined,713
+179,Q1,Transfer delayed,287
+179,Q1,Refund status,201
+179,Q1,Card replacement,164
+179,Q1,Fees and charges,149
+180,Q1,Card declined,672
+180,Q1,Transfer delayed,264
+180,Q1,Refund status,167
+180,Q1,Card replacement,175
+180,Q1,Fees and charges,106
+181,Q1,Card declined,662
+181,Q1,Transfer delayed,276
+181,Q1,Refund status,169
+181,Q1,Card replacement,155
+181,Q1,Fees and charges,105
+182,Q1,Card declined,762
+182,Q1,Transfer delayed,301
+182,Q1,Refund status,230
+182,Q1,Card replacement,192
+182,Q1,Fees and charges,146
+183,Q1,Card declined,513
+183,Q1,Transfer delayed,345
+183,Q1,Refund status,271
+183,Q1,Card replacement,244
+183,Q1,Fees and charges,190
+184,Q1,Card declined,441
+184,Q1,Transfer delayed,325
+184,Q1,Refund status,252
+184,Q1,Card replacement,205
+184,Q1,Fees and charges,159
+185,Q1,Card declined,518
+185,Q1,Transfer delayed,398
+185,Q1,Refund status,277
+185,Q1,Card replacement,230
+185,Q1,Fees and charges,181
+186,Q1,Card declined,536
+186,Q1,Transfer delayed,355
+186,Q1,Refund status,268
+186,Q1,Card replacement,208
+186,Q1,Fees and charges,166
+187,Q1,Card declined,406
+187,Q1,Transfer delayed,297
+187,Q1,Refund status,218
+187,Q1,Card replacement,163
+187,Q1,Fees and charges,127
+188,Q1,Card declined,380
+188,Q1,Transfer delayed,285
+188,Q1,Refund status,244
+188,Q1,Card replacement,205
+188,Q1,Fees and charges,129
+189,Q1,Card declined,459
+189,Q1,Transfer delayed,305
+189,Q1,Refund status,243
+189,Q1,Card replacement,182
+189,Q1,Fees and charges,163
+190,Q1,Card declined,571
+190,Q1,Transfer delayed,427
+190,Q1,Refund status,296
+190,Q1,Card replacement,271
+190,Q1,Fees and charges,205
+191,Q1,Card declined,405
+191,Q1,Transfer delayed,312
+191,Q1,Refund status,228
+191,Q1,Card replacement,204
+191,Q1,Fees and charges,141
+192,Q1,Card declined,463
+192,Q1,Transfer delayed,361
+192,Q1,Refund status,250
+192,Q1,Card replacement,219
+192,Q1,Fees and charges,161
+193,Q1,Card declined,456
+193,Q1,Transfer delayed,339
+193,Q1,Refund status,262
+193,Q1,Card replacement,214
+193,Q1,Fees and charges,154
+194,Q1,Card declined,317
+194,Q1,Transfer delayed,220
+194,Q1,Refund status,144
+194,Q1,Card replacement,172
+194,Q1,Fees and charges,130
+195,Q1,Card declined,393
+195,Q1,Transfer delayed,294
+195,Q1,Refund status,224
+195,Q1,Card replacement,193
+195,Q1,Fees and charges,118
+196,Q1,Card declined,551
+196,Q1,Transfer delayed,402
+196,Q1,Refund status,281
+196,Q1,Card replacement,236
+196,Q1,Fees and charges,168
+197,Q1,Card declined,537
+197,Q1,Transfer delayed,373
+197,Q1,Refund status,282
+197,Q1,Card replacement,218
+197,Q1,Fees and charges,183
+198,Q1,Card declined,530
+198,Q1,Transfer delayed,378
+198,Q1,Refund status,262
+198,Q1,Card replacement,242
+198,Q1,Fees and charges,168
+199,Q1,Card declined,417
+199,Q1,Transfer delayed,348
+199,Q1,Refund status,242
+199,Q1,Card replacement,230
+199,Q1,Fees and charges,158
+200,Q1,Card declined,394
+200,Q1,Transfer delayed,304
+200,Q1,Refund status,232
+200,Q1,Card replacement,203
+200,Q1,Fees and charges,110
+201,Q1,Card declined,383
+201,Q1,Transfer delayed,277
+201,Q1,Refund status,246
+201,Q1,Card replacement,199
+201,Q1,Fees and charges,130
+202,Q1,Card declined,341
+202,Q1,Transfer delayed,292
+202,Q1,Refund status,195
+202,Q1,Card replacement,155
+202,Q1,Fees and charges,131
+203,Q1,Card declined,485
+203,Q1,Transfer delayed,365
+203,Q1,Refund status,271
+203,Q1,Card replacement,222
+203,Q1,Fees and charges,185
+204,Q1,Card declined,533
+204,Q1,Transfer delayed,363
+204,Q1,Refund status,288
+204,Q1,Card replacement,248
+204,Q1,Fees and charges,171
+205,Q1,Card declined,448
+205,Q1,Transfer delayed,367
+205,Q1,Refund status,255
+205,Q1,Card replacement,221
+205,Q1,Fees and charges,167
+0,Q2,Login or OTP issue,286
+0,Q2,Update personal details,200
+0,Q2,Account locked,159
+0,Q2,App error,152
+0,Q2,Close account,96
+1,Q2,Login or OTP issue,285
+1,Q2,Update personal details,195
+1,Q2,Account locked,147
+1,Q2,App error,130
+1,Q2,Close account,97
+2,Q2,Login or OTP issue,250
+2,Q2,Update personal details,177
+2,Q2,Account locked,141
+2,Q2,App error,107
+2,Q2,Close account,79
+3,Q2,Login or OTP issue,260
+3,Q2,Update personal details,203
+3,Q2,Account locked,131
+3,Q2,App error,115
+3,Q2,Close account,94
+4,Q2,Login or OTP issue,266
+4,Q2,Update personal details,190
+4,Q2,Account locked,152
+4,Q2,App error,125
+4,Q2,Close account,93
+5,Q2,Login or OTP issue,229
+5,Q2,Update personal details,151
+5,Q2,Account locked,121
+5,Q2,App error,104
+5,Q2,Close account,69
+6,Q2,Login or OTP issue,253
+6,Q2,Update personal details,185
+6,Q2,Account locked,152
+6,Q2,App error,136
+6,Q2,Close account,80
+7,Q2,Login or OTP issue,327
+7,Q2,Update personal details,234
+7,Q2,Account locked,174
+7,Q2,App error,182
+7,Q2,Close account,108
+8,Q2,Login or OTP issue,305
+8,Q2,Update personal details,208
+8,Q2,Account locked,158
+8,Q2,App error,140
+8,Q2,Close account,94
+9,Q2,Login or OTP issue,231
+9,Q2,Update personal details,171
+9,Q2,Account locked,141
+9,Q2,App error,122
+9,Q2,Close account,79
+10,Q2,Login or OTP issue,287
+10,Q2,Update personal details,200
+10,Q2,Account locked,144
+10,Q2,App error,139
+10,Q2,Close account,83
+11,Q2,Login or OTP issue,251
+11,Q2,Update personal details,186
+11,Q2,Account locked,128
+11,Q2,App error,118
+11,Q2,Close account,68
+12,Q2,Login or OTP issue,195
+12,Q2,Update personal details,170
+12,Q2,Account locked,120
+12,Q2,App error,86
+12,Q2,Close account,66
+13,Q2,Login or OTP issue,261
+13,Q2,Update personal details,192
+13,Q2,Account locked,123
+13,Q2,App error,125
+13,Q2,Close account,88
+14,Q2,Login or OTP issue,310
+14,Q2,Update personal details,255
+14,Q2,Account locked,133
+14,Q2,App error,154
+14,Q2,Close account,104
+15,Q2,Login or OTP issue,245
+15,Q2,Update personal details,209
+15,Q2,Account locked,120
+15,Q2,App error,127
+15,Q2,Close account,76
+16,Q2,Login or OTP issue,274
+16,Q2,Update personal details,196
+16,Q2,Account locked,120
+16,Q2,App error,99
+16,Q2,Close account,82
+17,Q2,Login or OTP issue,259
+17,Q2,Update personal details,168
+17,Q2,Account locked,130
+17,Q2,App error,118
+17,Q2,Close account,81
+18,Q2,Login or OTP issue,270
+18,Q2,Update personal details,203
+18,Q2,Account locked,137
+18,Q2,App error,105
+18,Q2,Close account,75
+19,Q2,Login or OTP issue,204
+19,Q2,Update personal details,153
+19,Q2,Account locked,95
+19,Q2,App error,82
+19,Q2,Close account,73
+20,Q2,Login or OTP issue,241
+20,Q2,Update personal details,202
+20,Q2,Account locked,158
+20,Q2,App error,135
+20,Q2,Close account,93
+21,Q2,Login or OTP issue,299
+21,Q2,Update personal details,241
+21,Q2,Account locked,161
+21,Q2,App error,125
+21,Q2,Close account,81
+22,Q2,Login or OTP issue,298
+22,Q2,Update personal details,208
+22,Q2,Account locked,194
+22,Q2,App error,153
+22,Q2,Close account,104
+23,Q2,Login or OTP issue,214
+23,Q2,Update personal details,201
+23,Q2,Account locked,122
+23,Q2,App error,106
+23,Q2,Close account,78
+24,Q2,Login or OTP issue,254
+24,Q2,Update personal details,201
+24,Q2,Account locked,121
+24,Q2,App error,124
+24,Q2,Close account,99
+25,Q2,Login or OTP issue,250
+25,Q2,Update personal details,209
+25,Q2,Account locked,138
+25,Q2,App error,114
+25,Q2,Close account,82
+26,Q2,Login or OTP issue,222
+26,Q2,Update personal details,180
+26,Q2,Account locked,121
+26,Q2,App error,92
+26,Q2,Close account,72
+27,Q2,Login or OTP issue,246
+27,Q2,Update personal details,208
+27,Q2,Account locked,144
+27,Q2,App error,125
+27,Q2,Close account,81
+28,Q2,Login or OTP issue,280
+28,Q2,Update personal details,206
+28,Q2,Account locked,172
+28,Q2,App error,141
+28,Q2,Close account,102
+29,Q2,Login or OTP issue,274
+29,Q2,Update personal details,219
+29,Q2,Account locked,136
+29,Q2,App error,109
+29,Q2,Close account,92
+30,Q2,Login or OTP issue,157
+30,Q2,Update personal details,127
+30,Q2,Account locked,90
+30,Q2,App error,70
+30,Q2,Close account,54
+31,Q2,Login or OTP issue,288
+31,Q2,Update personal details,224
+31,Q2,Account locked,141
+31,Q2,App error,132
+31,Q2,Close account,86
+32,Q2,Login or OTP issue,264
+32,Q2,Update personal details,196
+32,Q2,Account locked,157
+32,Q2,App error,130
+32,Q2,Close account,101
+33,Q2,Login or OTP issue,235
+33,Q2,Update personal details,165
+33,Q2,Account locked,120
+33,Q2,App error,111
+33,Q2,Close account,76
+34,Q2,Login or OTP issue,227
+34,Q2,Update personal details,181
+34,Q2,Account locked,142
+34,Q2,App error,103
+34,Q2,Close account,67
+35,Q2,Login or OTP issue,290
+35,Q2,Update personal details,184
+35,Q2,Account locked,137
+35,Q2,App error,116
+35,Q2,Close account,94
+36,Q2,Login or OTP issue,270
+36,Q2,Update personal details,202
+36,Q2,Account locked,172
+36,Q2,App error,110
+36,Q2,Close account,97
+37,Q2,Login or OTP issue,208
+37,Q2,Update personal details,150
+37,Q2,Account locked,104
+37,Q2,App error,101
+37,Q2,Close account,70
+38,Q2,Login or OTP issue,273
+38,Q2,Update personal details,210
+38,Q2,Account locked,130
+38,Q2,App error,114
+38,Q2,Close account,102
+39,Q2,Login or OTP issue,240
+39,Q2,Update personal details,177
+39,Q2,Account locked,138
+39,Q2,App error,130
+39,Q2,Close account,102
+40,Q2,Login or OTP issue,172
+40,Q2,Update personal details,129
+40,Q2,Account locked,112
+40,Q2,App error,80
+40,Q2,Close account,65
+41,Q2,Login or OTP issue,242
+41,Q2,Update personal details,187
+41,Q2,Account locked,144
+41,Q2,App error,124
+41,Q2,Close account,75
+42,Q2,Login or OTP issue,263
+42,Q2,Update personal details,224
+42,Q2,Account locked,162
+42,Q2,App error,138
+42,Q2,Close account,99
+43,Q2,Login or OTP issue,311
+43,Q2,Update personal details,212
+43,Q2,Account locked,152
+43,Q2,App error,127
+43,Q2,Close account,99
+44,Q2,Login or OTP issue,228
+44,Q2,Update personal details,137
+44,Q2,Account locked,125
+44,Q2,App error,109
+44,Q2,Close account,66
+45,Q2,Login or OTP issue,263
+45,Q2,Update personal details,195
+45,Q2,Account locked,141
+45,Q2,App error,135
+45,Q2,Close account,102
+46,Q2,Login or OTP issue,220
+46,Q2,Update personal details,164
+46,Q2,Account locked,125
+46,Q2,App error,100
+46,Q2,Close account,79
+47,Q2,Login or OTP issue,252
+47,Q2,Update personal details,180
+47,Q2,Account locked,117
+47,Q2,App error,131
+47,Q2,Close account,79
+48,Q2,Login or OTP issue,264
+48,Q2,Update personal details,154
+48,Q2,Account locked,131
+48,Q2,App error,114
+48,Q2,Close account,93
+49,Q2,Login or OTP issue,258
+49,Q2,Update personal details,195
+49,Q2,Account locked,133
+49,Q2,App error,119
+49,Q2,Close account,97
+50,Q2,Login or OTP issue,270
+50,Q2,Update personal details,252
+50,Q2,Account locked,177
+50,Q2,App error,137
+50,Q2,Close account,90
+51,Q2,Login or OTP issue,226
+51,Q2,Update personal details,168
+51,Q2,Account locked,121
+51,Q2,App error,111
+51,Q2,Close account,82
+52,Q2,Login or OTP issue,271
+52,Q2,Update personal details,200
+52,Q2,Account locked,173
+52,Q2,App error,105
+52,Q2,Close account,100
+53,Q2,Login or OTP issue,252
+53,Q2,Update personal details,195
+53,Q2,Account locked,136
+53,Q2,App error,121
+53,Q2,Close account,91
+54,Q2,Login or OTP issue,207
+54,Q2,Update personal details,170
+54,Q2,Account locked,116
+54,Q2,App error,85
+54,Q2,Close account,74
+55,Q2,Login or OTP issue,233
+55,Q2,Update personal details,175
+55,Q2,Account locked,125
+55,Q2,App error,119
+55,Q2,Close account,78
+56,Q2,Login or OTP issue,292
+56,Q2,Update personal details,196
+56,Q2,Account locked,140
+56,Q2,App error,121
+56,Q2,Close account,103
+57,Q2,Login or OTP issue,336
+57,Q2,Update personal details,243
+57,Q2,Account locked,197
+57,Q2,App error,139
+57,Q2,Close account,98
+58,Q2,Login or OTP issue,273
+58,Q2,Update personal details,207
+58,Q2,Account locked,155
+58,Q2,App error,132
+58,Q2,Close account,108
+59,Q2,Login or OTP issue,246
+59,Q2,Update personal details,228
+59,Q2,Account locked,158
+59,Q2,App error,128
+59,Q2,Close account,77
+60,Q2,Login or OTP issue,238
+60,Q2,Update personal details,166
+60,Q2,Account locked,151
+60,Q2,App error,104
+60,Q2,Close account,91
+61,Q2,Login or OTP issue,162
+61,Q2,Update personal details,105
+61,Q2,Account locked,93
+61,Q2,App error,80
+61,Q2,Close account,52
+62,Q2,Login or OTP issue,258
+62,Q2,Update personal details,173
+62,Q2,Account locked,132
+62,Q2,App error,135
+62,Q2,Close account,89
+63,Q2,Login or OTP issue,304
+63,Q2,Update personal details,200
+63,Q2,Account locked,171
+63,Q2,App error,135
+63,Q2,Close account,95
+64,Q2,Login or OTP issue,328
+64,Q2,Update personal details,242
+64,Q2,Account locked,173
+64,Q2,App error,142
+64,Q2,Close account,110
+65,Q2,Login or OTP issue,220
+65,Q2,Update personal details,140
+65,Q2,Account locked,107
+65,Q2,App error,106
+65,Q2,Close account,71
+66,Q2,Login or OTP issue,224
+66,Q2,Update personal details,180
+66,Q2,Account locked,127
+66,Q2,App error,87
+66,Q2,Close account,75
+67,Q2,Login or OTP issue,231
+67,Q2,Update personal details,183
+67,Q2,Account locked,145
+67,Q2,App error,99
+67,Q2,Close account,63
+68,Q2,Login or OTP issue,242
+68,Q2,Update personal details,171
+68,Q2,Account locked,149
+68,Q2,App error,104
+68,Q2,Close account,88
+69,Q2,Login or OTP issue,256
+69,Q2,Update personal details,218
+69,Q2,Account locked,154
+69,Q2,App error,128
+69,Q2,Close account,91
+70,Q2,Login or OTP issue,307
+70,Q2,Update personal details,219
+70,Q2,Account locked,160
+70,Q2,App error,138
+70,Q2,Close account,90
+71,Q2,Login or OTP issue,269
+71,Q2,Update personal details,213
+71,Q2,Account locked,141
+71,Q2,App error,144
+71,Q2,Close account,97
+72,Q2,Login or OTP issue,185
+72,Q2,Update personal details,128
+72,Q2,Account locked,96
+72,Q2,App error,106
+72,Q2,Close account,74
+73,Q2,Login or OTP issue,231
+73,Q2,Update personal details,202
+73,Q2,Account locked,155
+73,Q2,App error,128
+73,Q2,Close account,101
+74,Q2,Login or OTP issue,258
+74,Q2,Update personal details,167
+74,Q2,Account locked,129
+74,Q2,App error,123
+74,Q2,Close account,92
+75,Q2,Login or OTP issue,212
+75,Q2,Update personal details,147
+75,Q2,Account locked,112
+75,Q2,App error,92
+75,Q2,Close account,71
+76,Q2,Login or OTP issue,206
+76,Q2,Update personal details,150
+76,Q2,Account locked,106
+76,Q2,App error,99
+76,Q2,Close account,67
+77,Q2,Login or OTP issue,296
+77,Q2,Update personal details,193
+77,Q2,Account locked,145
+77,Q2,App error,149
+77,Q2,Close account,96
+78,Q2,Login or OTP issue,634
+78,Q2,Update personal details,168
+78,Q2,Account locked,107
+78,Q2,App error,94
+78,Q2,Close account,68
+79,Q2,Login or OTP issue,476
+79,Q2,Update personal details,122
+79,Q2,Account locked,92
+79,Q2,App error,74
+79,Q2,Close account,51
+80,Q2,Login or OTP issue,443
+80,Q2,Update personal details,119
+80,Q2,Account locked,90
+80,Q2,App error,68
+80,Q2,Close account,45
+81,Q2,Login or OTP issue,519
+81,Q2,Update personal details,131
+81,Q2,Account locked,110
+81,Q2,App error,94
+81,Q2,Close account,53
+82,Q2,Login or OTP issue,224
+82,Q2,Update personal details,152
+82,Q2,Account locked,128
+82,Q2,App error,122
+82,Q2,Close account,71
+83,Q2,Login or OTP issue,253
+83,Q2,Update personal details,151
+83,Q2,Account locked,135
+83,Q2,App error,99
+83,Q2,Close account,77
+84,Q2,Login or OTP issue,308
+84,Q2,Update personal details,212
+84,Q2,Account locked,143
+84,Q2,App error,129
+84,Q2,Close account,120
+85,Q2,Login or OTP issue,284
+85,Q2,Update personal details,213
+85,Q2,Account locked,186
+85,Q2,App error,135
+85,Q2,Close account,96
+86,Q2,Login or OTP issue,220
+86,Q2,Update personal details,163
+86,Q2,Account locked,101
+86,Q2,App error,75
+86,Q2,Close account,53
+87,Q2,Login or OTP issue,224
+87,Q2,Update personal details,181
+87,Q2,Account locked,136
+87,Q2,App error,109
+87,Q2,Close account,88
+88,Q2,Login or OTP issue,265
+88,Q2,Update personal details,189
+88,Q2,Account locked,145
+88,Q2,App error,131
+88,Q2,Close account,82
+89,Q2,Login or OTP issue,195
+89,Q2,Update personal details,144
+89,Q2,Account locked,112
+89,Q2,App error,97
+89,Q2,Close account,57
+90,Q2,Login or OTP issue,269
+90,Q2,Update personal details,199
+90,Q2,Account locked,149
+90,Q2,App error,116
+90,Q2,Close account,109
+91,Q2,Login or OTP issue,325
+91,Q2,Update personal details,216
+91,Q2,Account locked,184
+91,Q2,App error,146
+91,Q2,Close account,96
+92,Q2,Login or OTP issue,316
+92,Q2,Update personal details,249
+92,Q2,Account locked,182
+92,Q2,App error,139
+92,Q2,Close account,111
+93,Q2,Login or OTP issue,233
+93,Q2,Update personal details,211
+93,Q2,Account locked,133
+93,Q2,App error,129
+93,Q2,Close account,82
+94,Q2,Login or OTP issue,270
+94,Q2,Update personal details,201
+94,Q2,Account locked,173
+94,Q2,App error,142
+94,Q2,Close account,100
+95,Q2,Login or OTP issue,238
+95,Q2,Update personal details,187
+95,Q2,Account locked,127
+95,Q2,App error,141
+95,Q2,Close account,90
+96,Q2,Login or OTP issue,218
+96,Q2,Update personal details,167
+96,Q2,Account locked,112
+96,Q2,App error,105
+96,Q2,Close account,56
+97,Q2,Login or OTP issue,239
+97,Q2,Update personal details,239
+97,Q2,Account locked,151
+97,Q2,App error,116
+97,Q2,Close account,83
+98,Q2,Login or OTP issue,304
+98,Q2,Update personal details,225
+98,Q2,Account locked,167
+98,Q2,App error,153
+98,Q2,Close account,102
+99,Q2,Login or OTP issue,293
+99,Q2,Update personal details,255
+99,Q2,Account locked,162
+99,Q2,App error,155
+99,Q2,Close account,108
+100,Q2,Login or OTP issue,286
+100,Q2,Update personal details,214
+100,Q2,Account locked,135
+100,Q2,App error,105
+100,Q2,Close account,84
+101,Q2,Login or OTP issue,249
+101,Q2,Update personal details,211
+101,Q2,Account locked,133
+101,Q2,App error,136
+101,Q2,Close account,98
+102,Q2,Login or OTP issue,264
+102,Q2,Update personal details,186
+102,Q2,Account locked,144
+102,Q2,App error,119
+102,Q2,Close account,92
+103,Q2,Login or OTP issue,234
+103,Q2,Update personal details,174
+103,Q2,Account locked,134
+103,Q2,App error,116
+103,Q2,Close account,112
+104,Q2,Login or OTP issue,271
+104,Q2,Update personal details,200
+104,Q2,Account locked,164
+104,Q2,App error,133
+104,Q2,Close account,73
+105,Q2,Login or OTP issue,306
+105,Q2,Update personal details,220
+105,Q2,Account locked,187
+105,Q2,App error,146
+105,Q2,Close account,122
+106,Q2,Login or OTP issue,234
+106,Q2,Update personal details,164
+106,Q2,Account locked,136
+106,Q2,App error,126
+106,Q2,Close account,88
+107,Q2,Login or OTP issue,230
+107,Q2,Update personal details,190
+107,Q2,Account locked,145
+107,Q2,App error,114
+107,Q2,Close account,90
+108,Q2,Login or OTP issue,273
+108,Q2,Update personal details,174
+108,Q2,Account locked,127
+108,Q2,App error,106
+108,Q2,Close account,71
+109,Q2,Login or OTP issue,222
+109,Q2,Update personal details,159
+109,Q2,Account locked,107
+109,Q2,App error,109
+109,Q2,Close account,78
+110,Q2,Login or OTP issue,199
+110,Q2,Update personal details,164
+110,Q2,Account locked,106
+110,Q2,App error,96
+110,Q2,Close account,77
+111,Q2,Login or OTP issue,212
+111,Q2,Update personal details,168
+111,Q2,Account locked,147
+111,Q2,App error,85
+111,Q2,Close account,84
+112,Q2,Login or OTP issue,316
+112,Q2,Update personal details,257
+112,Q2,Account locked,169
+112,Q2,App error,132
+112,Q2,Close account,110
+113,Q2,Login or OTP issue,278
+113,Q2,Update personal details,204
+113,Q2,Account locked,157
+113,Q2,App error,105
+113,Q2,Close account,88
+114,Q2,Login or OTP issue,225
+114,Q2,Update personal details,185
+114,Q2,Account locked,155
+114,Q2,App error,128
+114,Q2,Close account,79
+115,Q2,Login or OTP issue,208
+115,Q2,Update personal details,183
+115,Q2,Account locked,118
+115,Q2,App error,118
+115,Q2,Close account,84
+116,Q2,Login or OTP issue,233
+116,Q2,Update personal details,175
+116,Q2,Account locked,136
+116,Q2,App error,104
+116,Q2,Close account,71
+117,Q2,Login or OTP issue,203
+117,Q2,Update personal details,163
+117,Q2,Account locked,113
+117,Q2,App error,98
+117,Q2,Close account,69
+118,Q2,Login or OTP issue,249
+118,Q2,Update personal details,206
+118,Q2,Account locked,139
+118,Q2,App error,129
+118,Q2,Close account,110
+119,Q2,Login or OTP issue,302
+119,Q2,Update personal details,221
+119,Q2,Account locked,170
+119,Q2,App error,139
+119,Q2,Close account,101
+120,Q2,Login or OTP issue,309
+120,Q2,Update personal details,221
+120,Q2,Account locked,186
+120,Q2,App error,127
+120,Q2,Close account,102
+121,Q2,Login or OTP issue,240
+121,Q2,Update personal details,206
+121,Q2,Account locked,154
+121,Q2,App error,122
+121,Q2,Close account,85
+122,Q2,Login or OTP issue,244
+122,Q2,Update personal details,182
+122,Q2,Account locked,110
+122,Q2,App error,109
+122,Q2,Close account,83
+123,Q2,Login or OTP issue,245
+123,Q2,Update personal details,217
+123,Q2,Account locked,155
+123,Q2,App error,109
+123,Q2,Close account,85
+124,Q2,Login or OTP issue,219
+124,Q2,Update personal details,159
+124,Q2,Account locked,132
+124,Q2,App error,84
+124,Q2,Close account,88
+125,Q2,Login or OTP issue,229
+125,Q2,Update personal details,168
+125,Q2,Account locked,114
+125,Q2,App error,101
+125,Q2,Close account,85
+126,Q2,Login or OTP issue,286
+126,Q2,Update personal details,241
+126,Q2,Account locked,176
+126,Q2,App error,145
+126,Q2,Close account,104
+127,Q2,Login or OTP issue,303
+127,Q2,Update personal details,204
+127,Q2,Account locked,168
+127,Q2,App error,150
+127,Q2,Close account,92
+128,Q2,Login or OTP issue,228
+128,Q2,Update personal details,159
+128,Q2,Account locked,137
+128,Q2,App error,109
+128,Q2,Close account,93
+129,Q2,Login or OTP issue,270
+129,Q2,Update personal details,180
+129,Q2,Account locked,134
+129,Q2,App error,120
+129,Q2,Close account,89
+130,Q2,Login or OTP issue,252
+130,Q2,Update personal details,219
+130,Q2,Account locked,137
+130,Q2,App error,109
+130,Q2,Close account,93
+131,Q2,Login or OTP issue,227
+131,Q2,Update personal details,181
+131,Q2,Account locked,132
+131,Q2,App error,111
+131,Q2,Close account,80
+132,Q2,Login or OTP issue,226
+132,Q2,Update personal details,162
+132,Q2,Account locked,145
+132,Q2,App error,98
+132,Q2,Close account,93
+133,Q2,Login or OTP issue,245
+133,Q2,Update personal details,212
+133,Q2,Account locked,172
+133,Q2,App error,139
+133,Q2,Close account,89
+134,Q2,Login or OTP issue,294
+134,Q2,Update personal details,215
+134,Q2,Account locked,163
+134,Q2,App error,154
+134,Q2,Close account,86
+135,Q2,Login or OTP issue,272
+135,Q2,Update personal details,189
+135,Q2,Account locked,147
+135,Q2,App error,102
+135,Q2,Close account,73
+136,Q2,Login or OTP issue,230
+136,Q2,Update personal details,164
+136,Q2,Account locked,139
+136,Q2,App error,99
+136,Q2,Close account,81
+137,Q2,Login or OTP issue,279
+137,Q2,Update personal details,213
+137,Q2,Account locked,155
+137,Q2,App error,123
+137,Q2,Close account,90
+138,Q2,Login or OTP issue,212
+138,Q2,Update personal details,155
+138,Q2,Account locked,130
+138,Q2,App error,95
+138,Q2,Close account,80
+139,Q2,Login or OTP issue,219
+139,Q2,Update personal details,184
+139,Q2,Account locked,133
+139,Q2,App error,116
+139,Q2,Close account,79
+140,Q2,Login or OTP issue,263
+140,Q2,Update personal details,209
+140,Q2,Account locked,127
+140,Q2,App error,144
+140,Q2,Close account,102
+141,Q2,Login or OTP issue,270
+141,Q2,Update personal details,220
+141,Q2,Account locked,169
+141,Q2,App error,132
+141,Q2,Close account,88
+142,Q2,Login or OTP issue,251
+142,Q2,Update personal details,171
+142,Q2,Account locked,128
+142,Q2,App error,112
+142,Q2,Close account,91
+143,Q2,Login or OTP issue,269
+143,Q2,Update personal details,203
+143,Q2,Account locked,148
+143,Q2,App error,123
+143,Q2,Close account,83
+144,Q2,Login or OTP issue,263
+144,Q2,Update personal details,206
+144,Q2,Account locked,148
+144,Q2,App error,145
+144,Q2,Close account,91
+145,Q2,Login or OTP issue,233
+145,Q2,Update personal details,162
+145,Q2,Account locked,138
+145,Q2,App error,102
+145,Q2,Close account,77
+146,Q2,Login or OTP issue,232
+146,Q2,Update personal details,194
+146,Q2,Account locked,144
+146,Q2,App error,126
+146,Q2,Close account,91
+147,Q2,Login or OTP issue,353
+147,Q2,Update personal details,240
+147,Q2,Account locked,200
+147,Q2,App error,147
+147,Q2,Close account,106
+148,Q2,Login or OTP issue,240
+148,Q2,Update personal details,188
+148,Q2,Account locked,120
+148,Q2,App error,106
+148,Q2,Close account,66
+149,Q2,Login or OTP issue,214
+149,Q2,Update personal details,186
+149,Q2,Account locked,133
+149,Q2,App error,143
+149,Q2,Close account,74
+150,Q2,Login or OTP issue,275
+150,Q2,Update personal details,184
+150,Q2,Account locked,146
+150,Q2,App error,114
+150,Q2,Close account,105
+151,Q2,Login or OTP issue,269
+151,Q2,Update personal details,208
+151,Q2,Account locked,147
+151,Q2,App error,128
+151,Q2,Close account,94
+152,Q2,Login or OTP issue,180
+152,Q2,Update personal details,147
+152,Q2,Account locked,89
+152,Q2,App error,90
+152,Q2,Close account,67
+153,Q2,Login or OTP issue,227
+153,Q2,Update personal details,156
+153,Q2,Account locked,129
+153,Q2,App error,102
+153,Q2,Close account,75
+154,Q2,Login or OTP issue,282
+154,Q2,Update personal details,207
+154,Q2,Account locked,150
+154,Q2,App error,126
+154,Q2,Close account,97
+155,Q2,Login or OTP issue,302
+155,Q2,Update personal details,205
+155,Q2,Account locked,173
+155,Q2,App error,124
+155,Q2,Close account,100
+156,Q2,Login or OTP issue,279
+156,Q2,Update personal details,226
+156,Q2,Account locked,130
+156,Q2,App error,134
+156,Q2,Close account,78
+157,Q2,Login or OTP issue,238
+157,Q2,Update personal details,198
+157,Q2,Account locked,141
+157,Q2,App error,118
+157,Q2,Close account,72
+158,Q2,Login or OTP issue,268
+158,Q2,Update personal details,171
+158,Q2,Account locked,151
+158,Q2,App error,138
+158,Q2,Close account,79
+159,Q2,Login or OTP issue,191
+159,Q2,Update personal details,146
+159,Q2,Account locked,102
+159,Q2,App error,94
+159,Q2,Close account,67
+160,Q2,Login or OTP issue,199
+160,Q2,Update personal details,125
+160,Q2,Account locked,109
+160,Q2,App error,108
+160,Q2,Close account,81
+161,Q2,Login or OTP issue,282
+161,Q2,Update personal details,229
+161,Q2,Account locked,183
+161,Q2,App error,143
+161,Q2,Close account,94
+162,Q2,Login or OTP issue,269
+162,Q2,Update personal details,215
+162,Q2,Account locked,161
+162,Q2,App error,135
+162,Q2,Close account,99
+163,Q2,Login or OTP issue,257
+163,Q2,Update personal details,207
+163,Q2,Account locked,111
+163,Q2,App error,94
+163,Q2,Close account,83
+164,Q2,Login or OTP issue,262
+164,Q2,Update personal details,217
+164,Q2,Account locked,136
+164,Q2,App error,121
+164,Q2,Close account,95
+165,Q2,Login or OTP issue,260
+165,Q2,Update personal details,173
+165,Q2,Account locked,146
+165,Q2,App error,115
+165,Q2,Close account,87
+166,Q2,Login or OTP issue,222
+166,Q2,Update personal details,155
+166,Q2,Account locked,127
+166,Q2,App error,97
+166,Q2,Close account,69
+167,Q2,Login or OTP issue,273
+167,Q2,Update personal details,166
+167,Q2,Account locked,120
+167,Q2,App error,103
+167,Q2,Close account,106
+168,Q2,Login or OTP issue,302
+168,Q2,Update personal details,219
+168,Q2,Account locked,187
+168,Q2,App error,156
+168,Q2,Close account,120
+169,Q2,Login or OTP issue,306
+169,Q2,Update personal details,216
+169,Q2,Account locked,160
+169,Q2,App error,144
+169,Q2,Close account,111
+170,Q2,Login or OTP issue,220
+170,Q2,Update personal details,167
+170,Q2,Account locked,127
+170,Q2,App error,115
+170,Q2,Close account,61
+171,Q2,Login or OTP issue,269
+171,Q2,Update personal details,164
+171,Q2,Account locked,124
+171,Q2,App error,114
+171,Q2,Close account,104
+172,Q2,Login or OTP issue,221
+172,Q2,Update personal details,196
+172,Q2,Account locked,150
+172,Q2,App error,122
+172,Q2,Close account,79
+173,Q2,Login or OTP issue,211
+173,Q2,Update personal details,169
+173,Q2,Account locked,101
+173,Q2,App error,79
+173,Q2,Close account,74
+174,Q2,Login or OTP issue,239
+174,Q2,Update personal details,163
+174,Q2,Account locked,138
+174,Q2,App error,124
+174,Q2,Close account,85
+175,Q2,Login or OTP issue,321
+175,Q2,Update personal details,198
+175,Q2,Account locked,174
+175,Q2,App error,151
+175,Q2,Close account,95
+176,Q2,Login or OTP issue,260
+176,Q2,Update personal details,206
+176,Q2,Account locked,165
+176,Q2,App error,129
+176,Q2,Close account,88
+177,Q2,Login or OTP issue,213
+177,Q2,Update personal details,199
+177,Q2,Account locked,151
+177,Q2,App error,112
+177,Q2,Close account,92
+178,Q2,Login or OTP issue,278
+178,Q2,Update personal details,184
+178,Q2,Account locked,161
+178,Q2,App error,112
+178,Q2,Close account,91
+179,Q2,Login or OTP issue,252
+179,Q2,Update personal details,172
+179,Q2,Account locked,143
+179,Q2,App error,111
+179,Q2,Close account,99
+180,Q2,Login or OTP issue,211
+180,Q2,Update personal details,188
+180,Q2,Account locked,127
+180,Q2,App error,93
+180,Q2,Close account,67
+181,Q2,Login or OTP issue,245
+181,Q2,Update personal details,185
+181,Q2,Account locked,123
+181,Q2,App error,107
+181,Q2,Close account,86
+182,Q2,Login or OTP issue,291
+182,Q2,Update personal details,245
+182,Q2,Account locked,150
+182,Q2,App error,138
+182,Q2,Close account,96
+183,Q2,Login or OTP issue,264
+183,Q2,Update personal details,215
+183,Q2,Account locked,165
+183,Q2,App error,145
+183,Q2,Close account,98
+184,Q2,Login or OTP issue,251
+184,Q2,Update personal details,180
+184,Q2,Account locked,135
+184,Q2,App error,106
+184,Q2,Close account,73
+185,Q2,Login or OTP issue,244
+185,Q2,Update personal details,200
+185,Q2,Account locked,162
+185,Q2,App error,107
+185,Q2,Close account,82
+186,Q2,Login or OTP issue,224
+186,Q2,Update personal details,167
+186,Q2,Account locked,115
+186,Q2,App error,107
+186,Q2,Close account,76
+187,Q2,Login or OTP issue,239
+187,Q2,Update personal details,154
+187,Q2,Account locked,128
+187,Q2,App error,110
+187,Q2,Close account,79
+188,Q2,Login or OTP issue,238
+188,Q2,Update personal details,187
+188,Q2,Account locked,137
+188,Q2,App error,116
+188,Q2,Close account,82
+189,Q2,Login or OTP issue,252
+189,Q2,Update personal details,224
+189,Q2,Account locked,159
+189,Q2,App error,134
+189,Q2,Close account,100
+190,Q2,Login or OTP issue,261
+190,Q2,Update personal details,207
+190,Q2,Account locked,117
+190,Q2,App error,131
+190,Q2,Close account,89
+191,Q2,Login or OTP issue,217
+191,Q2,Update personal details,195
+191,Q2,Account locked,137
+191,Q2,App error,119
+191,Q2,Close account,73
+192,Q2,Login or OTP issue,220
+192,Q2,Update personal details,154
+192,Q2,Account locked,119
+192,Q2,App error,101
+192,Q2,Close account,75
+193,Q2,Login or OTP issue,234
+193,Q2,Update personal details,163
+193,Q2,Account locked,129
+193,Q2,App error,113
+193,Q2,Close account,75
+194,Q2,Login or OTP issue,219
+194,Q2,Update personal details,124
+194,Q2,Account locked,134
+194,Q2,App error,104
+194,Q2,Close account,78
+195,Q2,Login or OTP issue,235
+195,Q2,Update personal details,176
+195,Q2,Account locked,120
+195,Q2,App error,122
+195,Q2,Close account,76
+196,Q2,Login or OTP issue,297
+196,Q2,Update personal details,234
+196,Q2,Account locked,179
+196,Q2,App error,130
+196,Q2,Close account,112
+197,Q2,Login or OTP issue,262
+197,Q2,Update personal details,208
+197,Q2,Account locked,175
+197,Q2,App error,135
+197,Q2,Close account,99
+198,Q2,Login or OTP issue,262
+198,Q2,Update personal details,174
+198,Q2,Account locked,125
+198,Q2,App error,106
+198,Q2,Close account,84
+199,Q2,Login or OTP issue,259
+199,Q2,Update personal details,197
+199,Q2,Account locked,132
+199,Q2,App error,121
+199,Q2,Close account,81
+200,Q2,Login or OTP issue,272
+200,Q2,Update personal details,158
+200,Q2,Account locked,159
+200,Q2,App error,124
+200,Q2,Close account,78
+201,Q2,Login or OTP issue,209
+201,Q2,Update personal details,157
+201,Q2,Account locked,145
+201,Q2,App error,85
+201,Q2,Close account,60
+202,Q2,Login or OTP issue,238
+202,Q2,Update personal details,193
+202,Q2,Account locked,128
+202,Q2,App error,140
+202,Q2,Close account,91
+203,Q2,Login or OTP issue,313
+203,Q2,Update personal details,206
+203,Q2,Account locked,171
+203,Q2,App error,130
+203,Q2,Close account,107
+204,Q2,Login or OTP issue,272
+204,Q2,Update personal details,204
+204,Q2,Account locked,150
+204,Q2,App error,137
+204,Q2,Close account,94
+205,Q2,Login or OTP issue,284
+205,Q2,Update personal details,186
+205,Q2,Account locked,160
+205,Q2,App error,135
+205,Q2,Close account,80
+0,Q3,Unrecognised transaction,233
+0,Q3,Suspicious message,177
+0,Q3,Dispute status,138
+0,Q3,Block card,108
+0,Q3,Chargeback,78
+1,Q3,Unrecognised transaction,228
+1,Q3,Suspicious message,183
+1,Q3,Dispute status,156
+1,Q3,Block card,130
+1,Q3,Chargeback,102
+2,Q3,Unrecognised transaction,195
+2,Q3,Suspicious message,139
+2,Q3,Dispute status,86
+2,Q3,Block card,88
+2,Q3,Chargeback,52
+3,Q3,Unrecognised transaction,186
+3,Q3,Suspicious message,157
+3,Q3,Dispute status,112
+3,Q3,Block card,95
+3,Q3,Chargeback,50
+4,Q3,Unrecognised transaction,214
+4,Q3,Suspicious message,175
+4,Q3,Dispute status,118
+4,Q3,Block card,87
+4,Q3,Chargeback,75
+5,Q3,Unrecognised transaction,182
+5,Q3,Suspicious message,124
+5,Q3,Dispute status,102
+5,Q3,Block card,86
+5,Q3,Chargeback,71
+6,Q3,Unrecognised transaction,168
+6,Q3,Suspicious message,120
+6,Q3,Dispute status,102
+6,Q3,Block card,76
+6,Q3,Chargeback,51
+7,Q3,Unrecognised transaction,235
+7,Q3,Suspicious message,172
+7,Q3,Dispute status,130
+7,Q3,Block card,103
+7,Q3,Chargeback,76
+8,Q3,Unrecognised transaction,208
+8,Q3,Suspicious message,166
+8,Q3,Dispute status,110
+8,Q3,Block card,106
+8,Q3,Chargeback,81
+9,Q3,Unrecognised transaction,187
+9,Q3,Suspicious message,137
+9,Q3,Dispute status,103
+9,Q3,Block card,95
+9,Q3,Chargeback,76
+10,Q3,Unrecognised transaction,177
+10,Q3,Suspicious message,173
+10,Q3,Dispute status,92
+10,Q3,Block card,122
+10,Q3,Chargeback,69
+11,Q3,Unrecognised transaction,176
+11,Q3,Suspicious message,153
+11,Q3,Dispute status,130
+11,Q3,Block card,112
+11,Q3,Chargeback,79
+12,Q3,Unrecognised transaction,206
+12,Q3,Suspicious message,157
+12,Q3,Dispute status,99
+12,Q3,Block card,80
+12,Q3,Chargeback,70
+13,Q3,Unrecognised transaction,192
+13,Q3,Suspicious message,153
+13,Q3,Dispute status,103
+13,Q3,Block card,102
+13,Q3,Chargeback,74
+14,Q3,Unrecognised transaction,228
+14,Q3,Suspicious message,178
+14,Q3,Dispute status,136
+14,Q3,Block card,102
+14,Q3,Chargeback,80
+15,Q3,Unrecognised transaction,232
+15,Q3,Suspicious message,158
+15,Q3,Dispute status,128
+15,Q3,Block card,110
+15,Q3,Chargeback,77
+16,Q3,Unrecognised transaction,185
+16,Q3,Suspicious message,136
+16,Q3,Dispute status,112
+16,Q3,Block card,95
+16,Q3,Chargeback,58
+17,Q3,Unrecognised transaction,212
+17,Q3,Suspicious message,136
+17,Q3,Dispute status,111
+17,Q3,Block card,100
+17,Q3,Chargeback,65
+18,Q3,Unrecognised transaction,243
+18,Q3,Suspicious message,176
+18,Q3,Dispute status,126
+18,Q3,Block card,94
+18,Q3,Chargeback,64
+19,Q3,Unrecognised transaction,181
+19,Q3,Suspicious message,136
+19,Q3,Dispute status,106
+19,Q3,Block card,69
+19,Q3,Chargeback,54
+20,Q3,Unrecognised transaction,171
+20,Q3,Suspicious message,141
+20,Q3,Dispute status,83
+20,Q3,Block card,88
+20,Q3,Chargeback,70
+21,Q3,Unrecognised transaction,231
+21,Q3,Suspicious message,146
+21,Q3,Dispute status,116
+21,Q3,Block card,108
+21,Q3,Chargeback,66
+22,Q3,Unrecognised transaction,205
+22,Q3,Suspicious message,152
+22,Q3,Dispute status,111
+22,Q3,Block card,102
+22,Q3,Chargeback,73
+23,Q3,Unrecognised transaction,182
+23,Q3,Suspicious message,126
+23,Q3,Dispute status,96
+23,Q3,Block card,83
+23,Q3,Chargeback,71
+24,Q3,Unrecognised transaction,203
+24,Q3,Suspicious message,143
+24,Q3,Dispute status,100
+24,Q3,Block card,89
+24,Q3,Chargeback,58
+25,Q3,Unrecognised transaction,210
+25,Q3,Suspicious message,127
+25,Q3,Dispute status,91
+25,Q3,Block card,99
+25,Q3,Chargeback,57
+26,Q3,Unrecognised transaction,168
+26,Q3,Suspicious message,131
+26,Q3,Dispute status,88
+26,Q3,Block card,64
+26,Q3,Chargeback,52
+27,Q3,Unrecognised transaction,195
+27,Q3,Suspicious message,139
+27,Q3,Dispute status,108
+27,Q3,Block card,85
+27,Q3,Chargeback,55
+28,Q3,Unrecognised transaction,216
+28,Q3,Suspicious message,185
+28,Q3,Dispute status,138
+28,Q3,Block card,90
+28,Q3,Chargeback,70
+29,Q3,Unrecognised transaction,215
+29,Q3,Suspicious message,177
+29,Q3,Dispute status,133
+29,Q3,Block card,123
+29,Q3,Chargeback,86
+30,Q3,Unrecognised transaction,182
+30,Q3,Suspicious message,166
+30,Q3,Dispute status,88
+30,Q3,Block card,92
+30,Q3,Chargeback,62
+31,Q3,Unrecognised transaction,236
+31,Q3,Suspicious message,154
+31,Q3,Dispute status,95
+31,Q3,Block card,93
+31,Q3,Chargeback,74
+32,Q3,Unrecognised transaction,198
+32,Q3,Suspicious message,152
+32,Q3,Dispute status,116
+32,Q3,Block card,84
+32,Q3,Chargeback,80
+33,Q3,Unrecognised transaction,181
+33,Q3,Suspicious message,128
+33,Q3,Dispute status,91
+33,Q3,Block card,78
+33,Q3,Chargeback,60
+34,Q3,Unrecognised transaction,200
+34,Q3,Suspicious message,147
+34,Q3,Dispute status,106
+34,Q3,Block card,97
+34,Q3,Chargeback,56
+35,Q3,Unrecognised transaction,219
+35,Q3,Suspicious message,178
+35,Q3,Dispute status,136
+35,Q3,Block card,92
+35,Q3,Chargeback,83
+36,Q3,Unrecognised transaction,228
+36,Q3,Suspicious message,165
+36,Q3,Dispute status,119
+36,Q3,Block card,103
+36,Q3,Chargeback,78
+37,Q3,Unrecognised transaction,220
+37,Q3,Suspicious message,134
+37,Q3,Dispute status,91
+37,Q3,Block card,88
+37,Q3,Chargeback,63
+38,Q3,Unrecognised transaction,198
+38,Q3,Suspicious message,146
+38,Q3,Dispute status,102
+38,Q3,Block card,87
+38,Q3,Chargeback,73
+39,Q3,Unrecognised transaction,225
+39,Q3,Suspicious message,150
+39,Q3,Dispute status,123
+39,Q3,Block card,94
+39,Q3,Chargeback,56
+40,Q3,Unrecognised transaction,181
+40,Q3,Suspicious message,139
+40,Q3,Dispute status,104
+40,Q3,Block card,88
+40,Q3,Chargeback,50
+41,Q3,Unrecognised transaction,203
+41,Q3,Suspicious message,140
+41,Q3,Dispute status,108
+41,Q3,Block card,92
+41,Q3,Chargeback,72
+42,Q3,Unrecognised transaction,239
+42,Q3,Suspicious message,170
+42,Q3,Dispute status,133
+42,Q3,Block card,114
+42,Q3,Chargeback,70
+43,Q3,Unrecognised transaction,196
+43,Q3,Suspicious message,148
+43,Q3,Dispute status,141
+43,Q3,Block card,89
+43,Q3,Chargeback,59
+44,Q3,Unrecognised transaction,194
+44,Q3,Suspicious message,127
+44,Q3,Dispute status,117
+44,Q3,Block card,82
+44,Q3,Chargeback,45
+45,Q3,Unrecognised transaction,187
+45,Q3,Suspicious message,134
+45,Q3,Dispute status,91
+45,Q3,Block card,94
+45,Q3,Chargeback,63
+46,Q3,Unrecognised transaction,205
+46,Q3,Suspicious message,150
+46,Q3,Dispute status,89
+46,Q3,Block card,83
+46,Q3,Chargeback,78
+47,Q3,Unrecognised transaction,148
+47,Q3,Suspicious message,113
+47,Q3,Dispute status,91
+47,Q3,Block card,81
+47,Q3,Chargeback,59
+48,Q3,Unrecognised transaction,184
+48,Q3,Suspicious message,157
+48,Q3,Dispute status,115
+48,Q3,Block card,85
+48,Q3,Chargeback,79
+49,Q3,Unrecognised transaction,236
+49,Q3,Suspicious message,162
+49,Q3,Dispute status,150
+49,Q3,Block card,115
+49,Q3,Chargeback,90
+50,Q3,Unrecognised transaction,185
+50,Q3,Suspicious message,180
+50,Q3,Dispute status,102
+50,Q3,Block card,90
+50,Q3,Chargeback,83
+51,Q3,Unrecognised transaction,154
+51,Q3,Suspicious message,137
+51,Q3,Dispute status,94
+51,Q3,Block card,74
+51,Q3,Chargeback,67
+52,Q3,Unrecognised transaction,217
+52,Q3,Suspicious message,124
+52,Q3,Dispute status,121
+52,Q3,Block card,88
+52,Q3,Chargeback,50
+53,Q3,Unrecognised transaction,170
+53,Q3,Suspicious message,128
+53,Q3,Dispute status,114
+53,Q3,Block card,96
+53,Q3,Chargeback,60
+54,Q3,Unrecognised transaction,179
+54,Q3,Suspicious message,112
+54,Q3,Dispute status,99
+54,Q3,Block card,72
+54,Q3,Chargeback,52
+55,Q3,Unrecognised transaction,220
+55,Q3,Suspicious message,189
+55,Q3,Dispute status,100
+55,Q3,Block card,93
+55,Q3,Chargeback,71
+56,Q3,Unrecognised transaction,242
+56,Q3,Suspicious message,198
+56,Q3,Dispute status,139
+56,Q3,Block card,114
+56,Q3,Chargeback,84
+57,Q3,Unrecognised transaction,227
+57,Q3,Suspicious message,147
+57,Q3,Dispute status,111
+57,Q3,Block card,99
+57,Q3,Chargeback,75
+58,Q3,Unrecognised transaction,195
+58,Q3,Suspicious message,123
+58,Q3,Dispute status,121
+58,Q3,Block card,88
+58,Q3,Chargeback,63
+59,Q3,Unrecognised transaction,220
+59,Q3,Suspicious message,165
+59,Q3,Dispute status,113
+59,Q3,Block card,88
+59,Q3,Chargeback,63
+60,Q3,Unrecognised transaction,199
+60,Q3,Suspicious message,168
+60,Q3,Dispute status,129
+60,Q3,Block card,114
+60,Q3,Chargeback,79
+61,Q3,Unrecognised transaction,121
+61,Q3,Suspicious message,101
+61,Q3,Dispute status,64
+61,Q3,Block card,54
+61,Q3,Chargeback,48
+62,Q3,Unrecognised transaction,189
+62,Q3,Suspicious message,130
+62,Q3,Dispute status,112
+62,Q3,Block card,95
+62,Q3,Chargeback,55
+63,Q3,Unrecognised transaction,237
+63,Q3,Suspicious message,194
+63,Q3,Dispute status,166
+63,Q3,Block card,105
+63,Q3,Chargeback,86
+64,Q3,Unrecognised transaction,221
+64,Q3,Suspicious message,173
+64,Q3,Dispute status,127
+64,Q3,Block card,127
+64,Q3,Chargeback,64
+65,Q3,Unrecognised transaction,179
+65,Q3,Suspicious message,129
+65,Q3,Dispute status,101
+65,Q3,Block card,94
+65,Q3,Chargeback,43
+66,Q3,Unrecognised transaction,182
+66,Q3,Suspicious message,133
+66,Q3,Dispute status,117
+66,Q3,Block card,93
+66,Q3,Chargeback,49
+67,Q3,Unrecognised transaction,181
+67,Q3,Suspicious message,150
+67,Q3,Dispute status,99
+67,Q3,Block card,72
+67,Q3,Chargeback,59
+68,Q3,Unrecognised transaction,150
+68,Q3,Suspicious message,127
+68,Q3,Dispute status,106
+68,Q3,Block card,78
+68,Q3,Chargeback,58
+69,Q3,Unrecognised transaction,220
+69,Q3,Suspicious message,157
+69,Q3,Dispute status,108
+69,Q3,Block card,88
+69,Q3,Chargeback,64
+70,Q3,Unrecognised transaction,224
+70,Q3,Suspicious message,174
+70,Q3,Dispute status,143
+70,Q3,Block card,97
+70,Q3,Chargeback,83
+71,Q3,Unrecognised transaction,231
+71,Q3,Suspicious message,163
+71,Q3,Dispute status,133
+71,Q3,Block card,117
+71,Q3,Chargeback,82
+72,Q3,Unrecognised transaction,202
+72,Q3,Suspicious message,145
+72,Q3,Dispute status,100
+72,Q3,Block card,99
+72,Q3,Chargeback,54
+73,Q3,Unrecognised transaction,119
+73,Q3,Suspicious message,107
+73,Q3,Dispute status,78
+73,Q3,Block card,65
+73,Q3,Chargeback,48
+74,Q3,Unrecognised transaction,166
+74,Q3,Suspicious message,126
+74,Q3,Dispute status,102
+74,Q3,Block card,76
+74,Q3,Chargeback,76
+75,Q3,Unrecognised transaction,159
+75,Q3,Suspicious message,119
+75,Q3,Dispute status,82
+75,Q3,Block card,80
+75,Q3,Chargeback,51
+76,Q3,Unrecognised transaction,191
+76,Q3,Suspicious message,140
+76,Q3,Dispute status,133
+76,Q3,Block card,90
+76,Q3,Chargeback,81
+77,Q3,Unrecognised transaction,242
+77,Q3,Suspicious message,182
+77,Q3,Dispute status,122
+77,Q3,Block card,120
+77,Q3,Chargeback,79
+78,Q3,Unrecognised transaction,260
+78,Q3,Suspicious message,173
+78,Q3,Dispute status,116
+78,Q3,Block card,102
+78,Q3,Chargeback,86
+79,Q3,Unrecognised transaction,174
+79,Q3,Suspicious message,124
+79,Q3,Dispute status,116
+79,Q3,Block card,77
+79,Q3,Chargeback,60
+80,Q3,Unrecognised transaction,192
+80,Q3,Suspicious message,139
+80,Q3,Dispute status,143
+80,Q3,Block card,96
+80,Q3,Chargeback,69
+81,Q3,Unrecognised transaction,183
+81,Q3,Suspicious message,139
+81,Q3,Dispute status,109
+81,Q3,Block card,81
+81,Q3,Chargeback,65
+82,Q3,Unrecognised transaction,145
+82,Q3,Suspicious message,109
+82,Q3,Dispute status,106
+82,Q3,Block card,78
+82,Q3,Chargeback,49
+83,Q3,Unrecognised transaction,216
+83,Q3,Suspicious message,166
+83,Q3,Dispute status,122
+83,Q3,Block card,107
+83,Q3,Chargeback,93
+84,Q3,Unrecognised transaction,234
+84,Q3,Suspicious message,171
+84,Q3,Dispute status,119
+84,Q3,Block card,97
+84,Q3,Chargeback,79
+85,Q3,Unrecognised transaction,230
+85,Q3,Suspicious message,181
+85,Q3,Dispute status,129
+85,Q3,Block card,104
+85,Q3,Chargeback,60
+86,Q3,Unrecognised transaction,208
+86,Q3,Suspicious message,133
+86,Q3,Dispute status,104
+86,Q3,Block card,86
+86,Q3,Chargeback,60
+87,Q3,Unrecognised transaction,181
+87,Q3,Suspicious message,156
+87,Q3,Dispute status,110
+87,Q3,Block card,95
+87,Q3,Chargeback,63
+88,Q3,Unrecognised transaction,184
+88,Q3,Suspicious message,164
+88,Q3,Dispute status,104
+88,Q3,Block card,81
+88,Q3,Chargeback,52
+89,Q3,Unrecognised transaction,165
+89,Q3,Suspicious message,128
+89,Q3,Dispute status,105
+89,Q3,Block card,85
+89,Q3,Chargeback,58
+90,Q3,Unrecognised transaction,206
+90,Q3,Suspicious message,146
+90,Q3,Dispute status,109
+90,Q3,Block card,100
+90,Q3,Chargeback,63
+91,Q3,Unrecognised transaction,240
+91,Q3,Suspicious message,162
+91,Q3,Dispute status,128
+91,Q3,Block card,115
+91,Q3,Chargeback,81
+92,Q3,Unrecognised transaction,214
+92,Q3,Suspicious message,172
+92,Q3,Dispute status,114
+92,Q3,Block card,125
+92,Q3,Chargeback,77
+93,Q3,Unrecognised transaction,196
+93,Q3,Suspicious message,128
+93,Q3,Dispute status,108
+93,Q3,Block card,71
+93,Q3,Chargeback,76
+94,Q3,Unrecognised transaction,183
+94,Q3,Suspicious message,150
+94,Q3,Dispute status,107
+94,Q3,Block card,93
+94,Q3,Chargeback,64
+95,Q3,Unrecognised transaction,190
+95,Q3,Suspicious message,157
+95,Q3,Dispute status,138
+95,Q3,Block card,113
+95,Q3,Chargeback,75
+96,Q3,Unrecognised transaction,180
+96,Q3,Suspicious message,123
+96,Q3,Dispute status,104
+96,Q3,Block card,86
+96,Q3,Chargeback,62
+97,Q3,Unrecognised transaction,199
+97,Q3,Suspicious message,149
+97,Q3,Dispute status,94
+97,Q3,Block card,84
+97,Q3,Chargeback,66
+98,Q3,Unrecognised transaction,234
+98,Q3,Suspicious message,190
+98,Q3,Dispute status,151
+98,Q3,Block card,116
+98,Q3,Chargeback,75
+99,Q3,Unrecognised transaction,229
+99,Q3,Suspicious message,143
+99,Q3,Dispute status,143
+99,Q3,Block card,89
+99,Q3,Chargeback,59
+100,Q3,Unrecognised transaction,197
+100,Q3,Suspicious message,148
+100,Q3,Dispute status,94
+100,Q3,Block card,83
+100,Q3,Chargeback,64
+101,Q3,Unrecognised transaction,188
+101,Q3,Suspicious message,158
+101,Q3,Dispute status,107
+101,Q3,Block card,89
+101,Q3,Chargeback,64
+102,Q3,Unrecognised transaction,168
+102,Q3,Suspicious message,124
+102,Q3,Dispute status,104
+102,Q3,Block card,68
+102,Q3,Chargeback,47
+103,Q3,Unrecognised transaction,153
+103,Q3,Suspicious message,99
+103,Q3,Dispute status,88
+103,Q3,Block card,74
+103,Q3,Chargeback,52
+104,Q3,Unrecognised transaction,165
+104,Q3,Suspicious message,159
+104,Q3,Dispute status,102
+104,Q3,Block card,102
+104,Q3,Chargeback,71
+105,Q3,Unrecognised transaction,231
+105,Q3,Suspicious message,173
+105,Q3,Dispute status,115
+105,Q3,Block card,127
+105,Q3,Chargeback,68
+106,Q3,Unrecognised transaction,203
+106,Q3,Suspicious message,152
+106,Q3,Dispute status,103
+106,Q3,Block card,90
+106,Q3,Chargeback,82
+107,Q3,Unrecognised transaction,204
+107,Q3,Suspicious message,124
+107,Q3,Dispute status,116
+107,Q3,Block card,95
+107,Q3,Chargeback,65
+108,Q3,Unrecognised transaction,196
+108,Q3,Suspicious message,150
+108,Q3,Dispute status,122
+108,Q3,Block card,112
+108,Q3,Chargeback,60
+109,Q3,Unrecognised transaction,198
+109,Q3,Suspicious message,149
+109,Q3,Dispute status,108
+109,Q3,Block card,90
+109,Q3,Chargeback,63
+110,Q3,Unrecognised transaction,169
+110,Q3,Suspicious message,101
+110,Q3,Dispute status,82
+110,Q3,Block card,64
+110,Q3,Chargeback,47
+111,Q3,Unrecognised transaction,229
+111,Q3,Suspicious message,156
+111,Q3,Dispute status,129
+111,Q3,Block card,88
+111,Q3,Chargeback,70
+112,Q3,Unrecognised transaction,185
+112,Q3,Suspicious message,187
+112,Q3,Dispute status,121
+112,Q3,Block card,84
+112,Q3,Chargeback,78
+113,Q3,Unrecognised transaction,206
+113,Q3,Suspicious message,174
+113,Q3,Dispute status,114
+113,Q3,Block card,97
+113,Q3,Chargeback,78
+114,Q3,Unrecognised transaction,196
+114,Q3,Suspicious message,138
+114,Q3,Dispute status,99
+114,Q3,Block card,73
+114,Q3,Chargeback,72
+115,Q3,Unrecognised transaction,197
+115,Q3,Suspicious message,128
+115,Q3,Dispute status,108
+115,Q3,Block card,96
+115,Q3,Chargeback,59
+116,Q3,Unrecognised transaction,189
+116,Q3,Suspicious message,127
+116,Q3,Dispute status,119
+116,Q3,Block card,77
+116,Q3,Chargeback,66
+117,Q3,Unrecognised transaction,132
+117,Q3,Suspicious message,99
+117,Q3,Dispute status,74
+117,Q3,Block card,55
+117,Q3,Chargeback,48
+118,Q3,Unrecognised transaction,183
+118,Q3,Suspicious message,146
+118,Q3,Dispute status,107
+118,Q3,Block card,96
+118,Q3,Chargeback,68
+119,Q3,Unrecognised transaction,233
+119,Q3,Suspicious message,166
+119,Q3,Dispute status,121
+119,Q3,Block card,116
+119,Q3,Chargeback,83
+120,Q3,Unrecognised transaction,235
+120,Q3,Suspicious message,173
+120,Q3,Dispute status,110
+120,Q3,Block card,112
+120,Q3,Chargeback,86
+121,Q3,Unrecognised transaction,195
+121,Q3,Suspicious message,111
+121,Q3,Dispute status,97
+121,Q3,Block card,73
+121,Q3,Chargeback,47
+122,Q3,Unrecognised transaction,187
+122,Q3,Suspicious message,140
+122,Q3,Dispute status,110
+122,Q3,Block card,94
+122,Q3,Chargeback,76
+123,Q3,Unrecognised transaction,238
+123,Q3,Suspicious message,159
+123,Q3,Dispute status,110
+123,Q3,Block card,95
+123,Q3,Chargeback,77
+124,Q3,Unrecognised transaction,169
+124,Q3,Suspicious message,131
+124,Q3,Dispute status,83
+124,Q3,Block card,98
+124,Q3,Chargeback,61
+125,Q3,Unrecognised transaction,209
+125,Q3,Suspicious message,151
+125,Q3,Dispute status,114
+125,Q3,Block card,83
+125,Q3,Chargeback,70
+126,Q3,Unrecognised transaction,182
+126,Q3,Suspicious message,427
+126,Q3,Dispute status,103
+126,Q3,Block card,98
+126,Q3,Chargeback,50
+127,Q3,Unrecognised transaction,158
+127,Q3,Suspicious message,344
+127,Q3,Dispute status,94
+127,Q3,Block card,66
+127,Q3,Chargeback,48
+128,Q3,Unrecognised transaction,122
+128,Q3,Suspicious message,303
+128,Q3,Dispute status,74
+128,Q3,Block card,62
+128,Q3,Chargeback,37
+129,Q3,Unrecognised transaction,148
+129,Q3,Suspicious message,301
+129,Q3,Dispute status,81
+129,Q3,Block card,64
+129,Q3,Chargeback,54
+130,Q3,Unrecognised transaction,166
+130,Q3,Suspicious message,323
+130,Q3,Dispute status,69
+130,Q3,Block card,55
+130,Q3,Chargeback,68
+131,Q3,Unrecognised transaction,123
+131,Q3,Suspicious message,266
+131,Q3,Dispute status,75
+131,Q3,Block card,72
+131,Q3,Chargeback,31
+132,Q3,Unrecognised transaction,140
+132,Q3,Suspicious message,282
+132,Q3,Dispute status,80
+132,Q3,Block card,59
+132,Q3,Chargeback,47
+133,Q3,Unrecognised transaction,143
+133,Q3,Suspicious message,405
+133,Q3,Dispute status,89
+133,Q3,Block card,77
+133,Q3,Chargeback,59
+134,Q3,Unrecognised transaction,204
+134,Q3,Suspicious message,159
+134,Q3,Dispute status,113
+134,Q3,Block card,105
+134,Q3,Chargeback,72
+135,Q3,Unrecognised transaction,208
+135,Q3,Suspicious message,150
+135,Q3,Dispute status,100
+135,Q3,Block card,89
+135,Q3,Chargeback,76
+136,Q3,Unrecognised transaction,154
+136,Q3,Suspicious message,146
+136,Q3,Dispute status,96
+136,Q3,Block card,74
+136,Q3,Chargeback,55
+137,Q3,Unrecognised transaction,201
+137,Q3,Suspicious message,124
+137,Q3,Dispute status,105
+137,Q3,Block card,107
+137,Q3,Chargeback,69
+138,Q3,Unrecognised transaction,150
+138,Q3,Suspicious message,124
+138,Q3,Dispute status,96
+138,Q3,Block card,64
+138,Q3,Chargeback,55
+139,Q3,Unrecognised transaction,200
+139,Q3,Suspicious message,161
+139,Q3,Dispute status,109
+139,Q3,Block card,100
+139,Q3,Chargeback,80
+140,Q3,Unrecognised transaction,232
+140,Q3,Suspicious message,201
+140,Q3,Dispute status,142
+140,Q3,Block card,86
+140,Q3,Chargeback,82
+141,Q3,Unrecognised transaction,206
+141,Q3,Suspicious message,183
+141,Q3,Dispute status,107
+141,Q3,Block card,89
+141,Q3,Chargeback,72
+142,Q3,Unrecognised transaction,203
+142,Q3,Suspicious message,132
+142,Q3,Dispute status,117
+142,Q3,Block card,83
+142,Q3,Chargeback,63
+143,Q3,Unrecognised transaction,194
+143,Q3,Suspicious message,142
+143,Q3,Dispute status,118
+143,Q3,Block card,108
+143,Q3,Chargeback,72
+144,Q3,Unrecognised transaction,226
+144,Q3,Suspicious message,138
+144,Q3,Dispute status,109
+144,Q3,Block card,91
+144,Q3,Chargeback,77
+145,Q3,Unrecognised transaction,177
+145,Q3,Suspicious message,124
+145,Q3,Dispute status,98
+145,Q3,Block card,61
+145,Q3,Chargeback,56
+146,Q3,Unrecognised transaction,171
+146,Q3,Suspicious message,131
+146,Q3,Dispute status,103
+146,Q3,Block card,87
+146,Q3,Chargeback,82
+147,Q3,Unrecognised transaction,227
+147,Q3,Suspicious message,150
+147,Q3,Dispute status,104
+147,Q3,Block card,87
+147,Q3,Chargeback,80
+148,Q3,Unrecognised transaction,261
+148,Q3,Suspicious message,182
+148,Q3,Dispute status,136
+148,Q3,Block card,133
+148,Q3,Chargeback,79
+149,Q3,Unrecognised transaction,188
+149,Q3,Suspicious message,146
+149,Q3,Dispute status,101
+149,Q3,Block card,78
+149,Q3,Chargeback,59
+150,Q3,Unrecognised transaction,210
+150,Q3,Suspicious message,144
+150,Q3,Dispute status,111
+150,Q3,Block card,88
+150,Q3,Chargeback,61
+151,Q3,Unrecognised transaction,208
+151,Q3,Suspicious message,169
+151,Q3,Dispute status,115
+151,Q3,Block card,121
+151,Q3,Chargeback,66
+152,Q3,Unrecognised transaction,163
+152,Q3,Suspicious message,132
+152,Q3,Dispute status,114
+152,Q3,Block card,70
+152,Q3,Chargeback,59
+153,Q3,Unrecognised transaction,175
+153,Q3,Suspicious message,146
+153,Q3,Dispute status,109
+153,Q3,Block card,103
+153,Q3,Chargeback,71
+154,Q3,Unrecognised transaction,201
+154,Q3,Suspicious message,163
+154,Q3,Dispute status,119
+154,Q3,Block card,116
+154,Q3,Chargeback,79
+155,Q3,Unrecognised transaction,233
+155,Q3,Suspicious message,144
+155,Q3,Dispute status,148
+155,Q3,Block card,112
+155,Q3,Chargeback,74
+156,Q3,Unrecognised transaction,166
+156,Q3,Suspicious message,126
+156,Q3,Dispute status,101
+156,Q3,Block card,89
+156,Q3,Chargeback,56
+157,Q3,Unrecognised transaction,224
+157,Q3,Suspicious message,171
+157,Q3,Dispute status,132
+157,Q3,Block card,99
+157,Q3,Chargeback,76
+158,Q3,Unrecognised transaction,187
+158,Q3,Suspicious message,137
+158,Q3,Dispute status,97
+158,Q3,Block card,90
+158,Q3,Chargeback,62
+159,Q3,Unrecognised transaction,158
+159,Q3,Suspicious message,123
+159,Q3,Dispute status,83
+159,Q3,Block card,88
+159,Q3,Chargeback,59
+160,Q3,Unrecognised transaction,199
+160,Q3,Suspicious message,145
+160,Q3,Dispute status,98
+160,Q3,Block card,89
+160,Q3,Chargeback,72
+161,Q3,Unrecognised transaction,243
+161,Q3,Suspicious message,155
+161,Q3,Dispute status,116
+161,Q3,Block card,93
+161,Q3,Chargeback,73
+162,Q3,Unrecognised transaction,205
+162,Q3,Suspicious message,153
+162,Q3,Dispute status,131
+162,Q3,Block card,94
+162,Q3,Chargeback,67
+163,Q3,Unrecognised transaction,157
+163,Q3,Suspicious message,133
+163,Q3,Dispute status,98
+163,Q3,Block card,70
+163,Q3,Chargeback,60
+164,Q3,Unrecognised transaction,202
+164,Q3,Suspicious message,169
+164,Q3,Dispute status,117
+164,Q3,Block card,98
+164,Q3,Chargeback,62
+165,Q3,Unrecognised transaction,196
+165,Q3,Suspicious message,143
+165,Q3,Dispute status,100
+165,Q3,Block card,89
+165,Q3,Chargeback,66
+166,Q3,Unrecognised transaction,153
+166,Q3,Suspicious message,110
+166,Q3,Dispute status,88
+166,Q3,Block card,66
+166,Q3,Chargeback,59
+167,Q3,Unrecognised transaction,186
+167,Q3,Suspicious message,153
+167,Q3,Dispute status,92
+167,Q3,Block card,74
+167,Q3,Chargeback,62
+168,Q3,Unrecognised transaction,206
+168,Q3,Suspicious message,155
+168,Q3,Dispute status,114
+168,Q3,Block card,115
+168,Q3,Chargeback,72
+169,Q3,Unrecognised transaction,237
+169,Q3,Suspicious message,194
+169,Q3,Dispute status,153
+169,Q3,Block card,114
+169,Q3,Chargeback,78
+170,Q3,Unrecognised transaction,192
+170,Q3,Suspicious message,141
+170,Q3,Dispute status,114
+170,Q3,Block card,100
+170,Q3,Chargeback,78
+171,Q3,Unrecognised transaction,201
+171,Q3,Suspicious message,169
+171,Q3,Dispute status,108
+171,Q3,Block card,76
+171,Q3,Chargeback,75
+172,Q3,Unrecognised transaction,201
+172,Q3,Suspicious message,149
+172,Q3,Dispute status,123
+172,Q3,Block card,88
+172,Q3,Chargeback,63
+173,Q3,Unrecognised transaction,149
+173,Q3,Suspicious message,121
+173,Q3,Dispute status,94
+173,Q3,Block card,77
+173,Q3,Chargeback,57
+174,Q3,Unrecognised transaction,190
+174,Q3,Suspicious message,114
+174,Q3,Dispute status,107
+174,Q3,Block card,93
+174,Q3,Chargeback,78
+175,Q3,Unrecognised transaction,206
+175,Q3,Suspicious message,163
+175,Q3,Dispute status,137
+175,Q3,Block card,105
+175,Q3,Chargeback,78
+176,Q3,Unrecognised transaction,212
+176,Q3,Suspicious message,158
+176,Q3,Dispute status,122
+176,Q3,Block card,114
+176,Q3,Chargeback,89
+177,Q3,Unrecognised transaction,145
+177,Q3,Suspicious message,104
+177,Q3,Dispute status,72
+177,Q3,Block card,67
+177,Q3,Chargeback,57
+178,Q3,Unrecognised transaction,211
+178,Q3,Suspicious message,162
+178,Q3,Dispute status,125
+178,Q3,Block card,90
+178,Q3,Chargeback,59
+179,Q3,Unrecognised transaction,227
+179,Q3,Suspicious message,154
+179,Q3,Dispute status,122
+179,Q3,Block card,81
+179,Q3,Chargeback,82
+180,Q3,Unrecognised transaction,141
+180,Q3,Suspicious message,113
+180,Q3,Dispute status,82
+180,Q3,Block card,67
+180,Q3,Chargeback,42
+181,Q3,Unrecognised transaction,195
+181,Q3,Suspicious message,139
+181,Q3,Dispute status,107
+181,Q3,Block card,107
+181,Q3,Chargeback,68
+182,Q3,Unrecognised transaction,236
+182,Q3,Suspicious message,176
+182,Q3,Dispute status,141
+182,Q3,Block card,100
+182,Q3,Chargeback,73
+183,Q3,Unrecognised transaction,210
+183,Q3,Suspicious message,176
+183,Q3,Dispute status,128
+183,Q3,Block card,102
+183,Q3,Chargeback,91
+184,Q3,Unrecognised transaction,186
+184,Q3,Suspicious message,151
+184,Q3,Dispute status,100
+184,Q3,Block card,94
+184,Q3,Chargeback,63
+185,Q3,Unrecognised transaction,167
+185,Q3,Suspicious message,126
+185,Q3,Dispute status,117
+185,Q3,Block card,98
+185,Q3,Chargeback,53
+186,Q3,Unrecognised transaction,210
+186,Q3,Suspicious message,153
+186,Q3,Dispute status,114
+186,Q3,Block card,89
+186,Q3,Chargeback,65
+187,Q3,Unrecognised transaction,150
+187,Q3,Suspicious message,118
+187,Q3,Dispute status,93
+187,Q3,Block card,70
+187,Q3,Chargeback,64
+188,Q3,Unrecognised transaction,173
+188,Q3,Suspicious message,139
+188,Q3,Dispute status,95
+188,Q3,Block card,84
+188,Q3,Chargeback,72
+189,Q3,Unrecognised transaction,209
+189,Q3,Suspicious message,163
+189,Q3,Dispute status,132
+189,Q3,Block card,120
+189,Q3,Chargeback,69
+190,Q3,Unrecognised transaction,248
+190,Q3,Suspicious message,172
+190,Q3,Dispute status,117
+190,Q3,Block card,97
+190,Q3,Chargeback,68
+191,Q3,Unrecognised transaction,201
+191,Q3,Suspicious message,152
+191,Q3,Dispute status,123
+191,Q3,Block card,72
+191,Q3,Chargeback,59
+192,Q3,Unrecognised transaction,191
+192,Q3,Suspicious message,146
+192,Q3,Dispute status,88
+192,Q3,Block card,113
+192,Q3,Chargeback,61
+193,Q3,Unrecognised transaction,183
+193,Q3,Suspicious message,135
+193,Q3,Dispute status,89
+193,Q3,Block card,88
+193,Q3,Chargeback,47
+194,Q3,Unrecognised transaction,204
+194,Q3,Suspicious message,145
+194,Q3,Dispute status,75
+194,Q3,Block card,98
+194,Q3,Chargeback,55
+195,Q3,Unrecognised transaction,213
+195,Q3,Suspicious message,147
+195,Q3,Dispute status,120
+195,Q3,Block card,87
+195,Q3,Chargeback,74
+196,Q3,Unrecognised transaction,211
+196,Q3,Suspicious message,157
+196,Q3,Dispute status,127
+196,Q3,Block card,94
+196,Q3,Chargeback,81
+197,Q3,Unrecognised transaction,266
+197,Q3,Suspicious message,187
+197,Q3,Dispute status,138
+197,Q3,Block card,108
+197,Q3,Chargeback,63
+198,Q3,Unrecognised transaction,191
+198,Q3,Suspicious message,148
+198,Q3,Dispute status,108
+198,Q3,Block card,96
+198,Q3,Chargeback,67
+199,Q3,Unrecognised transaction,213
+199,Q3,Suspicious message,175
+199,Q3,Dispute status,114
+199,Q3,Block card,86
+199,Q3,Chargeback,79
+200,Q3,Unrecognised transaction,178
+200,Q3,Suspicious message,155
+200,Q3,Dispute status,127
+200,Q3,Block card,92
+200,Q3,Chargeback,91
+201,Q3,Unrecognised transaction,156
+201,Q3,Suspicious message,122
+201,Q3,Dispute status,116
+201,Q3,Block card,79
+201,Q3,Chargeback,53
+202,Q3,Unrecognised transaction,182
+202,Q3,Suspicious message,139
+202,Q3,Dispute status,86
+202,Q3,Block card,93
+202,Q3,Chargeback,71
+203,Q3,Unrecognised transaction,194
+203,Q3,Suspicious message,163
+203,Q3,Dispute status,130
+203,Q3,Block card,85
+203,Q3,Chargeback,83
+204,Q3,Unrecognised transaction,235
+204,Q3,Suspicious message,180
+204,Q3,Dispute status,133
+204,Q3,Block card,106
+204,Q3,Chargeback,91
+205,Q3,Unrecognised transaction,153
+205,Q3,Suspicious message,153
+205,Q3,Dispute status,103
+205,Q3,Block card,82
+205,Q3,Chargeback,68
+0,Q4,How-to question,350
+0,Q4,Login or OTP issue,304
+0,Q4,Fees and charges,188
+0,Q4,Rewards and offers,161
+0,Q4,App error,133
+1,Q4,How-to question,344
+1,Q4,Login or OTP issue,263
+1,Q4,Fees and charges,187
+1,Q4,Rewards and offers,166
+1,Q4,App error,115
+2,Q4,How-to question,305
+2,Q4,Login or OTP issue,241
+2,Q4,Fees and charges,205
+2,Q4,Rewards and offers,148
+2,Q4,App error,92
+3,Q4,How-to question,238
+3,Q4,Login or OTP issue,183
+3,Q4,Fees and charges,132
+3,Q4,Rewards and offers,111
+3,Q4,App error,82
+4,Q4,How-to question,313
+4,Q4,Login or OTP issue,228
+4,Q4,Fees and charges,175
+4,Q4,Rewards and offers,134
+4,Q4,App error,105
+5,Q4,How-to question,265
+5,Q4,Login or OTP issue,207
+5,Q4,Fees and charges,129
+5,Q4,Rewards and offers,111
+5,Q4,App error,94
+6,Q4,How-to question,304
+6,Q4,Login or OTP issue,211
+6,Q4,Fees and charges,203
+6,Q4,Rewards and offers,127
+6,Q4,App error,117
+7,Q4,How-to question,353
+7,Q4,Login or OTP issue,277
+7,Q4,Fees and charges,197
+7,Q4,Rewards and offers,181
+7,Q4,App error,128
+8,Q4,How-to question,347
+8,Q4,Login or OTP issue,277
+8,Q4,Fees and charges,196
+8,Q4,Rewards and offers,175
+8,Q4,App error,123
+9,Q4,How-to question,270
+9,Q4,Login or OTP issue,207
+9,Q4,Fees and charges,174
+9,Q4,Rewards and offers,130
+9,Q4,App error,100
+10,Q4,How-to question,258
+10,Q4,Login or OTP issue,192
+10,Q4,Fees and charges,164
+10,Q4,Rewards and offers,102
+10,Q4,App error,89
+11,Q4,How-to question,281
+11,Q4,Login or OTP issue,190
+11,Q4,Fees and charges,144
+11,Q4,Rewards and offers,139
+11,Q4,App error,84
+12,Q4,How-to question,266
+12,Q4,Login or OTP issue,190
+12,Q4,Fees and charges,146
+12,Q4,Rewards and offers,123
+12,Q4,App error,82
+13,Q4,How-to question,318
+13,Q4,Login or OTP issue,237
+13,Q4,Fees and charges,216
+13,Q4,Rewards and offers,181
+13,Q4,App error,111
+14,Q4,How-to question,403
+14,Q4,Login or OTP issue,287
+14,Q4,Fees and charges,204
+14,Q4,Rewards and offers,191
+14,Q4,App error,128
+15,Q4,How-to question,342
+15,Q4,Login or OTP issue,227
+15,Q4,Fees and charges,179
+15,Q4,Rewards and offers,153
+15,Q4,App error,110
+16,Q4,How-to question,237
+16,Q4,Login or OTP issue,151
+16,Q4,Fees and charges,168
+16,Q4,Rewards and offers,111
+16,Q4,App error,85
+17,Q4,How-to question,348
+17,Q4,Login or OTP issue,259
+17,Q4,Fees and charges,182
+17,Q4,Rewards and offers,157
+17,Q4,App error,111
+18,Q4,How-to question,280
+18,Q4,Login or OTP issue,224
+18,Q4,Fees and charges,215
+18,Q4,Rewards and offers,128
+18,Q4,App error,99
+19,Q4,How-to question,295
+19,Q4,Login or OTP issue,197
+19,Q4,Fees and charges,154
+19,Q4,Rewards and offers,150
+19,Q4,App error,76
+20,Q4,How-to question,298
+20,Q4,Login or OTP issue,232
+20,Q4,Fees and charges,170
+20,Q4,Rewards and offers,122
+20,Q4,App error,93
+21,Q4,How-to question,349
+21,Q4,Login or OTP issue,266
+21,Q4,Fees and charges,222
+21,Q4,Rewards and offers,162
+21,Q4,App error,109
+22,Q4,How-to question,318
+22,Q4,Login or OTP issue,241
+22,Q4,Fees and charges,180
+22,Q4,Rewards and offers,148
+22,Q4,App error,109
+23,Q4,How-to question,311
+23,Q4,Login or OTP issue,234
+23,Q4,Fees and charges,182
+23,Q4,Rewards and offers,121
+23,Q4,App error,100
+24,Q4,How-to question,264
+24,Q4,Login or OTP issue,189
+24,Q4,Fees and charges,143
+24,Q4,Rewards and offers,159
+24,Q4,App error,92
+25,Q4,How-to question,316
+25,Q4,Login or OTP issue,233
+25,Q4,Fees and charges,143
+25,Q4,Rewards and offers,145
+25,Q4,App error,106
+26,Q4,How-to question,239
+26,Q4,Login or OTP issue,178
+26,Q4,Fees and charges,139
+26,Q4,Rewards and offers,139
+26,Q4,App error,85
+27,Q4,How-to question,305
+27,Q4,Login or OTP issue,224
+27,Q4,Fees and charges,168
+27,Q4,Rewards and offers,135
+27,Q4,App error,102
+28,Q4,How-to question,370
+28,Q4,Login or OTP issue,261
+28,Q4,Fees and charges,190
+28,Q4,Rewards and offers,188
+28,Q4,App error,111
+29,Q4,How-to question,318
+29,Q4,Login or OTP issue,237
+29,Q4,Fees and charges,181
+29,Q4,Rewards and offers,154
+29,Q4,App error,117
+30,Q4,How-to question,309
+30,Q4,Login or OTP issue,208
+30,Q4,Fees and charges,176
+30,Q4,Rewards and offers,126
+30,Q4,App error,89
+31,Q4,How-to question,309
+31,Q4,Login or OTP issue,204
+31,Q4,Fees and charges,170
+31,Q4,Rewards and offers,124
+31,Q4,App error,106
+32,Q4,How-to question,274
+32,Q4,Login or OTP issue,193
+32,Q4,Fees and charges,153
+32,Q4,Rewards and offers,112
+32,Q4,App error,84
+33,Q4,How-to question,293
+33,Q4,Login or OTP issue,220
+33,Q4,Fees and charges,172
+33,Q4,Rewards and offers,144
+33,Q4,App error,90
+34,Q4,How-to question,312
+34,Q4,Login or OTP issue,246
+34,Q4,Fees and charges,198
+34,Q4,Rewards and offers,131
+34,Q4,App error,123
+35,Q4,How-to question,341
+35,Q4,Login or OTP issue,277
+35,Q4,Fees and charges,205
+35,Q4,Rewards and offers,165
+35,Q4,App error,123
+36,Q4,How-to question,270
+36,Q4,Login or OTP issue,224
+36,Q4,Fees and charges,164
+36,Q4,Rewards and offers,137
+36,Q4,App error,106
+37,Q4,How-to question,281
+37,Q4,Login or OTP issue,225
+37,Q4,Fees and charges,161
+37,Q4,Rewards and offers,134
+37,Q4,App error,99
+38,Q4,How-to question,308
+38,Q4,Login or OTP issue,238
+38,Q4,Fees and charges,203
+38,Q4,Rewards and offers,165
+38,Q4,App error,134
+39,Q4,How-to question,319
+39,Q4,Login or OTP issue,220
+39,Q4,Fees and charges,159
+39,Q4,Rewards and offers,141
+39,Q4,App error,106
+40,Q4,How-to question,200
+40,Q4,Login or OTP issue,160
+40,Q4,Fees and charges,85
+40,Q4,Rewards and offers,87
+40,Q4,App error,78
+41,Q4,How-to question,279
+41,Q4,Login or OTP issue,221
+41,Q4,Fees and charges,163
+41,Q4,Rewards and offers,112
+41,Q4,App error,86
+42,Q4,How-to question,339
+42,Q4,Login or OTP issue,274
+42,Q4,Fees and charges,182
+42,Q4,Rewards and offers,172
+42,Q4,App error,134
+43,Q4,How-to question,334
+43,Q4,Login or OTP issue,234
+43,Q4,Fees and charges,207
+43,Q4,Rewards and offers,154
+43,Q4,App error,102
+44,Q4,How-to question,295
+44,Q4,Login or OTP issue,217
+44,Q4,Fees and charges,177
+44,Q4,Rewards and offers,146
+44,Q4,App error,107
+45,Q4,How-to question,280
+45,Q4,Login or OTP issue,196
+45,Q4,Fees and charges,151
+45,Q4,Rewards and offers,136
+45,Q4,App error,95
+46,Q4,How-to question,323
+46,Q4,Login or OTP issue,263
+46,Q4,Fees and charges,173
+46,Q4,Rewards and offers,146
+46,Q4,App error,107
+47,Q4,How-to question,275
+47,Q4,Login or OTP issue,169
+47,Q4,Fees and charges,137
+47,Q4,Rewards and offers,127
+47,Q4,App error,87
+48,Q4,How-to question,264
+48,Q4,Login or OTP issue,226
+48,Q4,Fees and charges,145
+48,Q4,Rewards and offers,140
+48,Q4,App error,104
+49,Q4,How-to question,341
+49,Q4,Login or OTP issue,265
+49,Q4,Fees and charges,189
+49,Q4,Rewards and offers,148
+49,Q4,App error,130
+50,Q4,How-to question,239
+50,Q4,Login or OTP issue,180
+50,Q4,Fees and charges,136
+50,Q4,Rewards and offers,105
+50,Q4,App error,91
+51,Q4,How-to question,296
+51,Q4,Login or OTP issue,201
+51,Q4,Fees and charges,174
+51,Q4,Rewards and offers,140
+51,Q4,App error,99
+52,Q4,How-to question,265
+52,Q4,Login or OTP issue,227
+52,Q4,Fees and charges,161
+52,Q4,Rewards and offers,137
+52,Q4,App error,107
+53,Q4,How-to question,248
+53,Q4,Login or OTP issue,219
+53,Q4,Fees and charges,166
+53,Q4,Rewards and offers,146
+53,Q4,App error,82
+54,Q4,How-to question,279
+54,Q4,Login or OTP issue,202
+54,Q4,Fees and charges,165
+54,Q4,Rewards and offers,106
+54,Q4,App error,114
+55,Q4,How-to question,255
+55,Q4,Login or OTP issue,222
+55,Q4,Fees and charges,176
+55,Q4,Rewards and offers,139
+55,Q4,App error,85
+56,Q4,How-to question,353
+56,Q4,Login or OTP issue,270
+56,Q4,Fees and charges,181
+56,Q4,Rewards and offers,164
+56,Q4,App error,120
+57,Q4,How-to question,403
+57,Q4,Login or OTP issue,299
+57,Q4,Fees and charges,213
+57,Q4,Rewards and offers,194
+57,Q4,App error,124
+58,Q4,How-to question,313
+58,Q4,Login or OTP issue,215
+58,Q4,Fees and charges,195
+58,Q4,Rewards and offers,115
+58,Q4,App error,98
+59,Q4,How-to question,316
+59,Q4,Login or OTP issue,259
+59,Q4,Fees and charges,173
+59,Q4,Rewards and offers,160
+59,Q4,App error,104
+60,Q4,How-to question,304
+60,Q4,Login or OTP issue,261
+60,Q4,Fees and charges,168
+60,Q4,Rewards and offers,146
+60,Q4,App error,101
+61,Q4,How-to question,247
+61,Q4,Login or OTP issue,175
+61,Q4,Fees and charges,131
+61,Q4,Rewards and offers,128
+61,Q4,App error,82
+62,Q4,How-to question,275
+62,Q4,Login or OTP issue,219
+62,Q4,Fees and charges,154
+62,Q4,Rewards and offers,154
+62,Q4,App error,85
+63,Q4,How-to question,310
+63,Q4,Login or OTP issue,242
+63,Q4,Fees and charges,189
+63,Q4,Rewards and offers,202
+63,Q4,App error,107
+64,Q4,How-to question,307
+64,Q4,Login or OTP issue,225
+64,Q4,Fees and charges,174
+64,Q4,Rewards and offers,156
+64,Q4,App error,92
+65,Q4,How-to question,311
+65,Q4,Login or OTP issue,219
+65,Q4,Fees and charges,154
+65,Q4,Rewards and offers,121
+65,Q4,App error,93
+66,Q4,How-to question,348
+66,Q4,Login or OTP issue,246
+66,Q4,Fees and charges,197
+66,Q4,Rewards and offers,127
+66,Q4,App error,122
+67,Q4,How-to question,342
+67,Q4,Login or OTP issue,231
+67,Q4,Fees and charges,173
+67,Q4,Rewards and offers,147
+67,Q4,App error,120
+68,Q4,How-to question,253
+68,Q4,Login or OTP issue,156
+68,Q4,Fees and charges,117
+68,Q4,Rewards and offers,130
+68,Q4,App error,83
+69,Q4,How-to question,294
+69,Q4,Login or OTP issue,241
+69,Q4,Fees and charges,161
+69,Q4,Rewards and offers,143
+69,Q4,App error,94
+70,Q4,How-to question,392
+70,Q4,Login or OTP issue,304
+70,Q4,Fees and charges,203
+70,Q4,Rewards and offers,191
+70,Q4,App error,126
+71,Q4,How-to question,332
+71,Q4,Login or OTP issue,267
+71,Q4,Fees and charges,192
+71,Q4,Rewards and offers,173
+71,Q4,App error,106
+72,Q4,How-to question,310
+72,Q4,Login or OTP issue,230
+72,Q4,Fees and charges,183
+72,Q4,Rewards and offers,158
+72,Q4,App error,116
+73,Q4,How-to question,271
+73,Q4,Login or OTP issue,204
+73,Q4,Fees and charges,149
+73,Q4,Rewards and offers,143
+73,Q4,App error,96
+74,Q4,How-to question,248
+74,Q4,Login or OTP issue,176
+74,Q4,Fees and charges,143
+74,Q4,Rewards and offers,109
+74,Q4,App error,91
+75,Q4,How-to question,237
+75,Q4,Login or OTP issue,206
+75,Q4,Fees and charges,142
+75,Q4,Rewards and offers,103
+75,Q4,App error,88
+76,Q4,How-to question,267
+76,Q4,Login or OTP issue,235
+76,Q4,Fees and charges,167
+76,Q4,Rewards and offers,134
+76,Q4,App error,100
+77,Q4,How-to question,392
+77,Q4,Login or OTP issue,274
+77,Q4,Fees and charges,217
+77,Q4,Rewards and offers,185
+77,Q4,App error,113
+78,Q4,How-to question,313
+78,Q4,Login or OTP issue,578
+78,Q4,Fees and charges,168
+78,Q4,Rewards and offers,146
+78,Q4,App error,123
+79,Q4,How-to question,280
+79,Q4,Login or OTP issue,425
+79,Q4,Fees and charges,134
+79,Q4,Rewards and offers,121
+79,Q4,App error,95
+80,Q4,How-to question,227
+80,Q4,Login or OTP issue,444
+80,Q4,Fees and charges,132
+80,Q4,Rewards and offers,110
+80,Q4,App error,74
+81,Q4,How-to question,227
+81,Q4,Login or OTP issue,437
+81,Q4,Fees and charges,127
+81,Q4,Rewards and offers,122
+81,Q4,App error,79
+82,Q4,How-to question,231
+82,Q4,Login or OTP issue,178
+82,Q4,Fees and charges,119
+82,Q4,Rewards and offers,101
+82,Q4,App error,86
+83,Q4,How-to question,317
+83,Q4,Login or OTP issue,204
+83,Q4,Fees and charges,189
+83,Q4,Rewards and offers,121
+83,Q4,App error,96
+84,Q4,How-to question,381
+84,Q4,Login or OTP issue,273
+84,Q4,Fees and charges,208
+84,Q4,Rewards and offers,176
+84,Q4,App error,115
+85,Q4,How-to question,341
+85,Q4,Login or OTP issue,230
+85,Q4,Fees and charges,187
+85,Q4,Rewards and offers,134
+85,Q4,App error,106
+86,Q4,How-to question,291
+86,Q4,Login or OTP issue,247
+86,Q4,Fees and charges,176
+86,Q4,Rewards and offers,142
+86,Q4,App error,104
+87,Q4,How-to question,231
+87,Q4,Login or OTP issue,181
+87,Q4,Fees and charges,128
+87,Q4,Rewards and offers,99
+87,Q4,App error,77
+88,Q4,How-to question,298
+88,Q4,Login or OTP issue,204
+88,Q4,Fees and charges,175
+88,Q4,Rewards and offers,115
+88,Q4,App error,90
+89,Q4,How-to question,207
+89,Q4,Login or OTP issue,186
+89,Q4,Fees and charges,143
+89,Q4,Rewards and offers,109
+89,Q4,App error,74
+90,Q4,How-to question,297
+90,Q4,Login or OTP issue,227
+90,Q4,Fees and charges,186
+90,Q4,Rewards and offers,129
+90,Q4,App error,91
+91,Q4,How-to question,362
+91,Q4,Login or OTP issue,279
+91,Q4,Fees and charges,184
+91,Q4,Rewards and offers,144
+91,Q4,App error,102
+92,Q4,How-to question,354
+92,Q4,Login or OTP issue,268
+92,Q4,Fees and charges,191
+92,Q4,Rewards and offers,192
+92,Q4,App error,130
+93,Q4,How-to question,312
+93,Q4,Login or OTP issue,215
+93,Q4,Fees and charges,145
+93,Q4,Rewards and offers,162
+93,Q4,App error,109
+94,Q4,How-to question,259
+94,Q4,Login or OTP issue,197
+94,Q4,Fees and charges,142
+94,Q4,Rewards and offers,118
+94,Q4,App error,81
+95,Q4,How-to question,296
+95,Q4,Login or OTP issue,201
+95,Q4,Fees and charges,168
+95,Q4,Rewards and offers,136
+95,Q4,App error,105
+96,Q4,How-to question,216
+96,Q4,Login or OTP issue,193
+96,Q4,Fees and charges,119
+96,Q4,Rewards and offers,112
+96,Q4,App error,74
+97,Q4,How-to question,247
+97,Q4,Login or OTP issue,169
+97,Q4,Fees and charges,136
+97,Q4,Rewards and offers,102
+97,Q4,App error,93
+98,Q4,How-to question,368
+98,Q4,Login or OTP issue,286
+98,Q4,Fees and charges,205
+98,Q4,Rewards and offers,167
+98,Q4,App error,121
+99,Q4,How-to question,359
+99,Q4,Login or OTP issue,253
+99,Q4,Fees and charges,188
+99,Q4,Rewards and offers,163
+99,Q4,App error,126
+100,Q4,How-to question,308
+100,Q4,Login or OTP issue,222
+100,Q4,Fees and charges,171
+100,Q4,Rewards and offers,122
+100,Q4,App error,104
+101,Q4,How-to question,259
+101,Q4,Login or OTP issue,190
+101,Q4,Fees and charges,149
+101,Q4,Rewards and offers,120
+101,Q4,App error,86
+102,Q4,How-to question,282
+102,Q4,Login or OTP issue,223
+102,Q4,Fees and charges,174
+102,Q4,Rewards and offers,138
+102,Q4,App error,108
+103,Q4,How-to question,235
+103,Q4,Login or OTP issue,162
+103,Q4,Fees and charges,130
+103,Q4,Rewards and offers,91
+103,Q4,App error,64
+104,Q4,How-to question,248
+104,Q4,Login or OTP issue,200
+104,Q4,Fees and charges,164
+104,Q4,Rewards and offers,133
+104,Q4,App error,69
+105,Q4,How-to question,367
+105,Q4,Login or OTP issue,283
+105,Q4,Fees and charges,219
+105,Q4,Rewards and offers,189
+105,Q4,App error,126
+106,Q4,How-to question,319
+106,Q4,Login or OTP issue,259
+106,Q4,Fees and charges,206
+106,Q4,Rewards and offers,152
+106,Q4,App error,122
+107,Q4,How-to question,296
+107,Q4,Login or OTP issue,179
+107,Q4,Fees and charges,181
+107,Q4,Rewards and offers,125
+107,Q4,App error,96
+108,Q4,How-to question,309
+108,Q4,Login or OTP issue,223
+108,Q4,Fees and charges,164
+108,Q4,Rewards and offers,137
+108,Q4,App error,98
+109,Q4,How-to question,235
+109,Q4,Login or OTP issue,201
+109,Q4,Fees and charges,158
+109,Q4,Rewards and offers,124
+109,Q4,App error,75
+110,Q4,How-to question,249
+110,Q4,Login or OTP issue,159
+110,Q4,Fees and charges,134
+110,Q4,Rewards and offers,140
+110,Q4,App error,85
+111,Q4,How-to question,268
+111,Q4,Login or OTP issue,203
+111,Q4,Fees and charges,167
+111,Q4,Rewards and offers,109
+111,Q4,App error,105
+112,Q4,How-to question,317
+112,Q4,Login or OTP issue,252
+112,Q4,Fees and charges,178
+112,Q4,Rewards and offers,173
+112,Q4,App error,121
+113,Q4,How-to question,320
+113,Q4,Login or OTP issue,228
+113,Q4,Fees and charges,201
+113,Q4,Rewards and offers,151
+113,Q4,App error,116
+114,Q4,How-to question,256
+114,Q4,Login or OTP issue,207
+114,Q4,Fees and charges,138
+114,Q4,Rewards and offers,105
+114,Q4,App error,91
+115,Q4,How-to question,283
+115,Q4,Login or OTP issue,221
+115,Q4,Fees and charges,149
+115,Q4,Rewards and offers,152
+115,Q4,App error,99
+116,Q4,How-to question,290
+116,Q4,Login or OTP issue,206
+116,Q4,Fees and charges,200
+116,Q4,Rewards and offers,153
+116,Q4,App error,122
+117,Q4,How-to question,269
+117,Q4,Login or OTP issue,206
+117,Q4,Fees and charges,153
+117,Q4,Rewards and offers,133
+117,Q4,App error,97
+118,Q4,How-to question,311
+118,Q4,Login or OTP issue,229
+118,Q4,Fees and charges,184
+118,Q4,Rewards and offers,124
+118,Q4,App error,99
+119,Q4,How-to question,366
+119,Q4,Login or OTP issue,286
+119,Q4,Fees and charges,200
+119,Q4,Rewards and offers,153
+119,Q4,App error,145
+120,Q4,How-to question,339
+120,Q4,Login or OTP issue,255
+120,Q4,Fees and charges,177
+120,Q4,Rewards and offers,173
+120,Q4,App error,116
+121,Q4,How-to question,219
+121,Q4,Login or OTP issue,149
+121,Q4,Fees and charges,120
+121,Q4,Rewards and offers,78
+121,Q4,App error,59
+122,Q4,How-to question,315
+122,Q4,Login or OTP issue,233
+122,Q4,Fees and charges,158
+122,Q4,Rewards and offers,143
+122,Q4,App error,93
+123,Q4,How-to question,260
+123,Q4,Login or OTP issue,231
+123,Q4,Fees and charges,135
+123,Q4,Rewards and offers,157
+123,Q4,App error,94
+124,Q4,How-to question,266
+124,Q4,Login or OTP issue,193
+124,Q4,Fees and charges,148
+124,Q4,Rewards and offers,134
+124,Q4,App error,100
+125,Q4,How-to question,243
+125,Q4,Login or OTP issue,239
+125,Q4,Fees and charges,177
+125,Q4,Rewards and offers,130
+125,Q4,App error,105
+126,Q4,How-to question,354
+126,Q4,Login or OTP issue,265
+126,Q4,Fees and charges,203
+126,Q4,Rewards and offers,174
+126,Q4,App error,127
+127,Q4,How-to question,345
+127,Q4,Login or OTP issue,214
+127,Q4,Fees and charges,163
+127,Q4,Rewards and offers,174
+127,Q4,App error,101
+128,Q4,How-to question,286
+128,Q4,Login or OTP issue,202
+128,Q4,Fees and charges,151
+128,Q4,Rewards and offers,125
+128,Q4,App error,103
+129,Q4,How-to question,307
+129,Q4,Login or OTP issue,182
+129,Q4,Fees and charges,181
+129,Q4,Rewards and offers,155
+129,Q4,App error,116
+130,Q4,How-to question,294
+130,Q4,Login or OTP issue,224
+130,Q4,Fees and charges,170
+130,Q4,Rewards and offers,118
+130,Q4,App error,94
+131,Q4,How-to question,271
+131,Q4,Login or OTP issue,197
+131,Q4,Fees and charges,133
+131,Q4,Rewards and offers,122
+131,Q4,App error,78
+132,Q4,How-to question,285
+132,Q4,Login or OTP issue,204
+132,Q4,Fees and charges,156
+132,Q4,Rewards and offers,127
+132,Q4,App error,92
+133,Q4,How-to question,340
+133,Q4,Login or OTP issue,242
+133,Q4,Fees and charges,168
+133,Q4,Rewards and offers,140
+133,Q4,App error,113
+134,Q4,How-to question,334
+134,Q4,Login or OTP issue,246
+134,Q4,Fees and charges,182
+134,Q4,Rewards and offers,164
+134,Q4,App error,119
+135,Q4,How-to question,258
+135,Q4,Login or OTP issue,205
+135,Q4,Fees and charges,152
+135,Q4,Rewards and offers,126
+135,Q4,App error,96
+136,Q4,How-to question,282
+136,Q4,Login or OTP issue,218
+136,Q4,Fees and charges,162
+136,Q4,Rewards and offers,121
+136,Q4,App error,88
+137,Q4,How-to question,329
+137,Q4,Login or OTP issue,225
+137,Q4,Fees and charges,182
+137,Q4,Rewards and offers,116
+137,Q4,App error,101
+138,Q4,How-to question,275
+138,Q4,Login or OTP issue,193
+138,Q4,Fees and charges,129
+138,Q4,Rewards and offers,105
+138,Q4,App error,74
+139,Q4,How-to question,288
+139,Q4,Login or OTP issue,201
+139,Q4,Fees and charges,156
+139,Q4,Rewards and offers,133
+139,Q4,App error,86
+140,Q4,How-to question,377
+140,Q4,Login or OTP issue,281
+140,Q4,Fees and charges,206
+140,Q4,Rewards and offers,161
+140,Q4,App error,136
+141,Q4,How-to question,370
+141,Q4,Login or OTP issue,268
+141,Q4,Fees and charges,215
+141,Q4,Rewards and offers,164
+141,Q4,App error,128
+142,Q4,How-to question,230
+142,Q4,Login or OTP issue,183
+142,Q4,Fees and charges,147
+142,Q4,Rewards and offers,104
+142,Q4,App error,101
+143,Q4,How-to question,314
+143,Q4,Login or OTP issue,202
+143,Q4,Fees and charges,134
+143,Q4,Rewards and offers,112
+143,Q4,App error,96
+144,Q4,How-to question,282
+144,Q4,Login or OTP issue,204
+144,Q4,Fees and charges,155
+144,Q4,Rewards and offers,118
+144,Q4,App error,79
+145,Q4,How-to question,279
+145,Q4,Login or OTP issue,216
+145,Q4,Fees and charges,145
+145,Q4,Rewards and offers,123
+145,Q4,App error,80
+146,Q4,How-to question,312
+146,Q4,Login or OTP issue,244
+146,Q4,Fees and charges,166
+146,Q4,Rewards and offers,135
+146,Q4,App error,111
+147,Q4,How-to question,365
+147,Q4,Login or OTP issue,261
+147,Q4,Fees and charges,198
+147,Q4,Rewards and offers,165
+147,Q4,App error,129
+148,Q4,How-to question,319
+148,Q4,Login or OTP issue,227
+148,Q4,Fees and charges,160
+148,Q4,Rewards and offers,147
+148,Q4,App error,111
+149,Q4,How-to question,282
+149,Q4,Login or OTP issue,227
+149,Q4,Fees and charges,164
+149,Q4,Rewards and offers,112
+149,Q4,App error,88
+150,Q4,How-to question,290
+150,Q4,Login or OTP issue,235
+150,Q4,Fees and charges,178
+150,Q4,Rewards and offers,134
+150,Q4,App error,101
+151,Q4,How-to question,281
+151,Q4,Login or OTP issue,201
+151,Q4,Fees and charges,157
+151,Q4,Rewards and offers,143
+151,Q4,App error,94
+152,Q4,How-to question,266
+152,Q4,Login or OTP issue,175
+152,Q4,Fees and charges,136
+152,Q4,Rewards and offers,121
+152,Q4,App error,73
+153,Q4,How-to question,300
+153,Q4,Login or OTP issue,229
+153,Q4,Fees and charges,168
+153,Q4,Rewards and offers,130
+153,Q4,App error,92
+154,Q4,How-to question,334
+154,Q4,Login or OTP issue,247
+154,Q4,Fees and charges,183
+154,Q4,Rewards and offers,177
+154,Q4,App error,112
+155,Q4,How-to question,394
+155,Q4,Login or OTP issue,281
+155,Q4,Fees and charges,179
+155,Q4,Rewards and offers,146
+155,Q4,App error,122
+156,Q4,How-to question,257
+156,Q4,Login or OTP issue,207
+156,Q4,Fees and charges,162
+156,Q4,Rewards and offers,126
+156,Q4,App error,103
+157,Q4,How-to question,293
+157,Q4,Login or OTP issue,229
+157,Q4,Fees and charges,181
+157,Q4,Rewards and offers,133
+157,Q4,App error,94
+158,Q4,How-to question,346
+158,Q4,Login or OTP issue,238
+158,Q4,Fees and charges,181
+158,Q4,Rewards and offers,155
+158,Q4,App error,107
+159,Q4,How-to question,275
+159,Q4,Login or OTP issue,202
+159,Q4,Fees and charges,152
+159,Q4,Rewards and offers,114
+159,Q4,App error,83
+160,Q4,How-to question,294
+160,Q4,Login or OTP issue,244
+160,Q4,Fees and charges,148
+160,Q4,Rewards and offers,146
+160,Q4,App error,90
+161,Q4,How-to question,341
+161,Q4,Login or OTP issue,261
+161,Q4,Fees and charges,200
+161,Q4,Rewards and offers,151
+161,Q4,App error,122
+162,Q4,How-to question,361
+162,Q4,Login or OTP issue,264
+162,Q4,Fees and charges,205
+162,Q4,Rewards and offers,155
+162,Q4,App error,113
+163,Q4,How-to question,271
+163,Q4,Login or OTP issue,213
+163,Q4,Fees and charges,186
+163,Q4,Rewards and offers,146
+163,Q4,App error,102
+164,Q4,How-to question,274
+164,Q4,Login or OTP issue,220
+164,Q4,Fees and charges,180
+164,Q4,Rewards and offers,135
+164,Q4,App error,86
+165,Q4,How-to question,276
+165,Q4,Login or OTP issue,229
+165,Q4,Fees and charges,177
+165,Q4,Rewards and offers,120
+165,Q4,App error,94
+166,Q4,How-to question,244
+166,Q4,Login or OTP issue,183
+166,Q4,Fees and charges,126
+166,Q4,Rewards and offers,131
+166,Q4,App error,84
+167,Q4,How-to question,284
+167,Q4,Login or OTP issue,249
+167,Q4,Fees and charges,142
+167,Q4,Rewards and offers,126
+167,Q4,App error,104
+168,Q4,How-to question,389
+168,Q4,Login or OTP issue,272
+168,Q4,Fees and charges,219
+168,Q4,Rewards and offers,168
+168,Q4,App error,131
+169,Q4,How-to question,325
+169,Q4,Login or OTP issue,274
+169,Q4,Fees and charges,220
+169,Q4,Rewards and offers,178
+169,Q4,App error,109
+170,Q4,How-to question,306
+170,Q4,Login or OTP issue,215
+170,Q4,Fees and charges,165
+170,Q4,Rewards and offers,137
+170,Q4,App error,107
+171,Q4,How-to question,289
+171,Q4,Login or OTP issue,211
+171,Q4,Fees and charges,181
+171,Q4,Rewards and offers,125
+171,Q4,App error,87
+172,Q4,How-to question,263
+172,Q4,Login or OTP issue,203
+172,Q4,Fees and charges,152
+172,Q4,Rewards and offers,111
+172,Q4,App error,74
+173,Q4,How-to question,197
+173,Q4,Login or OTP issue,182
+173,Q4,Fees and charges,128
+173,Q4,Rewards and offers,117
+173,Q4,App error,83
+174,Q4,How-to question,332
+174,Q4,Login or OTP issue,231
+174,Q4,Fees and charges,168
+174,Q4,Rewards and offers,149
+174,Q4,App error,118
+175,Q4,How-to question,340
+175,Q4,Login or OTP issue,261
+175,Q4,Fees and charges,214
+175,Q4,Rewards and offers,173
+175,Q4,App error,120
+176,Q4,How-to question,348
+176,Q4,Login or OTP issue,214
+176,Q4,Fees and charges,193
+176,Q4,Rewards and offers,146
+176,Q4,App error,108
+177,Q4,How-to question,308
+177,Q4,Login or OTP issue,270
+177,Q4,Fees and charges,166
+177,Q4,Rewards and offers,148
+177,Q4,App error,97
+178,Q4,How-to question,286
+178,Q4,Login or OTP issue,215
+178,Q4,Fees and charges,122
+178,Q4,Rewards and offers,141
+178,Q4,App error,101
+179,Q4,How-to question,282
+179,Q4,Login or OTP issue,198
+179,Q4,Fees and charges,153
+179,Q4,Rewards and offers,104
+179,Q4,App error,97
+180,Q4,How-to question,262
+180,Q4,Login or OTP issue,218
+180,Q4,Fees and charges,150
+180,Q4,Rewards and offers,115
+180,Q4,App error,78
+181,Q4,How-to question,234
+181,Q4,Login or OTP issue,153
+181,Q4,Fees and charges,146
+181,Q4,Rewards and offers,132
+181,Q4,App error,81
+182,Q4,How-to question,363
+182,Q4,Login or OTP issue,294
+182,Q4,Fees and charges,219
+182,Q4,Rewards and offers,162
+182,Q4,App error,145
+183,Q4,How-to question,299
+183,Q4,Login or OTP issue,235
+183,Q4,Fees and charges,167
+183,Q4,Rewards and offers,135
+183,Q4,App error,92
+184,Q4,How-to question,283
+184,Q4,Login or OTP issue,186
+184,Q4,Fees and charges,157
+184,Q4,Rewards and offers,123
+184,Q4,App error,94
+185,Q4,How-to question,246
+185,Q4,Login or OTP issue,209
+185,Q4,Fees and charges,148
+185,Q4,Rewards and offers,114
+185,Q4,App error,103
+186,Q4,How-to question,290
+186,Q4,Login or OTP issue,236
+186,Q4,Fees and charges,167
+186,Q4,Rewards and offers,124
+186,Q4,App error,98
+187,Q4,How-to question,241
+187,Q4,Login or OTP issue,183
+187,Q4,Fees and charges,119
+187,Q4,Rewards and offers,106
+187,Q4,App error,83
+188,Q4,How-to question,303
+188,Q4,Login or OTP issue,203
+188,Q4,Fees and charges,131
+188,Q4,Rewards and offers,120
+188,Q4,App error,103
+189,Q4,How-to question,367
+189,Q4,Login or OTP issue,257
+189,Q4,Fees and charges,208
+189,Q4,Rewards and offers,169
+189,Q4,App error,119
+190,Q4,How-to question,324
+190,Q4,Login or OTP issue,269
+190,Q4,Fees and charges,183
+190,Q4,Rewards and offers,159
+190,Q4,App error,129
+191,Q4,How-to question,301
+191,Q4,Login or OTP issue,217
+191,Q4,Fees and charges,172
+191,Q4,Rewards and offers,147
+191,Q4,App error,88
+192,Q4,How-to question,328
+192,Q4,Login or OTP issue,206
+192,Q4,Fees and charges,174
+192,Q4,Rewards and offers,135
+192,Q4,App error,108
+193,Q4,How-to question,254
+193,Q4,Login or OTP issue,183
+193,Q4,Fees and charges,141
+193,Q4,Rewards and offers,122
+193,Q4,App error,80
+194,Q4,How-to question,240
+194,Q4,Login or OTP issue,192
+194,Q4,Fees and charges,113
+194,Q4,Rewards and offers,112
+194,Q4,App error,94
+195,Q4,How-to question,282
+195,Q4,Login or OTP issue,203
+195,Q4,Fees and charges,164
+195,Q4,Rewards and offers,115
+195,Q4,App error,103
+196,Q4,How-to question,363
+196,Q4,Login or OTP issue,246
+196,Q4,Fees and charges,186
+196,Q4,Rewards and offers,169
+196,Q4,App error,118
+197,Q4,How-to question,344
+197,Q4,Login or OTP issue,272
+197,Q4,Fees and charges,188
+197,Q4,Rewards and offers,169
+197,Q4,App error,109
+198,Q4,How-to question,286
+198,Q4,Login or OTP issue,200
+198,Q4,Fees and charges,166
+198,Q4,Rewards and offers,150
+198,Q4,App error,97
+199,Q4,How-to question,270
+199,Q4,Login or OTP issue,228
+199,Q4,Fees and charges,174
+199,Q4,Rewards and offers,157
+199,Q4,App error,116
+200,Q4,How-to question,296
+200,Q4,Login or OTP issue,231
+200,Q4,Fees and charges,143
+200,Q4,Rewards and offers,136
+200,Q4,App error,114
+201,Q4,How-to question,234
+201,Q4,Login or OTP issue,210
+201,Q4,Fees and charges,152
+201,Q4,Rewards and offers,109
+201,Q4,App error,104
+202,Q4,How-to question,258
+202,Q4,Login or OTP issue,194
+202,Q4,Fees and charges,174
+202,Q4,Rewards and offers,132
+202,Q4,App error,96
+203,Q4,How-to question,337
+203,Q4,Login or OTP issue,282
+203,Q4,Fees and charges,207
+203,Q4,Rewards and offers,173
+203,Q4,App error,124
+204,Q4,How-to question,345
+204,Q4,Login or OTP issue,271
+204,Q4,Fees and charges,191
+204,Q4,Rewards and offers,179
+204,Q4,App error,128
+205,Q4,How-to question,251
+205,Q4,Login or OTP issue,226
+205,Q4,Fees and charges,175
+205,Q4,Rewards and offers,106
+205,Q4,App error,85
+0,Q5,Transfer delayed,165
+0,Q5,Card declined,136
+0,Q5,Top-up failed,64
+0,Q5,Refund status,80
+0,Q5,Bill payment,46
+1,Q5,Transfer delayed,133
+1,Q5,Card declined,107
+1,Q5,Top-up failed,76
+1,Q5,Refund status,58
+1,Q5,Bill payment,62
+2,Q5,Transfer delayed,121
+2,Q5,Card declined,80
+2,Q5,Top-up failed,69
+2,Q5,Refund status,48
+2,Q5,Bill payment,35
+3,Q5,Transfer delayed,132
+3,Q5,Card declined,89
+3,Q5,Top-up failed,58
+3,Q5,Refund status,46
+3,Q5,Bill payment,37
+4,Q5,Transfer delayed,161
+4,Q5,Card declined,102
+4,Q5,Top-up failed,83
+4,Q5,Refund status,65
+4,Q5,Bill payment,58
+5,Q5,Transfer delayed,73
+5,Q5,Card declined,56
+5,Q5,Top-up failed,54
+5,Q5,Refund status,34
+5,Q5,Bill payment,21
+6,Q5,Transfer delayed,122
+6,Q5,Card declined,88
+6,Q5,Top-up failed,61
+6,Q5,Refund status,45
+6,Q5,Bill payment,35
+7,Q5,Transfer delayed,132
+7,Q5,Card declined,108
+7,Q5,Top-up failed,71
+7,Q5,Refund status,66
+7,Q5,Bill payment,57
+8,Q5,Transfer delayed,157
+8,Q5,Card declined,115
+8,Q5,Top-up failed,89
+8,Q5,Refund status,70
+8,Q5,Bill payment,41
+9,Q5,Transfer delayed,109
+9,Q5,Card declined,80
+9,Q5,Top-up failed,57
+9,Q5,Refund status,53
+9,Q5,Bill payment,45
+10,Q5,Transfer delayed,153
+10,Q5,Card declined,101
+10,Q5,Top-up failed,71
+10,Q5,Refund status,50
+10,Q5,Bill payment,46
+11,Q5,Transfer delayed,160
+11,Q5,Card declined,124
+11,Q5,Top-up failed,86
+11,Q5,Refund status,71
+11,Q5,Bill payment,57
+12,Q5,Transfer delayed,77
+12,Q5,Card declined,50
+12,Q5,Top-up failed,38
+12,Q5,Refund status,27
+12,Q5,Bill payment,28
+13,Q5,Transfer delayed,82
+13,Q5,Card declined,75
+13,Q5,Top-up failed,59
+13,Q5,Refund status,55
+13,Q5,Bill payment,43
+14,Q5,Transfer delayed,141
+14,Q5,Card declined,128
+14,Q5,Top-up failed,74
+14,Q5,Refund status,61
+14,Q5,Bill payment,55
+15,Q5,Transfer delayed,142
+15,Q5,Card declined,122
+15,Q5,Top-up failed,95
+15,Q5,Refund status,78
+15,Q5,Bill payment,48
+16,Q5,Transfer delayed,90
+16,Q5,Card declined,56
+16,Q5,Top-up failed,41
+16,Q5,Refund status,40
+16,Q5,Bill payment,37
+17,Q5,Transfer delayed,148
+17,Q5,Card declined,97
+17,Q5,Top-up failed,75
+17,Q5,Refund status,60
+17,Q5,Bill payment,46
+18,Q5,Transfer delayed,144
+18,Q5,Card declined,125
+18,Q5,Top-up failed,73
+18,Q5,Refund status,74
+18,Q5,Bill payment,60
+19,Q5,Transfer delayed,111
+19,Q5,Card declined,62
+19,Q5,Top-up failed,60
+19,Q5,Refund status,41
+19,Q5,Bill payment,43
+20,Q5,Transfer delayed,87
+20,Q5,Card declined,60
+20,Q5,Top-up failed,53
+20,Q5,Refund status,43
+20,Q5,Bill payment,36
+21,Q5,Transfer delayed,136
+21,Q5,Card declined,105
+21,Q5,Top-up failed,86
+21,Q5,Refund status,71
+21,Q5,Bill payment,62
+22,Q5,Transfer delayed,157
+22,Q5,Card declined,116
+22,Q5,Top-up failed,89
+22,Q5,Refund status,48
+22,Q5,Bill payment,60
+23,Q5,Transfer delayed,73
+23,Q5,Card declined,50
+23,Q5,Top-up failed,50
+23,Q5,Refund status,48
+23,Q5,Bill payment,26
+24,Q5,Transfer delayed,106
+24,Q5,Card declined,85
+24,Q5,Top-up failed,65
+24,Q5,Refund status,60
+24,Q5,Bill payment,47
+25,Q5,Transfer delayed,141
+25,Q5,Card declined,116
+25,Q5,Top-up failed,90
+25,Q5,Refund status,81
+25,Q5,Bill payment,64
+26,Q5,Transfer delayed,93
+26,Q5,Card declined,78
+26,Q5,Top-up failed,54
+26,Q5,Refund status,47
+26,Q5,Bill payment,30
+27,Q5,Transfer delayed,62
+27,Q5,Card declined,46
+27,Q5,Top-up failed,34
+27,Q5,Refund status,33
+27,Q5,Bill payment,24
+28,Q5,Transfer delayed,167
+28,Q5,Card declined,98
+28,Q5,Top-up failed,87
+28,Q5,Refund status,79
+28,Q5,Bill payment,82
+29,Q5,Transfer delayed,110
+29,Q5,Card declined,81
+29,Q5,Top-up failed,73
+29,Q5,Refund status,57
+29,Q5,Bill payment,45
+30,Q5,Transfer delayed,98
+30,Q5,Card declined,77
+30,Q5,Top-up failed,51
+30,Q5,Refund status,47
+30,Q5,Bill payment,23
+31,Q5,Transfer delayed,134
+31,Q5,Card declined,74
+31,Q5,Top-up failed,82
+31,Q5,Refund status,48
+31,Q5,Bill payment,35
+32,Q5,Transfer delayed,97
+32,Q5,Card declined,103
+32,Q5,Top-up failed,74
+32,Q5,Refund status,76
+32,Q5,Bill payment,42
+33,Q5,Transfer delayed,84
+33,Q5,Card declined,64
+33,Q5,Top-up failed,57
+33,Q5,Refund status,52
+33,Q5,Bill payment,28
+34,Q5,Transfer delayed,59
+34,Q5,Card declined,53
+34,Q5,Top-up failed,54
+34,Q5,Refund status,43
+34,Q5,Bill payment,31
+35,Q5,Transfer delayed,126
+35,Q5,Card declined,99
+35,Q5,Top-up failed,81
+35,Q5,Refund status,67
+35,Q5,Bill payment,54
+36,Q5,Transfer delayed,128
+36,Q5,Card declined,106
+36,Q5,Top-up failed,72
+36,Q5,Refund status,68
+36,Q5,Bill payment,41
+37,Q5,Transfer delayed,109
+37,Q5,Card declined,85
+37,Q5,Top-up failed,53
+37,Q5,Refund status,43
+37,Q5,Bill payment,33
+38,Q5,Transfer delayed,128
+38,Q5,Card declined,113
+38,Q5,Top-up failed,84
+38,Q5,Refund status,58
+38,Q5,Bill payment,49
+39,Q5,Transfer delayed,134
+39,Q5,Card declined,106
+39,Q5,Top-up failed,64
+39,Q5,Refund status,66
+39,Q5,Bill payment,49
+40,Q5,Transfer delayed,81
+40,Q5,Card declined,77
+40,Q5,Top-up failed,40
+40,Q5,Refund status,49
+40,Q5,Bill payment,41
+41,Q5,Transfer delayed,95
+41,Q5,Card declined,64
+41,Q5,Top-up failed,43
+41,Q5,Refund status,39
+41,Q5,Bill payment,28
+42,Q5,Transfer delayed,134
+42,Q5,Card declined,89
+42,Q5,Top-up failed,69
+42,Q5,Refund status,62
+42,Q5,Bill payment,39
+43,Q5,Transfer delayed,167
+43,Q5,Card declined,117
+43,Q5,Top-up failed,97
+43,Q5,Refund status,72
+43,Q5,Bill payment,53
+44,Q5,Transfer delayed,97
+44,Q5,Card declined,71
+44,Q5,Top-up failed,53
+44,Q5,Refund status,53
+44,Q5,Bill payment,34
+45,Q5,Transfer delayed,128
+45,Q5,Card declined,97
+45,Q5,Top-up failed,75
+45,Q5,Refund status,50
+45,Q5,Bill payment,43
+46,Q5,Transfer delayed,145
+46,Q5,Card declined,116
+46,Q5,Top-up failed,81
+46,Q5,Refund status,77
+46,Q5,Bill payment,48
+47,Q5,Transfer delayed,96
+47,Q5,Card declined,75
+47,Q5,Top-up failed,46
+47,Q5,Refund status,42
+47,Q5,Bill payment,33
+48,Q5,Transfer delayed,83
+48,Q5,Card declined,55
+48,Q5,Top-up failed,44
+48,Q5,Refund status,42
+48,Q5,Bill payment,30
+49,Q5,Transfer delayed,140
+49,Q5,Card declined,110
+49,Q5,Top-up failed,72
+49,Q5,Refund status,57
+49,Q5,Bill payment,44
+50,Q5,Transfer delayed,159
+50,Q5,Card declined,108
+50,Q5,Top-up failed,84
+50,Q5,Refund status,58
+50,Q5,Bill payment,49
+51,Q5,Transfer delayed,108
+51,Q5,Card declined,81
+51,Q5,Top-up failed,68
+51,Q5,Refund status,47
+51,Q5,Bill payment,30
+52,Q5,Transfer delayed,116
+52,Q5,Card declined,70
+52,Q5,Top-up failed,64
+52,Q5,Refund status,46
+52,Q5,Bill payment,51
+53,Q5,Transfer delayed,146
+53,Q5,Card declined,119
+53,Q5,Top-up failed,87
+53,Q5,Refund status,72
+53,Q5,Bill payment,41
+54,Q5,Transfer delayed,105
+54,Q5,Card declined,71
+54,Q5,Top-up failed,56
+54,Q5,Refund status,50
+54,Q5,Bill payment,27
+55,Q5,Transfer delayed,109
+55,Q5,Card declined,62
+55,Q5,Top-up failed,43
+55,Q5,Refund status,45
+55,Q5,Bill payment,32
+56,Q5,Transfer delayed,173
+56,Q5,Card declined,119
+56,Q5,Top-up failed,81
+56,Q5,Refund status,84
+56,Q5,Bill payment,69
+57,Q5,Transfer delayed,120
+57,Q5,Card declined,104
+57,Q5,Top-up failed,80
+57,Q5,Refund status,66
+57,Q5,Bill payment,46
+58,Q5,Transfer delayed,116
+58,Q5,Card declined,91
+58,Q5,Top-up failed,54
+58,Q5,Refund status,51
+58,Q5,Bill payment,33
+59,Q5,Transfer delayed,135
+59,Q5,Card declined,92
+59,Q5,Top-up failed,74
+59,Q5,Refund status,51
+59,Q5,Bill payment,50
+60,Q5,Transfer delayed,124
+60,Q5,Card declined,103
+60,Q5,Top-up failed,67
+60,Q5,Refund status,53
+60,Q5,Bill payment,40
+61,Q5,Transfer delayed,71
+61,Q5,Card declined,46
+61,Q5,Top-up failed,41
+61,Q5,Refund status,27
+61,Q5,Bill payment,20
+62,Q5,Transfer delayed,87
+62,Q5,Card declined,80
+62,Q5,Top-up failed,51
+62,Q5,Refund status,46
+62,Q5,Bill payment,30
+63,Q5,Transfer delayed,177
+63,Q5,Card declined,102
+63,Q5,Top-up failed,80
+63,Q5,Refund status,65
+63,Q5,Bill payment,42
+64,Q5,Transfer delayed,143
+64,Q5,Card declined,90
+64,Q5,Top-up failed,80
+64,Q5,Refund status,60
+64,Q5,Bill payment,62
+65,Q5,Transfer delayed,114
+65,Q5,Card declined,79
+65,Q5,Top-up failed,62
+65,Q5,Refund status,59
+65,Q5,Bill payment,48
+66,Q5,Transfer delayed,109
+66,Q5,Card declined,82
+66,Q5,Top-up failed,55
+66,Q5,Refund status,51
+66,Q5,Bill payment,44
+67,Q5,Transfer delayed,139
+67,Q5,Card declined,101
+67,Q5,Top-up failed,72
+67,Q5,Refund status,67
+67,Q5,Bill payment,43
+68,Q5,Transfer delayed,77
+68,Q5,Card declined,68
+68,Q5,Top-up failed,51
+68,Q5,Refund status,42
+68,Q5,Bill payment,24
+69,Q5,Transfer delayed,66
+69,Q5,Card declined,51
+69,Q5,Top-up failed,40
+69,Q5,Refund status,38
+69,Q5,Bill payment,20
+70,Q5,Transfer delayed,138
+70,Q5,Card declined,114
+70,Q5,Top-up failed,80
+70,Q5,Refund status,69
+70,Q5,Bill payment,45
+71,Q5,Transfer delayed,155
+71,Q5,Card declined,101
+71,Q5,Top-up failed,76
+71,Q5,Refund status,57
+71,Q5,Bill payment,41
+72,Q5,Transfer delayed,121
+72,Q5,Card declined,87
+72,Q5,Top-up failed,53
+72,Q5,Refund status,63
+72,Q5,Bill payment,40
+73,Q5,Transfer delayed,122
+73,Q5,Card declined,103
+73,Q5,Top-up failed,69
+73,Q5,Refund status,61
+73,Q5,Bill payment,31
+74,Q5,Transfer delayed,148
+74,Q5,Card declined,87
+74,Q5,Top-up failed,82
+74,Q5,Refund status,60
+74,Q5,Bill payment,52
+75,Q5,Transfer delayed,89
+75,Q5,Card declined,68
+75,Q5,Top-up failed,51
+75,Q5,Refund status,34
+75,Q5,Bill payment,40
+76,Q5,Transfer delayed,93
+76,Q5,Card declined,48
+76,Q5,Top-up failed,53
+76,Q5,Refund status,49
+76,Q5,Bill payment,26
+77,Q5,Transfer delayed,147
+77,Q5,Card declined,94
+77,Q5,Top-up failed,76
+77,Q5,Refund status,72
+77,Q5,Bill payment,59
+78,Q5,Transfer delayed,130
+78,Q5,Card declined,114
+78,Q5,Top-up failed,79
+78,Q5,Refund status,63
+78,Q5,Bill payment,45
+79,Q5,Transfer delayed,70
+79,Q5,Card declined,65
+79,Q5,Top-up failed,33
+79,Q5,Refund status,36
+79,Q5,Bill payment,20
+80,Q5,Transfer delayed,131
+80,Q5,Card declined,108
+80,Q5,Top-up failed,63
+80,Q5,Refund status,56
+80,Q5,Bill payment,47
+81,Q5,Transfer delayed,133
+81,Q5,Card declined,96
+81,Q5,Top-up failed,82
+81,Q5,Refund status,49
+81,Q5,Bill payment,53
+82,Q5,Transfer delayed,87
+82,Q5,Card declined,77
+82,Q5,Top-up failed,61
+82,Q5,Refund status,44
+82,Q5,Bill payment,41
+83,Q5,Transfer delayed,126
+83,Q5,Card declined,64
+83,Q5,Top-up failed,50
+83,Q5,Refund status,48
+83,Q5,Bill payment,41
+84,Q5,Transfer delayed,127
+84,Q5,Card declined,106
+84,Q5,Top-up failed,72
+84,Q5,Refund status,56
+84,Q5,Bill payment,35
+85,Q5,Transfer delayed,157
+85,Q5,Card declined,110
+85,Q5,Top-up failed,86
+85,Q5,Refund status,92
+85,Q5,Bill payment,48
+86,Q5,Transfer delayed,99
+86,Q5,Card declined,62
+86,Q5,Top-up failed,49
+86,Q5,Refund status,36
+86,Q5,Bill payment,35
+87,Q5,Transfer delayed,107
+87,Q5,Card declined,77
+87,Q5,Top-up failed,54
+87,Q5,Refund status,44
+87,Q5,Bill payment,34
+88,Q5,Transfer delayed,147
+88,Q5,Card declined,96
+88,Q5,Top-up failed,75
+88,Q5,Refund status,62
+88,Q5,Bill payment,51
+89,Q5,Transfer delayed,89
+89,Q5,Card declined,76
+89,Q5,Top-up failed,75
+89,Q5,Refund status,38
+89,Q5,Bill payment,36
+90,Q5,Transfer delayed,100
+90,Q5,Card declined,70
+90,Q5,Top-up failed,63
+90,Q5,Refund status,59
+90,Q5,Bill payment,38
+91,Q5,Transfer delayed,141
+91,Q5,Card declined,130
+91,Q5,Top-up failed,72
+91,Q5,Refund status,67
+91,Q5,Bill payment,55
+92,Q5,Transfer delayed,143
+92,Q5,Card declined,115
+92,Q5,Top-up failed,82
+92,Q5,Refund status,73
+92,Q5,Bill payment,50
+93,Q5,Transfer delayed,114
+93,Q5,Card declined,81
+93,Q5,Top-up failed,63
+93,Q5,Refund status,64
+93,Q5,Bill payment,48
+94,Q5,Transfer delayed,122
+94,Q5,Card declined,83
+94,Q5,Top-up failed,61
+94,Q5,Refund status,64
+94,Q5,Bill payment,45
+95,Q5,Transfer delayed,126
+95,Q5,Card declined,101
+95,Q5,Top-up failed,63
+95,Q5,Refund status,63
+95,Q5,Bill payment,49
+96,Q5,Transfer delayed,102
+96,Q5,Card declined,93
+96,Q5,Top-up failed,45
+96,Q5,Refund status,48
+96,Q5,Bill payment,36
+97,Q5,Transfer delayed,113
+97,Q5,Card declined,75
+97,Q5,Top-up failed,64
+97,Q5,Refund status,46
+97,Q5,Bill payment,40
+98,Q5,Transfer delayed,138
+98,Q5,Card declined,99
+98,Q5,Top-up failed,85
+98,Q5,Refund status,55
+98,Q5,Bill payment,47
+99,Q5,Transfer delayed,138
+99,Q5,Card declined,96
+99,Q5,Top-up failed,93
+99,Q5,Refund status,70
+99,Q5,Bill payment,45
+100,Q5,Transfer delayed,98
+100,Q5,Card declined,97
+100,Q5,Top-up failed,54
+100,Q5,Refund status,39
+100,Q5,Bill payment,39
+101,Q5,Transfer delayed,147
+101,Q5,Card declined,98
+101,Q5,Top-up failed,83
+101,Q5,Refund status,64
+101,Q5,Bill payment,37
+102,Q5,Transfer delayed,147
+102,Q5,Card declined,88
+102,Q5,Top-up failed,90
+102,Q5,Refund status,61
+102,Q5,Bill payment,42
+103,Q5,Transfer delayed,83
+103,Q5,Card declined,57
+103,Q5,Top-up failed,58
+103,Q5,Refund status,40
+103,Q5,Bill payment,33
+104,Q5,Transfer delayed,87
+104,Q5,Card declined,88
+104,Q5,Top-up failed,66
+104,Q5,Refund status,44
+104,Q5,Bill payment,40
+105,Q5,Transfer delayed,133
+105,Q5,Card declined,110
+105,Q5,Top-up failed,90
+105,Q5,Refund status,72
+105,Q5,Bill payment,52
+106,Q5,Transfer delayed,127
+106,Q5,Card declined,96
+106,Q5,Top-up failed,60
+106,Q5,Refund status,54
+106,Q5,Bill payment,40
+107,Q5,Transfer delayed,122
+107,Q5,Card declined,95
+107,Q5,Top-up failed,63
+107,Q5,Refund status,55
+107,Q5,Bill payment,42
+108,Q5,Transfer delayed,107
+108,Q5,Card declined,108
+108,Q5,Top-up failed,59
+108,Q5,Refund status,53
+108,Q5,Bill payment,42
+109,Q5,Transfer delayed,142
+109,Q5,Card declined,97
+109,Q5,Top-up failed,56
+109,Q5,Refund status,54
+109,Q5,Bill payment,55
+110,Q5,Transfer delayed,61
+110,Q5,Card declined,50
+110,Q5,Top-up failed,36
+110,Q5,Refund status,29
+110,Q5,Bill payment,30
+111,Q5,Transfer delayed,82
+111,Q5,Card declined,62
+111,Q5,Top-up failed,42
+111,Q5,Refund status,33
+111,Q5,Bill payment,32
+112,Q5,Transfer delayed,141
+112,Q5,Card declined,119
+112,Q5,Top-up failed,81
+112,Q5,Refund status,57
+112,Q5,Bill payment,45
+113,Q5,Transfer delayed,110
+113,Q5,Card declined,74
+113,Q5,Top-up failed,66
+113,Q5,Refund status,44
+113,Q5,Bill payment,34
+114,Q5,Transfer delayed,123
+114,Q5,Card declined,80
+114,Q5,Top-up failed,66
+114,Q5,Refund status,52
+114,Q5,Bill payment,37
+115,Q5,Transfer delayed,149
+115,Q5,Card declined,97
+115,Q5,Top-up failed,81
+115,Q5,Refund status,62
+115,Q5,Bill payment,43
+116,Q5,Transfer delayed,109
+116,Q5,Card declined,88
+116,Q5,Top-up failed,69
+116,Q5,Refund status,56
+116,Q5,Bill payment,38
+117,Q5,Transfer delayed,90
+117,Q5,Card declined,70
+117,Q5,Top-up failed,55
+117,Q5,Refund status,44
+117,Q5,Bill payment,34
+118,Q5,Transfer delayed,68
+118,Q5,Card declined,61
+118,Q5,Top-up failed,52
+118,Q5,Refund status,34
+118,Q5,Bill payment,31
+119,Q5,Transfer delayed,147
+119,Q5,Card declined,97
+119,Q5,Top-up failed,82
+119,Q5,Refund status,63
+119,Q5,Bill payment,47
+120,Q5,Transfer delayed,158
+120,Q5,Card declined,123
+120,Q5,Top-up failed,82
+120,Q5,Refund status,65
+120,Q5,Bill payment,55
+121,Q5,Transfer delayed,116
+121,Q5,Card declined,81
+121,Q5,Top-up failed,64
+121,Q5,Refund status,60
+121,Q5,Bill payment,52
+122,Q5,Transfer delayed,131
+122,Q5,Card declined,83
+122,Q5,Top-up failed,75
+122,Q5,Refund status,65
+122,Q5,Bill payment,44
+123,Q5,Transfer delayed,116
+123,Q5,Card declined,81
+123,Q5,Top-up failed,62
+123,Q5,Refund status,49
+123,Q5,Bill payment,42
+124,Q5,Transfer delayed,94
+124,Q5,Card declined,74
+124,Q5,Top-up failed,47
+124,Q5,Refund status,40
+124,Q5,Bill payment,34
+125,Q5,Transfer delayed,74
+125,Q5,Card declined,76
+125,Q5,Top-up failed,51
+125,Q5,Refund status,32
+125,Q5,Bill payment,24
+126,Q5,Transfer delayed,122
+126,Q5,Card declined,117
+126,Q5,Top-up failed,78
+126,Q5,Refund status,66
+126,Q5,Bill payment,43
+127,Q5,Transfer delayed,140
+127,Q5,Card declined,98
+127,Q5,Top-up failed,85
+127,Q5,Refund status,61
+127,Q5,Bill payment,42
+128,Q5,Transfer delayed,109
+128,Q5,Card declined,98
+128,Q5,Top-up failed,73
+128,Q5,Refund status,53
+128,Q5,Bill payment,39
+129,Q5,Transfer delayed,159
+129,Q5,Card declined,111
+129,Q5,Top-up failed,66
+129,Q5,Refund status,75
+129,Q5,Bill payment,43
+130,Q5,Transfer delayed,142
+130,Q5,Card declined,98
+130,Q5,Top-up failed,70
+130,Q5,Refund status,47
+130,Q5,Bill payment,52
+131,Q5,Transfer delayed,59
+131,Q5,Card declined,63
+131,Q5,Top-up failed,47
+131,Q5,Refund status,38
+131,Q5,Bill payment,19
+132,Q5,Transfer delayed,87
+132,Q5,Card declined,67
+132,Q5,Top-up failed,47
+132,Q5,Refund status,46
+132,Q5,Bill payment,27
+133,Q5,Transfer delayed,146
+133,Q5,Card declined,92
+133,Q5,Top-up failed,77
+133,Q5,Refund status,68
+133,Q5,Bill payment,57
+134,Q5,Transfer delayed,151
+134,Q5,Card declined,118
+134,Q5,Top-up failed,88
+134,Q5,Refund status,61
+134,Q5,Bill payment,47
+135,Q5,Transfer delayed,115
+135,Q5,Card declined,86
+135,Q5,Top-up failed,61
+135,Q5,Refund status,49
+135,Q5,Bill payment,32
+136,Q5,Transfer delayed,116
+136,Q5,Card declined,83
+136,Q5,Top-up failed,65
+136,Q5,Refund status,54
+136,Q5,Bill payment,42
+137,Q5,Transfer delayed,148
+137,Q5,Card declined,125
+137,Q5,Top-up failed,78
+137,Q5,Refund status,71
+137,Q5,Bill payment,50
+138,Q5,Transfer delayed,63
+138,Q5,Card declined,59
+138,Q5,Top-up failed,49
+138,Q5,Refund status,40
+138,Q5,Bill payment,22
+139,Q5,Transfer delayed,90
+139,Q5,Card declined,67
+139,Q5,Top-up failed,51
+139,Q5,Refund status,42
+139,Q5,Bill payment,28
+140,Q5,Transfer delayed,145
+140,Q5,Card declined,118
+140,Q5,Top-up failed,90
+140,Q5,Refund status,59
+140,Q5,Bill payment,44
+141,Q5,Transfer delayed,148
+141,Q5,Card declined,120
+141,Q5,Top-up failed,77
+141,Q5,Refund status,43
+141,Q5,Bill payment,56
+142,Q5,Transfer delayed,126
+142,Q5,Card declined,83
+142,Q5,Top-up failed,53
+142,Q5,Refund status,61
+142,Q5,Bill payment,38
+143,Q5,Transfer delayed,120
+143,Q5,Card declined,105
+143,Q5,Top-up failed,89
+143,Q5,Refund status,69
+143,Q5,Bill payment,36
+144,Q5,Transfer delayed,101
+144,Q5,Card declined,88
+144,Q5,Top-up failed,75
+144,Q5,Refund status,66
+144,Q5,Bill payment,38
+145,Q5,Transfer delayed,80
+145,Q5,Card declined,56
+145,Q5,Top-up failed,43
+145,Q5,Refund status,34
+145,Q5,Bill payment,37
+146,Q5,Transfer delayed,90
+146,Q5,Card declined,61
+146,Q5,Top-up failed,59
+146,Q5,Refund status,42
+146,Q5,Bill payment,43
+147,Q5,Transfer delayed,131
+147,Q5,Card declined,84
+147,Q5,Top-up failed,72
+147,Q5,Refund status,50
+147,Q5,Bill payment,47
+148,Q5,Transfer delayed,141
+148,Q5,Card declined,106
+148,Q5,Top-up failed,96
+148,Q5,Refund status,72
+148,Q5,Bill payment,55
+149,Q5,Transfer delayed,116
+149,Q5,Card declined,74
+149,Q5,Top-up failed,57
+149,Q5,Refund status,64
+149,Q5,Bill payment,37
+150,Q5,Transfer delayed,137
+150,Q5,Card declined,93
+150,Q5,Top-up failed,63
+150,Q5,Refund status,59
+150,Q5,Bill payment,42
+151,Q5,Transfer delayed,140
+151,Q5,Card declined,127
+151,Q5,Top-up failed,77
+151,Q5,Refund status,80
+151,Q5,Bill payment,52
+152,Q5,Transfer delayed,71
+152,Q5,Card declined,42
+152,Q5,Top-up failed,54
+152,Q5,Refund status,29
+152,Q5,Bill payment,18
+153,Q5,Transfer delayed,67
+153,Q5,Card declined,44
+153,Q5,Top-up failed,36
+153,Q5,Refund status,35
+153,Q5,Bill payment,22
+154,Q5,Transfer delayed,129
+154,Q5,Card declined,102
+154,Q5,Top-up failed,78
+154,Q5,Refund status,66
+154,Q5,Bill payment,58
+155,Q5,Transfer delayed,142
+155,Q5,Card declined,104
+155,Q5,Top-up failed,81
+155,Q5,Refund status,65
+155,Q5,Bill payment,57
+156,Q5,Transfer delayed,115
+156,Q5,Card declined,84
+156,Q5,Top-up failed,66
+156,Q5,Refund status,46
+156,Q5,Bill payment,41
+157,Q5,Transfer delayed,104
+157,Q5,Card declined,69
+157,Q5,Top-up failed,66
+157,Q5,Refund status,56
+157,Q5,Bill payment,53
+158,Q5,Transfer delayed,126
+158,Q5,Card declined,100
+158,Q5,Top-up failed,72
+158,Q5,Refund status,61
+158,Q5,Bill payment,50
+159,Q5,Transfer delayed,87
+159,Q5,Card declined,58
+159,Q5,Top-up failed,59
+159,Q5,Refund status,40
+159,Q5,Bill payment,32
+160,Q5,Transfer delayed,95
+160,Q5,Card declined,82
+160,Q5,Top-up failed,49
+160,Q5,Refund status,30
+160,Q5,Bill payment,47
+161,Q5,Transfer delayed,153
+161,Q5,Card declined,106
+161,Q5,Top-up failed,91
+161,Q5,Refund status,73
+161,Q5,Bill payment,53
+162,Q5,Transfer delayed,159
+162,Q5,Card declined,108
+162,Q5,Top-up failed,81
+162,Q5,Refund status,66
+162,Q5,Bill payment,39
+163,Q5,Transfer delayed,109
+163,Q5,Card declined,74
+163,Q5,Top-up failed,66
+163,Q5,Refund status,53
+163,Q5,Bill payment,37
+164,Q5,Transfer delayed,121
+164,Q5,Card declined,109
+164,Q5,Top-up failed,66
+164,Q5,Refund status,54
+164,Q5,Bill payment,46
+165,Q5,Transfer delayed,137
+165,Q5,Card declined,110
+165,Q5,Top-up failed,82
+165,Q5,Refund status,64
+165,Q5,Bill payment,71
+166,Q5,Transfer delayed,110
+166,Q5,Card declined,69
+166,Q5,Top-up failed,67
+166,Q5,Refund status,47
+166,Q5,Bill payment,22
+167,Q5,Transfer delayed,91
+167,Q5,Card declined,52
+167,Q5,Top-up failed,64
+167,Q5,Refund status,46
+167,Q5,Bill payment,30
+168,Q5,Transfer delayed,137
+168,Q5,Card declined,121
+168,Q5,Top-up failed,67
+168,Q5,Refund status,73
+168,Q5,Bill payment,38
+169,Q5,Transfer delayed,157
+169,Q5,Card declined,109
+169,Q5,Top-up failed,71
+169,Q5,Refund status,72
+169,Q5,Bill payment,44
+170,Q5,Transfer delayed,109
+170,Q5,Card declined,85
+170,Q5,Top-up failed,70
+170,Q5,Refund status,60
+170,Q5,Bill payment,37
+171,Q5,Transfer delayed,121
+171,Q5,Card declined,74
+171,Q5,Top-up failed,66
+171,Q5,Refund status,54
+171,Q5,Bill payment,42
+172,Q5,Transfer delayed,152
+172,Q5,Card declined,100
+172,Q5,Top-up failed,66
+172,Q5,Refund status,64
+172,Q5,Bill payment,51
+173,Q5,Transfer delayed,98
+173,Q5,Card declined,78
+173,Q5,Top-up failed,55
+173,Q5,Refund status,41
+173,Q5,Bill payment,37
+174,Q5,Transfer delayed,129
+174,Q5,Card declined,86
+174,Q5,Top-up failed,63
+174,Q5,Refund status,61
+174,Q5,Bill payment,31
+175,Q5,Transfer delayed,152
+175,Q5,Card declined,257
+175,Q5,Top-up failed,86
+175,Q5,Refund status,58
+175,Q5,Bill payment,43
+176,Q5,Transfer delayed,140
+176,Q5,Card declined,218
+176,Q5,Top-up failed,74
+176,Q5,Refund status,58
+176,Q5,Bill payment,49
+177,Q5,Transfer delayed,116
+177,Q5,Card declined,148
+177,Q5,Top-up failed,67
+177,Q5,Refund status,52
+177,Q5,Bill payment,45
+178,Q5,Transfer delayed,133
+178,Q5,Card declined,174
+178,Q5,Top-up failed,62
+178,Q5,Refund status,54
+178,Q5,Bill payment,38
+179,Q5,Transfer delayed,151
+179,Q5,Card declined,213
+179,Q5,Top-up failed,69
+179,Q5,Refund status,74
+179,Q5,Bill payment,44
+180,Q5,Transfer delayed,76
+180,Q5,Card declined,118
+180,Q5,Top-up failed,48
+180,Q5,Refund status,32
+180,Q5,Bill payment,29
+181,Q5,Transfer delayed,112
+181,Q5,Card declined,152
+181,Q5,Top-up failed,42
+181,Q5,Refund status,55
+181,Q5,Bill payment,37
+182,Q5,Transfer delayed,156
+182,Q5,Card declined,257
+182,Q5,Top-up failed,86
+182,Q5,Refund status,74
+182,Q5,Bill payment,56
+183,Q5,Transfer delayed,162
+183,Q5,Card declined,92
+183,Q5,Top-up failed,83
+183,Q5,Refund status,78
+183,Q5,Bill payment,50
+184,Q5,Transfer delayed,112
+184,Q5,Card declined,75
+184,Q5,Top-up failed,69
+184,Q5,Refund status,67
+184,Q5,Bill payment,38
+185,Q5,Transfer delayed,99
+185,Q5,Card declined,85
+185,Q5,Top-up failed,41
+185,Q5,Refund status,52
+185,Q5,Bill payment,33
+186,Q5,Transfer delayed,133
+186,Q5,Card declined,140
+186,Q5,Top-up failed,86
+186,Q5,Refund status,66
+186,Q5,Bill payment,67
+187,Q5,Transfer delayed,77
+187,Q5,Card declined,68
+187,Q5,Top-up failed,47
+187,Q5,Refund status,52
+187,Q5,Bill payment,26
+188,Q5,Transfer delayed,141
+188,Q5,Card declined,84
+188,Q5,Top-up failed,69
+188,Q5,Refund status,52
+188,Q5,Bill payment,35
+189,Q5,Transfer delayed,156
+189,Q5,Card declined,127
+189,Q5,Top-up failed,75
+189,Q5,Refund status,64
+189,Q5,Bill payment,43
+190,Q5,Transfer delayed,145
+190,Q5,Card declined,117
+190,Q5,Top-up failed,89
+190,Q5,Refund status,55
+190,Q5,Bill payment,49
+191,Q5,Transfer delayed,129
+191,Q5,Card declined,83
+191,Q5,Top-up failed,77
+191,Q5,Refund status,57
+191,Q5,Bill payment,38
+192,Q5,Transfer delayed,133
+192,Q5,Card declined,83
+192,Q5,Top-up failed,79
+192,Q5,Refund status,67
+192,Q5,Bill payment,46
+193,Q5,Transfer delayed,172
+193,Q5,Card declined,128
+193,Q5,Top-up failed,86
+193,Q5,Refund status,74
+193,Q5,Bill payment,64
+194,Q5,Transfer delayed,79
+194,Q5,Card declined,58
+194,Q5,Top-up failed,49
+194,Q5,Refund status,51
+194,Q5,Bill payment,28
+195,Q5,Transfer delayed,103
+195,Q5,Card declined,76
+195,Q5,Top-up failed,57
+195,Q5,Refund status,54
+195,Q5,Bill payment,35
+196,Q5,Transfer delayed,144
+196,Q5,Card declined,116
+196,Q5,Top-up failed,75
+196,Q5,Refund status,65
+196,Q5,Bill payment,64
+197,Q5,Transfer delayed,185
+197,Q5,Card declined,110
+197,Q5,Top-up failed,98
+197,Q5,Refund status,74
+197,Q5,Bill payment,39
+198,Q5,Transfer delayed,116
+198,Q5,Card declined,85
+198,Q5,Top-up failed,73
+198,Q5,Refund status,51
+198,Q5,Bill payment,39
+199,Q5,Transfer delayed,125
+199,Q5,Card declined,101
+199,Q5,Top-up failed,82
+199,Q5,Refund status,54
+199,Q5,Bill payment,51
+200,Q5,Transfer delayed,154
+200,Q5,Card declined,113
+200,Q5,Top-up failed,81
+200,Q5,Refund status,56
+200,Q5,Bill payment,58
+201,Q5,Transfer delayed,76
+201,Q5,Card declined,58
+201,Q5,Top-up failed,38
+201,Q5,Refund status,44
+201,Q5,Bill payment,25
+202,Q5,Transfer delayed,77
+202,Q5,Card declined,76
+202,Q5,Top-up failed,56
+202,Q5,Refund status,51
+202,Q5,Bill payment,31
+203,Q5,Transfer delayed,172
+203,Q5,Card declined,122
+203,Q5,Top-up failed,86
+203,Q5,Refund status,89
+203,Q5,Bill payment,62
+204,Q5,Transfer delayed,146
+204,Q5,Card declined,115
+204,Q5,Top-up failed,87
+204,Q5,Refund status,67
+204,Q5,Bill payment,35
+205,Q5,Transfer delayed,120
+205,Q5,Card declined,109
+205,Q5,Top-up failed,65
+205,Q5,Refund status,53
+205,Q5,Bill payment,47
+0,Q6,Complaint,203
+0,Q6,Statement request,168
+0,Q6,Fees and charges,130
+0,Q6,Refund status,104
+0,Q6,Feedback,102
+1,Q6,Complaint,213
+1,Q6,Statement request,146
+1,Q6,Fees and charges,112
+1,Q6,Refund status,99
+1,Q6,Feedback,50
+2,Q6,Complaint,136
+2,Q6,Statement request,91
+2,Q6,Fees and charges,71
+2,Q6,Refund status,54
+2,Q6,Feedback,37
+3,Q6,Complaint,139
+3,Q6,Statement request,116
+3,Q6,Fees and charges,56
+3,Q6,Refund status,63
+3,Q6,Feedback,46
+4,Q6,Complaint,124
+4,Q6,Statement request,101
+4,Q6,Fees and charges,96
+4,Q6,Refund status,73
+4,Q6,Feedback,59
+5,Q6,Complaint,94
+5,Q6,Statement request,74
+5,Q6,Fees and charges,62
+5,Q6,Refund status,42
+5,Q6,Feedback,42
+6,Q6,Complaint,123
+6,Q6,Statement request,103
+6,Q6,Fees and charges,71
+6,Q6,Refund status,59
+6,Q6,Feedback,43
+7,Q6,Complaint,195
+7,Q6,Statement request,147
+7,Q6,Fees and charges,108
+7,Q6,Refund status,96
+7,Q6,Feedback,64
+8,Q6,Complaint,154
+8,Q6,Statement request,114
+8,Q6,Fees and charges,122
+8,Q6,Refund status,67
+8,Q6,Feedback,55
+9,Q6,Complaint,118
+9,Q6,Statement request,104
+9,Q6,Fees and charges,63
+9,Q6,Refund status,63
+9,Q6,Feedback,34
+10,Q6,Complaint,133
+10,Q6,Statement request,89
+10,Q6,Fees and charges,77
+10,Q6,Refund status,75
+10,Q6,Feedback,54
+11,Q6,Complaint,171
+11,Q6,Statement request,115
+11,Q6,Fees and charges,79
+11,Q6,Refund status,78
+11,Q6,Feedback,54
+12,Q6,Complaint,121
+12,Q6,Statement request,71
+12,Q6,Fees and charges,68
+12,Q6,Refund status,61
+12,Q6,Feedback,43
+13,Q6,Complaint,123
+13,Q6,Statement request,97
+13,Q6,Fees and charges,69
+13,Q6,Refund status,72
+13,Q6,Feedback,43
+14,Q6,Complaint,163
+14,Q6,Statement request,118
+14,Q6,Fees and charges,101
+14,Q6,Refund status,79
+14,Q6,Feedback,56
+15,Q6,Complaint,185
+15,Q6,Statement request,119
+15,Q6,Fees and charges,102
+15,Q6,Refund status,67
+15,Q6,Feedback,49
+16,Q6,Complaint,125
+16,Q6,Statement request,92
+16,Q6,Fees and charges,68
+16,Q6,Refund status,56
+16,Q6,Feedback,42
+17,Q6,Complaint,153
+17,Q6,Statement request,142
+17,Q6,Fees and charges,82
+17,Q6,Refund status,73
+17,Q6,Feedback,48
+18,Q6,Complaint,139
+18,Q6,Statement request,130
+18,Q6,Fees and charges,84
+18,Q6,Refund status,71
+18,Q6,Feedback,47
+19,Q6,Complaint,99
+19,Q6,Statement request,73
+19,Q6,Fees and charges,61
+19,Q6,Refund status,49
+19,Q6,Feedback,51
+20,Q6,Complaint,115
+20,Q6,Statement request,80
+20,Q6,Fees and charges,60
+20,Q6,Refund status,65
+20,Q6,Feedback,50
+21,Q6,Complaint,202
+21,Q6,Statement request,116
+21,Q6,Fees and charges,110
+21,Q6,Refund status,95
+21,Q6,Feedback,65
+22,Q6,Complaint,151
+22,Q6,Statement request,126
+22,Q6,Fees and charges,81
+22,Q6,Refund status,90
+22,Q6,Feedback,67
+23,Q6,Complaint,97
+23,Q6,Statement request,83
+23,Q6,Fees and charges,65
+23,Q6,Refund status,66
+23,Q6,Feedback,38
+24,Q6,Complaint,168
+24,Q6,Statement request,99
+24,Q6,Fees and charges,89
+24,Q6,Refund status,79
+24,Q6,Feedback,58
+25,Q6,Complaint,185
+25,Q6,Statement request,123
+25,Q6,Fees and charges,106
+25,Q6,Refund status,78
+25,Q6,Feedback,49
+26,Q6,Complaint,107
+26,Q6,Statement request,84
+26,Q6,Fees and charges,43
+26,Q6,Refund status,42
+26,Q6,Feedback,35
+27,Q6,Complaint,122
+27,Q6,Statement request,86
+27,Q6,Fees and charges,66
+27,Q6,Refund status,57
+27,Q6,Feedback,40
+28,Q6,Complaint,188
+28,Q6,Statement request,135
+28,Q6,Fees and charges,110
+28,Q6,Refund status,64
+28,Q6,Feedback,63
+29,Q6,Complaint,148
+29,Q6,Statement request,129
+29,Q6,Fees and charges,94
+29,Q6,Refund status,71
+29,Q6,Feedback,43
+30,Q6,Complaint,112
+30,Q6,Statement request,83
+30,Q6,Fees and charges,74
+30,Q6,Refund status,76
+30,Q6,Feedback,33
+31,Q6,Complaint,145
+31,Q6,Statement request,113
+31,Q6,Fees and charges,86
+31,Q6,Refund status,70
+31,Q6,Feedback,53
+32,Q6,Complaint,167
+32,Q6,Statement request,104
+32,Q6,Fees and charges,105
+32,Q6,Refund status,76
+32,Q6,Feedback,58
+33,Q6,Complaint,100
+33,Q6,Statement request,77
+33,Q6,Fees and charges,50
+33,Q6,Refund status,54
+33,Q6,Feedback,42
+34,Q6,Complaint,126
+34,Q6,Statement request,105
+34,Q6,Fees and charges,78
+34,Q6,Refund status,70
+34,Q6,Feedback,50
+35,Q6,Complaint,164
+35,Q6,Statement request,100
+35,Q6,Fees and charges,121
+35,Q6,Refund status,72
+35,Q6,Feedback,46
+36,Q6,Complaint,106
+36,Q6,Statement request,87
+36,Q6,Fees and charges,54
+36,Q6,Refund status,37
+36,Q6,Feedback,34
+37,Q6,Complaint,102
+37,Q6,Statement request,79
+37,Q6,Fees and charges,59
+37,Q6,Refund status,48
+37,Q6,Feedback,33
+38,Q6,Complaint,172
+38,Q6,Statement request,124
+38,Q6,Fees and charges,105
+38,Q6,Refund status,72
+38,Q6,Feedback,59
+39,Q6,Complaint,131
+39,Q6,Statement request,106
+39,Q6,Fees and charges,72
+39,Q6,Refund status,53
+39,Q6,Feedback,50
+40,Q6,Complaint,92
+40,Q6,Statement request,72
+40,Q6,Fees and charges,59
+40,Q6,Refund status,52
+40,Q6,Feedback,34
+41,Q6,Complaint,122
+41,Q6,Statement request,88
+41,Q6,Fees and charges,73
+41,Q6,Refund status,59
+41,Q6,Feedback,37
+42,Q6,Complaint,152
+42,Q6,Statement request,117
+42,Q6,Fees and charges,110
+42,Q6,Refund status,66
+42,Q6,Feedback,41
+43,Q6,Complaint,202
+43,Q6,Statement request,154
+43,Q6,Fees and charges,104
+43,Q6,Refund status,71
+43,Q6,Feedback,63
+44,Q6,Complaint,137
+44,Q6,Statement request,94
+44,Q6,Fees and charges,71
+44,Q6,Refund status,67
+44,Q6,Feedback,52
+45,Q6,Complaint,139
+45,Q6,Statement request,97
+45,Q6,Fees and charges,62
+45,Q6,Refund status,62
+45,Q6,Feedback,48
+46,Q6,Complaint,166
+46,Q6,Statement request,111
+46,Q6,Fees and charges,82
+46,Q6,Refund status,77
+46,Q6,Feedback,60
+47,Q6,Complaint,109
+47,Q6,Statement request,75
+47,Q6,Fees and charges,65
+47,Q6,Refund status,59
+47,Q6,Feedback,41
+48,Q6,Complaint,120
+48,Q6,Statement request,95
+48,Q6,Fees and charges,80
+48,Q6,Refund status,42
+48,Q6,Feedback,56
+49,Q6,Complaint,159
+49,Q6,Statement request,123
+49,Q6,Fees and charges,94
+49,Q6,Refund status,86
+49,Q6,Feedback,58
+50,Q6,Complaint,181
+50,Q6,Statement request,111
+50,Q6,Fees and charges,72
+50,Q6,Refund status,68
+50,Q6,Feedback,57
+51,Q6,Complaint,122
+51,Q6,Statement request,83
+51,Q6,Fees and charges,63
+51,Q6,Refund status,65
+51,Q6,Feedback,34
+52,Q6,Complaint,108
+52,Q6,Statement request,103
+52,Q6,Fees and charges,74
+52,Q6,Refund status,68
+52,Q6,Feedback,51
+53,Q6,Complaint,155
+53,Q6,Statement request,120
+53,Q6,Fees and charges,92
+53,Q6,Refund status,78
+53,Q6,Feedback,66
+54,Q6,Complaint,105
+54,Q6,Statement request,91
+54,Q6,Fees and charges,69
+54,Q6,Refund status,52
+54,Q6,Feedback,33
+55,Q6,Complaint,143
+55,Q6,Statement request,96
+55,Q6,Fees and charges,73
+55,Q6,Refund status,63
+55,Q6,Feedback,57
+56,Q6,Complaint,153
+56,Q6,Statement request,101
+56,Q6,Fees and charges,89
+56,Q6,Refund status,71
+56,Q6,Feedback,56
+57,Q6,Complaint,174
+57,Q6,Statement request,111
+57,Q6,Fees and charges,84
+57,Q6,Refund status,78
+57,Q6,Feedback,53
+58,Q6,Complaint,122
+58,Q6,Statement request,89
+58,Q6,Fees and charges,60
+58,Q6,Refund status,61
+58,Q6,Feedback,43
+59,Q6,Complaint,119
+59,Q6,Statement request,109
+59,Q6,Fees and charges,63
+59,Q6,Refund status,48
+59,Q6,Feedback,55
+60,Q6,Complaint,128
+60,Q6,Statement request,104
+60,Q6,Fees and charges,88
+60,Q6,Refund status,68
+60,Q6,Feedback,47
+61,Q6,Complaint,118
+61,Q6,Statement request,76
+61,Q6,Fees and charges,63
+61,Q6,Refund status,61
+61,Q6,Feedback,45
+62,Q6,Complaint,96
+62,Q6,Statement request,57
+62,Q6,Fees and charges,56
+62,Q6,Refund status,45
+62,Q6,Feedback,30
+63,Q6,Complaint,222
+63,Q6,Statement request,132
+63,Q6,Fees and charges,99
+63,Q6,Refund status,70
+63,Q6,Feedback,71
+64,Q6,Complaint,204
+64,Q6,Statement request,151
+64,Q6,Fees and charges,106
+64,Q6,Refund status,97
+64,Q6,Feedback,83
+65,Q6,Complaint,115
+65,Q6,Statement request,85
+65,Q6,Fees and charges,65
+65,Q6,Refund status,46
+65,Q6,Feedback,46
+66,Q6,Complaint,169
+66,Q6,Statement request,131
+66,Q6,Fees and charges,87
+66,Q6,Refund status,69
+66,Q6,Feedback,60
+67,Q6,Complaint,146
+67,Q6,Statement request,126
+67,Q6,Fees and charges,97
+67,Q6,Refund status,66
+67,Q6,Feedback,50
+68,Q6,Complaint,96
+68,Q6,Statement request,59
+68,Q6,Fees and charges,40
+68,Q6,Refund status,40
+68,Q6,Feedback,31
+69,Q6,Complaint,96
+69,Q6,Statement request,74
+69,Q6,Fees and charges,71
+69,Q6,Refund status,42
+69,Q6,Feedback,23
+70,Q6,Complaint,156
+70,Q6,Statement request,133
+70,Q6,Fees and charges,86
+70,Q6,Refund status,98
+70,Q6,Feedback,61
+71,Q6,Complaint,180
+71,Q6,Statement request,145
+71,Q6,Fees and charges,89
+71,Q6,Refund status,98
+71,Q6,Feedback,63
+72,Q6,Complaint,153
+72,Q6,Statement request,97
+72,Q6,Fees and charges,79
+72,Q6,Refund status,73
+72,Q6,Feedback,52
+73,Q6,Complaint,137
+73,Q6,Statement request,101
+73,Q6,Fees and charges,75
+73,Q6,Refund status,62
+73,Q6,Feedback,51
+74,Q6,Complaint,149
+74,Q6,Statement request,113
+74,Q6,Fees and charges,92
+74,Q6,Refund status,62
+74,Q6,Feedback,59
+75,Q6,Complaint,93
+75,Q6,Statement request,75
+75,Q6,Fees and charges,39
+75,Q6,Refund status,41
+75,Q6,Feedback,34
+76,Q6,Complaint,123
+76,Q6,Statement request,87
+76,Q6,Fees and charges,79
+76,Q6,Refund status,75
+76,Q6,Feedback,51
+77,Q6,Complaint,187
+77,Q6,Statement request,133
+77,Q6,Fees and charges,93
+77,Q6,Refund status,89
+77,Q6,Feedback,50
+78,Q6,Complaint,205
+78,Q6,Statement request,144
+78,Q6,Fees and charges,92
+78,Q6,Refund status,92
+78,Q6,Feedback,62
+79,Q6,Complaint,97
+79,Q6,Statement request,92
+79,Q6,Fees and charges,68
+79,Q6,Refund status,51
+79,Q6,Feedback,41
+80,Q6,Complaint,140
+80,Q6,Statement request,109
+80,Q6,Fees and charges,95
+80,Q6,Refund status,57
+80,Q6,Feedback,61
+81,Q6,Complaint,132
+81,Q6,Statement request,96
+81,Q6,Fees and charges,74
+81,Q6,Refund status,55
+81,Q6,Feedback,45
+82,Q6,Complaint,115
+82,Q6,Statement request,83
+82,Q6,Fees and charges,39
+82,Q6,Refund status,48
+82,Q6,Feedback,38
+83,Q6,Complaint,136
+83,Q6,Statement request,93
+83,Q6,Fees and charges,70
+83,Q6,Refund status,60
+83,Q6,Feedback,42
+84,Q6,Complaint,182
+84,Q6,Statement request,137
+84,Q6,Fees and charges,101
+84,Q6,Refund status,68
+84,Q6,Feedback,71
+85,Q6,Complaint,159
+85,Q6,Statement request,126
+85,Q6,Fees and charges,89
+85,Q6,Refund status,88
+85,Q6,Feedback,54
+86,Q6,Complaint,107
+86,Q6,Statement request,80
+86,Q6,Fees and charges,72
+86,Q6,Refund status,55
+86,Q6,Feedback,44
+87,Q6,Complaint,168
+87,Q6,Statement request,108
+87,Q6,Fees and charges,77
+87,Q6,Refund status,64
+87,Q6,Feedback,46
+88,Q6,Complaint,157
+88,Q6,Statement request,113
+88,Q6,Fees and charges,97
+88,Q6,Refund status,68
+88,Q6,Feedback,58
+89,Q6,Complaint,126
+89,Q6,Statement request,90
+89,Q6,Fees and charges,79
+89,Q6,Refund status,69
+89,Q6,Feedback,35
+90,Q6,Complaint,140
+90,Q6,Statement request,72
+90,Q6,Fees and charges,70
+90,Q6,Refund status,52
+90,Q6,Feedback,46
+91,Q6,Complaint,158
+91,Q6,Statement request,155
+91,Q6,Fees and charges,105
+91,Q6,Refund status,83
+91,Q6,Feedback,62
+92,Q6,Complaint,180
+92,Q6,Statement request,145
+92,Q6,Fees and charges,92
+92,Q6,Refund status,99
+92,Q6,Feedback,51
+93,Q6,Complaint,120
+93,Q6,Statement request,86
+93,Q6,Fees and charges,63
+93,Q6,Refund status,51
+93,Q6,Feedback,46
+94,Q6,Complaint,131
+94,Q6,Statement request,110
+94,Q6,Fees and charges,76
+94,Q6,Refund status,73
+94,Q6,Feedback,59
+95,Q6,Complaint,162
+95,Q6,Statement request,119
+95,Q6,Fees and charges,71
+95,Q6,Refund status,75
+95,Q6,Feedback,60
+96,Q6,Complaint,110
+96,Q6,Statement request,84
+96,Q6,Fees and charges,72
+96,Q6,Refund status,55
+96,Q6,Feedback,38
+97,Q6,Complaint,134
+97,Q6,Statement request,91
+97,Q6,Fees and charges,76
+97,Q6,Refund status,52
+97,Q6,Feedback,47
+98,Q6,Complaint,173
+98,Q6,Statement request,126
+98,Q6,Fees and charges,99
+98,Q6,Refund status,90
+98,Q6,Feedback,76
+99,Q6,Complaint,161
+99,Q6,Statement request,124
+99,Q6,Fees and charges,103
+99,Q6,Refund status,79
+99,Q6,Feedback,54
+100,Q6,Complaint,139
+100,Q6,Statement request,99
+100,Q6,Fees and charges,65
+100,Q6,Refund status,40
+100,Q6,Feedback,46
+101,Q6,Complaint,135
+101,Q6,Statement request,97
+101,Q6,Fees and charges,80
+101,Q6,Refund status,57
+101,Q6,Feedback,52
+102,Q6,Complaint,156
+102,Q6,Statement request,105
+102,Q6,Fees and charges,101
+102,Q6,Refund status,79
+102,Q6,Feedback,47
+103,Q6,Complaint,114
+103,Q6,Statement request,79
+103,Q6,Fees and charges,60
+103,Q6,Refund status,41
+103,Q6,Feedback,40
+104,Q6,Complaint,111
+104,Q6,Statement request,65
+104,Q6,Fees and charges,72
+104,Q6,Refund status,55
+104,Q6,Feedback,40
+105,Q6,Complaint,168
+105,Q6,Statement request,106
+105,Q6,Fees and charges,101
+105,Q6,Refund status,85
+105,Q6,Feedback,55
+106,Q6,Complaint,160
+106,Q6,Statement request,124
+106,Q6,Fees and charges,111
+106,Q6,Refund status,85
+106,Q6,Feedback,64
+107,Q6,Complaint,120
+107,Q6,Statement request,97
+107,Q6,Fees and charges,56
+107,Q6,Refund status,64
+107,Q6,Feedback,43
+108,Q6,Complaint,167
+108,Q6,Statement request,108
+108,Q6,Fees and charges,77
+108,Q6,Refund status,73
+108,Q6,Feedback,62
+109,Q6,Complaint,136
+109,Q6,Statement request,99
+109,Q6,Fees and charges,88
+109,Q6,Refund status,71
+109,Q6,Feedback,50
+110,Q6,Complaint,115
+110,Q6,Statement request,110
+110,Q6,Fees and charges,49
+110,Q6,Refund status,45
+110,Q6,Feedback,28
+111,Q6,Complaint,148
+111,Q6,Statement request,98
+111,Q6,Fees and charges,78
+111,Q6,Refund status,56
+111,Q6,Feedback,47
+112,Q6,Complaint,202
+112,Q6,Statement request,151
+112,Q6,Fees and charges,101
+112,Q6,Refund status,90
+112,Q6,Feedback,60
+113,Q6,Complaint,147
+113,Q6,Statement request,122
+113,Q6,Fees and charges,89
+113,Q6,Refund status,68
+113,Q6,Feedback,46
+114,Q6,Complaint,109
+114,Q6,Statement request,83
+114,Q6,Fees and charges,53
+114,Q6,Refund status,58
+114,Q6,Feedback,39
+115,Q6,Complaint,121
+115,Q6,Statement request,100
+115,Q6,Fees and charges,72
+115,Q6,Refund status,47
+115,Q6,Feedback,36
+116,Q6,Complaint,172
+116,Q6,Statement request,103
+116,Q6,Fees and charges,79
+116,Q6,Refund status,66
+116,Q6,Feedback,56
+117,Q6,Complaint,104
+117,Q6,Statement request,79
+117,Q6,Fees and charges,59
+117,Q6,Refund status,56
+117,Q6,Feedback,27
+118,Q6,Complaint,124
+118,Q6,Statement request,91
+118,Q6,Fees and charges,65
+118,Q6,Refund status,73
+118,Q6,Feedback,45
+119,Q6,Complaint,168
+119,Q6,Statement request,139
+119,Q6,Fees and charges,86
+119,Q6,Refund status,70
+119,Q6,Feedback,62
+120,Q6,Complaint,187
+120,Q6,Statement request,137
+120,Q6,Fees and charges,93
+120,Q6,Refund status,99
+120,Q6,Feedback,60
+121,Q6,Complaint,103
+121,Q6,Statement request,78
+121,Q6,Fees and charges,58
+121,Q6,Refund status,65
+121,Q6,Feedback,37
+122,Q6,Complaint,129
+122,Q6,Statement request,87
+122,Q6,Fees and charges,73
+122,Q6,Refund status,61
+122,Q6,Feedback,56
+123,Q6,Complaint,159
+123,Q6,Statement request,113
+123,Q6,Fees and charges,66
+123,Q6,Refund status,55
+123,Q6,Feedback,42
+124,Q6,Complaint,112
+124,Q6,Statement request,76
+124,Q6,Fees and charges,68
+124,Q6,Refund status,57
+124,Q6,Feedback,50
+125,Q6,Complaint,141
+125,Q6,Statement request,104
+125,Q6,Fees and charges,81
+125,Q6,Refund status,65
+125,Q6,Feedback,38
+126,Q6,Complaint,142
+126,Q6,Statement request,115
+126,Q6,Fees and charges,86
+126,Q6,Refund status,71
+126,Q6,Feedback,57
+127,Q6,Complaint,172
+127,Q6,Statement request,126
+127,Q6,Fees and charges,92
+127,Q6,Refund status,77
+127,Q6,Feedback,67
+128,Q6,Complaint,118
+128,Q6,Statement request,68
+128,Q6,Fees and charges,53
+128,Q6,Refund status,39
+128,Q6,Feedback,35
+129,Q6,Complaint,110
+129,Q6,Statement request,112
+129,Q6,Fees and charges,96
+129,Q6,Refund status,68
+129,Q6,Feedback,48
+130,Q6,Complaint,138
+130,Q6,Statement request,92
+130,Q6,Fees and charges,79
+130,Q6,Refund status,65
+130,Q6,Feedback,54
+131,Q6,Complaint,115
+131,Q6,Statement request,71
+131,Q6,Fees and charges,62
+131,Q6,Refund status,55
+131,Q6,Feedback,47
+132,Q6,Complaint,114
+132,Q6,Statement request,90
+132,Q6,Fees and charges,65
+132,Q6,Refund status,50
+132,Q6,Feedback,45
+133,Q6,Complaint,168
+133,Q6,Statement request,114
+133,Q6,Fees and charges,94
+133,Q6,Refund status,81
+133,Q6,Feedback,74
+134,Q6,Complaint,159
+134,Q6,Statement request,138
+134,Q6,Fees and charges,85
+134,Q6,Refund status,78
+134,Q6,Feedback,66
+135,Q6,Complaint,116
+135,Q6,Statement request,94
+135,Q6,Fees and charges,71
+135,Q6,Refund status,54
+135,Q6,Feedback,38
+136,Q6,Complaint,133
+136,Q6,Statement request,88
+136,Q6,Fees and charges,81
+136,Q6,Refund status,71
+136,Q6,Feedback,49
+137,Q6,Complaint,130
+137,Q6,Statement request,108
+137,Q6,Fees and charges,84
+137,Q6,Refund status,69
+137,Q6,Feedback,44
+138,Q6,Complaint,93
+138,Q6,Statement request,75
+138,Q6,Fees and charges,61
+138,Q6,Refund status,49
+138,Q6,Feedback,40
+139,Q6,Complaint,103
+139,Q6,Statement request,94
+139,Q6,Fees and charges,58
+139,Q6,Refund status,56
+139,Q6,Feedback,48
+140,Q6,Complaint,159
+140,Q6,Statement request,125
+140,Q6,Fees and charges,97
+140,Q6,Refund status,70
+140,Q6,Feedback,60
+141,Q6,Complaint,127
+141,Q6,Statement request,75
+141,Q6,Fees and charges,58
+141,Q6,Refund status,66
+141,Q6,Feedback,37
+142,Q6,Complaint,100
+142,Q6,Statement request,69
+142,Q6,Fees and charges,57
+142,Q6,Refund status,52
+142,Q6,Feedback,32
+143,Q6,Complaint,174
+143,Q6,Statement request,135
+143,Q6,Fees and charges,91
+143,Q6,Refund status,70
+143,Q6,Feedback,69
+144,Q6,Complaint,149
+144,Q6,Statement request,106
+144,Q6,Fees and charges,89
+144,Q6,Refund status,59
+144,Q6,Feedback,46
+145,Q6,Complaint,81
+145,Q6,Statement request,63
+145,Q6,Fees and charges,71
+145,Q6,Refund status,39
+145,Q6,Feedback,44
+146,Q6,Complaint,118
+146,Q6,Statement request,66
+146,Q6,Fees and charges,59
+146,Q6,Refund status,48
+146,Q6,Feedback,36
+147,Q6,Complaint,180
+147,Q6,Statement request,125
+147,Q6,Fees and charges,92
+147,Q6,Refund status,89
+147,Q6,Feedback,49
+148,Q6,Complaint,117
+148,Q6,Statement request,113
+148,Q6,Fees and charges,87
+148,Q6,Refund status,71
+148,Q6,Feedback,52
+149,Q6,Complaint,72
+149,Q6,Statement request,64
+149,Q6,Fees and charges,45
+149,Q6,Refund status,32
+149,Q6,Feedback,28
+150,Q6,Complaint,168
+150,Q6,Statement request,153
+150,Q6,Fees and charges,97
+150,Q6,Refund status,59
+150,Q6,Feedback,57
+151,Q6,Complaint,159
+151,Q6,Statement request,131
+151,Q6,Fees and charges,117
+151,Q6,Refund status,88
+151,Q6,Feedback,59
+152,Q6,Complaint,108
+152,Q6,Statement request,79
+152,Q6,Fees and charges,54
+152,Q6,Refund status,57
+152,Q6,Feedback,34
+153,Q6,Complaint,101
+153,Q6,Statement request,60
+153,Q6,Fees and charges,55
+153,Q6,Refund status,46
+153,Q6,Feedback,34
+154,Q6,Complaint,168
+154,Q6,Statement request,120
+154,Q6,Fees and charges,113
+154,Q6,Refund status,85
+154,Q6,Feedback,64
+155,Q6,Complaint,144
+155,Q6,Statement request,129
+155,Q6,Fees and charges,85
+155,Q6,Refund status,87
+155,Q6,Feedback,45
+156,Q6,Complaint,100
+156,Q6,Statement request,96
+156,Q6,Fees and charges,72
+156,Q6,Refund status,51
+156,Q6,Feedback,38
+157,Q6,Complaint,134
+157,Q6,Statement request,100
+157,Q6,Fees and charges,87
+157,Q6,Refund status,55
+157,Q6,Feedback,49
+158,Q6,Complaint,119
+158,Q6,Statement request,102
+158,Q6,Fees and charges,80
+158,Q6,Refund status,71
+158,Q6,Feedback,42
+159,Q6,Complaint,97
+159,Q6,Statement request,69
+159,Q6,Fees and charges,45
+159,Q6,Refund status,46
+159,Q6,Feedback,45
+160,Q6,Complaint,120
+160,Q6,Statement request,80
+160,Q6,Fees and charges,66
+160,Q6,Refund status,60
+160,Q6,Feedback,39
+161,Q6,Complaint,137
+161,Q6,Statement request,109
+161,Q6,Fees and charges,89
+161,Q6,Refund status,69
+161,Q6,Feedback,50
+162,Q6,Complaint,179
+162,Q6,Statement request,131
+162,Q6,Fees and charges,100
+162,Q6,Refund status,77
+162,Q6,Feedback,79
+163,Q6,Complaint,115
+163,Q6,Statement request,84
+163,Q6,Fees and charges,67
+163,Q6,Refund status,64
+163,Q6,Feedback,62
+164,Q6,Complaint,141
+164,Q6,Statement request,108
+164,Q6,Fees and charges,78
+164,Q6,Refund status,57
+164,Q6,Feedback,46
+165,Q6,Complaint,133
+165,Q6,Statement request,104
+165,Q6,Fees and charges,95
+165,Q6,Refund status,66
+165,Q6,Feedback,45
+166,Q6,Complaint,119
+166,Q6,Statement request,81
+166,Q6,Fees and charges,68
+166,Q6,Refund status,48
+166,Q6,Feedback,38
+167,Q6,Complaint,154
+167,Q6,Statement request,100
+167,Q6,Fees and charges,80
+167,Q6,Refund status,66
+167,Q6,Feedback,36
+168,Q6,Complaint,166
+168,Q6,Statement request,130
+168,Q6,Fees and charges,96
+168,Q6,Refund status,108
+168,Q6,Feedback,53
+169,Q6,Complaint,161
+169,Q6,Statement request,118
+169,Q6,Fees and charges,109
+169,Q6,Refund status,86
+169,Q6,Feedback,65
+170,Q6,Complaint,131
+170,Q6,Statement request,97
+170,Q6,Fees and charges,66
+170,Q6,Refund status,52
+170,Q6,Feedback,34
+171,Q6,Complaint,158
+171,Q6,Statement request,122
+171,Q6,Fees and charges,70
+171,Q6,Refund status,71
+171,Q6,Feedback,53
+172,Q6,Complaint,147
+172,Q6,Statement request,106
+172,Q6,Fees and charges,77
+172,Q6,Refund status,80
+172,Q6,Feedback,54
+173,Q6,Complaint,134
+173,Q6,Statement request,72
+173,Q6,Fees and charges,70
+173,Q6,Refund status,51
+173,Q6,Feedback,28
+174,Q6,Complaint,116
+174,Q6,Statement request,108
+174,Q6,Fees and charges,83
+174,Q6,Refund status,64
+174,Q6,Feedback,53
+175,Q6,Complaint,165
+175,Q6,Statement request,137
+175,Q6,Fees and charges,96
+175,Q6,Refund status,85
+175,Q6,Feedback,59
+176,Q6,Complaint,142
+176,Q6,Statement request,116
+176,Q6,Fees and charges,77
+176,Q6,Refund status,68
+176,Q6,Feedback,68
+177,Q6,Complaint,135
+177,Q6,Statement request,85
+177,Q6,Fees and charges,64
+177,Q6,Refund status,40
+177,Q6,Feedback,42
+178,Q6,Complaint,131
+178,Q6,Statement request,93
+178,Q6,Fees and charges,85
+178,Q6,Refund status,72
+178,Q6,Feedback,37
+179,Q6,Complaint,155
+179,Q6,Statement request,120
+179,Q6,Fees and charges,93
+179,Q6,Refund status,59
+179,Q6,Feedback,59
+180,Q6,Complaint,118
+180,Q6,Statement request,92
+180,Q6,Fees and charges,61
+180,Q6,Refund status,61
+180,Q6,Feedback,40
+181,Q6,Complaint,92
+181,Q6,Statement request,66
+181,Q6,Fees and charges,61
+181,Q6,Refund status,52
+181,Q6,Feedback,35
+182,Q6,Complaint,156
+182,Q6,Statement request,122
+182,Q6,Fees and charges,113
+182,Q6,Refund status,84
+182,Q6,Feedback,60
+183,Q6,Complaint,182
+183,Q6,Statement request,134
+183,Q6,Fees and charges,89
+183,Q6,Refund status,93
+183,Q6,Feedback,46
+184,Q6,Complaint,95
+184,Q6,Statement request,81
+184,Q6,Fees and charges,49
+184,Q6,Refund status,60
+184,Q6,Feedback,31
+185,Q6,Complaint,149
+185,Q6,Statement request,107
+185,Q6,Fees and charges,75
+185,Q6,Refund status,75
+185,Q6,Feedback,55
+186,Q6,Complaint,146
+186,Q6,Statement request,102
+186,Q6,Fees and charges,87
+186,Q6,Refund status,72
+186,Q6,Feedback,41
+187,Q6,Complaint,145
+187,Q6,Statement request,85
+187,Q6,Fees and charges,62
+187,Q6,Refund status,39
+187,Q6,Feedback,46
+188,Q6,Complaint,125
+188,Q6,Statement request,81
+188,Q6,Fees and charges,55
+188,Q6,Refund status,34
+188,Q6,Feedback,50
+189,Q6,Complaint,183
+189,Q6,Statement request,108
+189,Q6,Fees and charges,92
+189,Q6,Refund status,95
+189,Q6,Feedback,62
+190,Q6,Complaint,160
+190,Q6,Statement request,130
+190,Q6,Fees and charges,87
+190,Q6,Refund status,54
+190,Q6,Feedback,52
+191,Q6,Complaint,107
+191,Q6,Statement request,92
+191,Q6,Fees and charges,79
+191,Q6,Refund status,62
+191,Q6,Feedback,48
+192,Q6,Complaint,157
+192,Q6,Statement request,103
+192,Q6,Fees and charges,84
+192,Q6,Refund status,59
+192,Q6,Feedback,46
+193,Q6,Complaint,139
+193,Q6,Statement request,101
+193,Q6,Fees and charges,66
+193,Q6,Refund status,64
+193,Q6,Feedback,52
+194,Q6,Complaint,98
+194,Q6,Statement request,106
+194,Q6,Fees and charges,62
+194,Q6,Refund status,51
+194,Q6,Feedback,50
+195,Q6,Complaint,107
+195,Q6,Statement request,91
+195,Q6,Fees and charges,53
+195,Q6,Refund status,43
+195,Q6,Feedback,40
+196,Q6,Complaint,197
+196,Q6,Statement request,139
+196,Q6,Fees and charges,105
+196,Q6,Refund status,75
+196,Q6,Feedback,58
+197,Q6,Complaint,165
+197,Q6,Statement request,118
+197,Q6,Fees and charges,79
+197,Q6,Refund status,69
+197,Q6,Feedback,68
+198,Q6,Complaint,107
+198,Q6,Statement request,90
+198,Q6,Fees and charges,60
+198,Q6,Refund status,59
+198,Q6,Feedback,36
+199,Q6,Complaint,149
+199,Q6,Statement request,120
+199,Q6,Fees and charges,70
+199,Q6,Refund status,55
+199,Q6,Feedback,42
+200,Q6,Complaint,149
+200,Q6,Statement request,110
+200,Q6,Fees and charges,98
+200,Q6,Refund status,74
+200,Q6,Feedback,52
+201,Q6,Complaint,108
+201,Q6,Statement request,69
+201,Q6,Fees and charges,56
+201,Q6,Refund status,55
+201,Q6,Feedback,33
+202,Q6,Complaint,140
+202,Q6,Statement request,95
+202,Q6,Fees and charges,60
+202,Q6,Refund status,64
+202,Q6,Feedback,56
+203,Q6,Complaint,182
+203,Q6,Statement request,123
+203,Q6,Fees and charges,108
+203,Q6,Refund status,78
+203,Q6,Feedback,61
+204,Q6,Complaint,173
+204,Q6,Statement request,114
+204,Q6,Fees and charges,99
+204,Q6,Refund status,74
+204,Q6,Feedback,69
+205,Q6,Complaint,110
+205,Q6,Statement request,79
+205,Q6,Fees and charges,69
+205,Q6,Refund status,43
+205,Q6,Feedback,34
+0,Q7,Document rejected,151
+0,Q7,Verification status,129
+0,Q7,ID expiry update,75
+0,Q7,Document upload help,65
+0,Q7,Limit increase,47
+1,Q7,Document rejected,181
+1,Q7,Verification status,98
+1,Q7,ID expiry update,78
+1,Q7,Document upload help,67
+1,Q7,Limit increase,54
+2,Q7,Document rejected,109
+2,Q7,Verification status,73
+2,Q7,ID expiry update,38
+2,Q7,Document upload help,39
+2,Q7,Limit increase,23
+3,Q7,Document rejected,112
+3,Q7,Verification status,94
+3,Q7,ID expiry update,67
+3,Q7,Document upload help,66
+3,Q7,Limit increase,33
+4,Q7,Document rejected,112
+4,Q7,Verification status,82
+4,Q7,ID expiry update,80
+4,Q7,Document upload help,48
+4,Q7,Limit increase,47
+5,Q7,Document rejected,86
+5,Q7,Verification status,69
+5,Q7,ID expiry update,33
+5,Q7,Document upload help,34
+5,Q7,Limit increase,32
+6,Q7,Document rejected,85
+6,Q7,Verification status,64
+6,Q7,ID expiry update,55
+6,Q7,Document upload help,48
+6,Q7,Limit increase,43
+7,Q7,Document rejected,111
+7,Q7,Verification status,113
+7,Q7,ID expiry update,80
+7,Q7,Document upload help,61
+7,Q7,Limit increase,42
+8,Q7,Document rejected,132
+8,Q7,Verification status,90
+8,Q7,ID expiry update,69
+8,Q7,Document upload help,63
+8,Q7,Limit increase,41
+9,Q7,Document rejected,96
+9,Q7,Verification status,64
+9,Q7,ID expiry update,46
+9,Q7,Document upload help,45
+9,Q7,Limit increase,31
+10,Q7,Document rejected,117
+10,Q7,Verification status,60
+10,Q7,ID expiry update,55
+10,Q7,Document upload help,42
+10,Q7,Limit increase,26
+11,Q7,Document rejected,111
+11,Q7,Verification status,85
+11,Q7,ID expiry update,67
+11,Q7,Document upload help,47
+11,Q7,Limit increase,31
+12,Q7,Document rejected,96
+12,Q7,Verification status,71
+12,Q7,ID expiry update,57
+12,Q7,Document upload help,36
+12,Q7,Limit increase,24
+13,Q7,Document rejected,84
+13,Q7,Verification status,65
+13,Q7,ID expiry update,53
+13,Q7,Document upload help,39
+13,Q7,Limit increase,25
+14,Q7,Document rejected,142
+14,Q7,Verification status,84
+14,Q7,ID expiry update,65
+14,Q7,Document upload help,71
+14,Q7,Limit increase,36
+15,Q7,Document rejected,111
+15,Q7,Verification status,62
+15,Q7,ID expiry update,71
+15,Q7,Document upload help,48
+15,Q7,Limit increase,33
+16,Q7,Document rejected,104
+16,Q7,Verification status,70
+16,Q7,ID expiry update,77
+16,Q7,Document upload help,40
+16,Q7,Limit increase,36
+17,Q7,Document rejected,96
+17,Q7,Verification status,70
+17,Q7,ID expiry update,64
+17,Q7,Document upload help,50
+17,Q7,Limit increase,28
+18,Q7,Document rejected,82
+18,Q7,Verification status,83
+18,Q7,ID expiry update,67
+18,Q7,Document upload help,45
+18,Q7,Limit increase,35
+19,Q7,Document rejected,39
+19,Q7,Verification status,20
+19,Q7,ID expiry update,22
+19,Q7,Document upload help,20
+19,Q7,Limit increase,14
+20,Q7,Document rejected,114
+20,Q7,Verification status,64
+20,Q7,ID expiry update,60
+20,Q7,Document upload help,38
+20,Q7,Limit increase,41
+21,Q7,Document rejected,131
+21,Q7,Verification status,98
+21,Q7,ID expiry update,76
+21,Q7,Document upload help,69
+21,Q7,Limit increase,52
+22,Q7,Document rejected,111
+22,Q7,Verification status,83
+22,Q7,ID expiry update,64
+22,Q7,Document upload help,60
+22,Q7,Limit increase,39
+23,Q7,Document rejected,102
+23,Q7,Verification status,85
+23,Q7,ID expiry update,47
+23,Q7,Document upload help,52
+23,Q7,Limit increase,32
+24,Q7,Document rejected,111
+24,Q7,Verification status,74
+24,Q7,ID expiry update,74
+24,Q7,Document upload help,61
+24,Q7,Limit increase,30
+25,Q7,Document rejected,120
+25,Q7,Verification status,87
+25,Q7,ID expiry update,60
+25,Q7,Document upload help,48
+25,Q7,Limit increase,37
+26,Q7,Document rejected,89
+26,Q7,Verification status,60
+26,Q7,ID expiry update,50
+26,Q7,Document upload help,32
+26,Q7,Limit increase,35
+27,Q7,Document rejected,104
+27,Q7,Verification status,85
+27,Q7,ID expiry update,66
+27,Q7,Document upload help,51
+27,Q7,Limit increase,38
+28,Q7,Document rejected,143
+28,Q7,Verification status,106
+28,Q7,ID expiry update,79
+28,Q7,Document upload help,68
+28,Q7,Limit increase,36
+29,Q7,Document rejected,143
+29,Q7,Verification status,108
+29,Q7,ID expiry update,73
+29,Q7,Document upload help,64
+29,Q7,Limit increase,52
+30,Q7,Document rejected,77
+30,Q7,Verification status,55
+30,Q7,ID expiry update,54
+30,Q7,Document upload help,29
+30,Q7,Limit increase,31
+31,Q7,Document rejected,101
+31,Q7,Verification status,102
+31,Q7,ID expiry update,55
+31,Q7,Document upload help,50
+31,Q7,Limit increase,45
+32,Q7,Document rejected,126
+32,Q7,Verification status,71
+32,Q7,ID expiry update,85
+32,Q7,Document upload help,71
+32,Q7,Limit increase,33
+33,Q7,Document rejected,80
+33,Q7,Verification status,46
+33,Q7,ID expiry update,54
+33,Q7,Document upload help,32
+33,Q7,Limit increase,26
+34,Q7,Document rejected,99
+34,Q7,Verification status,79
+34,Q7,ID expiry update,54
+34,Q7,Document upload help,39
+34,Q7,Limit increase,32
+35,Q7,Document rejected,138
+35,Q7,Verification status,101
+35,Q7,ID expiry update,65
+35,Q7,Document upload help,51
+35,Q7,Limit increase,48
+36,Q7,Document rejected,143
+36,Q7,Verification status,81
+36,Q7,ID expiry update,57
+36,Q7,Document upload help,62
+36,Q7,Limit increase,43
+37,Q7,Document rejected,108
+37,Q7,Verification status,81
+37,Q7,ID expiry update,44
+37,Q7,Document upload help,36
+37,Q7,Limit increase,36
+38,Q7,Document rejected,124
+38,Q7,Verification status,86
+38,Q7,ID expiry update,63
+38,Q7,Document upload help,47
+38,Q7,Limit increase,45
+39,Q7,Document rejected,116
+39,Q7,Verification status,100
+39,Q7,ID expiry update,74
+39,Q7,Document upload help,67
+39,Q7,Limit increase,31
+40,Q7,Document rejected,90
+40,Q7,Verification status,61
+40,Q7,ID expiry update,47
+40,Q7,Document upload help,32
+40,Q7,Limit increase,15
+41,Q7,Document rejected,82
+41,Q7,Verification status,82
+41,Q7,ID expiry update,45
+41,Q7,Document upload help,57
+41,Q7,Limit increase,33
+42,Q7,Document rejected,108
+42,Q7,Verification status,85
+42,Q7,ID expiry update,82
+42,Q7,Document upload help,54
+42,Q7,Limit increase,42
+43,Q7,Document rejected,122
+43,Q7,Verification status,108
+43,Q7,ID expiry update,79
+43,Q7,Document upload help,51
+43,Q7,Limit increase,47
+44,Q7,Document rejected,101
+44,Q7,Verification status,69
+44,Q7,ID expiry update,60
+44,Q7,Document upload help,58
+44,Q7,Limit increase,25
+45,Q7,Document rejected,98
+45,Q7,Verification status,82
+45,Q7,ID expiry update,55
+45,Q7,Document upload help,45
+45,Q7,Limit increase,44
+46,Q7,Document rejected,127
+46,Q7,Verification status,88
+46,Q7,ID expiry update,70
+46,Q7,Document upload help,45
+46,Q7,Limit increase,39
+47,Q7,Document rejected,67
+47,Q7,Verification status,50
+47,Q7,ID expiry update,49
+47,Q7,Document upload help,32
+47,Q7,Limit increase,16
+48,Q7,Document rejected,70
+48,Q7,Verification status,54
+48,Q7,ID expiry update,43
+48,Q7,Document upload help,34
+48,Q7,Limit increase,31
+49,Q7,Document rejected,115
+49,Q7,Verification status,86
+49,Q7,ID expiry update,75
+49,Q7,Document upload help,49
+49,Q7,Limit increase,50
+50,Q7,Document rejected,129
+50,Q7,Verification status,82
+50,Q7,ID expiry update,77
+50,Q7,Document upload help,60
+50,Q7,Limit increase,39
+51,Q7,Document rejected,85
+51,Q7,Verification status,70
+51,Q7,ID expiry update,56
+51,Q7,Document upload help,50
+51,Q7,Limit increase,33
+52,Q7,Document rejected,123
+52,Q7,Verification status,91
+52,Q7,ID expiry update,64
+52,Q7,Document upload help,58
+52,Q7,Limit increase,31
+53,Q7,Document rejected,91
+53,Q7,Verification status,76
+53,Q7,ID expiry update,76
+53,Q7,Document upload help,52
+53,Q7,Limit increase,34
+54,Q7,Document rejected,87
+54,Q7,Verification status,67
+54,Q7,ID expiry update,56
+54,Q7,Document upload help,47
+54,Q7,Limit increase,21
+55,Q7,Document rejected,105
+55,Q7,Verification status,64
+55,Q7,ID expiry update,49
+55,Q7,Document upload help,42
+55,Q7,Limit increase,31
+56,Q7,Document rejected,136
+56,Q7,Verification status,77
+56,Q7,ID expiry update,68
+56,Q7,Document upload help,69
+56,Q7,Limit increase,41
+57,Q7,Document rejected,143
+57,Q7,Verification status,117
+57,Q7,ID expiry update,75
+57,Q7,Document upload help,68
+57,Q7,Limit increase,53
+58,Q7,Document rejected,97
+58,Q7,Verification status,66
+58,Q7,ID expiry update,57
+58,Q7,Document upload help,68
+58,Q7,Limit increase,43
+59,Q7,Document rejected,100
+59,Q7,Verification status,80
+59,Q7,ID expiry update,58
+59,Q7,Document upload help,44
+59,Q7,Limit increase,47
+60,Q7,Document rejected,117
+60,Q7,Verification status,73
+60,Q7,ID expiry update,55
+60,Q7,Document upload help,49
+60,Q7,Limit increase,29
+61,Q7,Document rejected,73
+61,Q7,Verification status,57
+61,Q7,ID expiry update,49
+61,Q7,Document upload help,38
+61,Q7,Limit increase,32
+62,Q7,Document rejected,99
+62,Q7,Verification status,77
+62,Q7,ID expiry update,60
+62,Q7,Document upload help,54
+62,Q7,Limit increase,32
+63,Q7,Document rejected,130
+63,Q7,Verification status,105
+63,Q7,ID expiry update,60
+63,Q7,Document upload help,62
+63,Q7,Limit increase,44
+64,Q7,Document rejected,131
+64,Q7,Verification status,110
+64,Q7,ID expiry update,56
+64,Q7,Document upload help,50
+64,Q7,Limit increase,38
+65,Q7,Document rejected,74
+65,Q7,Verification status,74
+65,Q7,ID expiry update,54
+65,Q7,Document upload help,32
+65,Q7,Limit increase,36
+66,Q7,Document rejected,140
+66,Q7,Verification status,101
+66,Q7,ID expiry update,79
+66,Q7,Document upload help,67
+66,Q7,Limit increase,41
+67,Q7,Document rejected,89
+67,Q7,Verification status,85
+67,Q7,ID expiry update,60
+67,Q7,Document upload help,36
+67,Q7,Limit increase,34
+68,Q7,Document rejected,75
+68,Q7,Verification status,67
+68,Q7,ID expiry update,41
+68,Q7,Document upload help,37
+68,Q7,Limit increase,23
+69,Q7,Document rejected,88
+69,Q7,Verification status,50
+69,Q7,ID expiry update,40
+69,Q7,Document upload help,42
+69,Q7,Limit increase,27
+70,Q7,Document rejected,117
+70,Q7,Verification status,93
+70,Q7,ID expiry update,64
+70,Q7,Document upload help,68
+70,Q7,Limit increase,43
+71,Q7,Document rejected,135
+71,Q7,Verification status,73
+71,Q7,ID expiry update,76
+71,Q7,Document upload help,56
+71,Q7,Limit increase,33
+72,Q7,Document rejected,101
+72,Q7,Verification status,76
+72,Q7,ID expiry update,50
+72,Q7,Document upload help,44
+72,Q7,Limit increase,27
+73,Q7,Document rejected,118
+73,Q7,Verification status,81
+73,Q7,ID expiry update,55
+73,Q7,Document upload help,46
+73,Q7,Limit increase,33
+74,Q7,Document rejected,118
+74,Q7,Verification status,94
+74,Q7,ID expiry update,58
+74,Q7,Document upload help,55
+74,Q7,Limit increase,32
+75,Q7,Document rejected,86
+75,Q7,Verification status,74
+75,Q7,ID expiry update,45
+75,Q7,Document upload help,32
+75,Q7,Limit increase,26
+76,Q7,Document rejected,115
+76,Q7,Verification status,69
+76,Q7,ID expiry update,58
+76,Q7,Document upload help,52
+76,Q7,Limit increase,35
+77,Q7,Document rejected,93
+77,Q7,Verification status,69
+77,Q7,ID expiry update,54
+77,Q7,Document upload help,28
+77,Q7,Limit increase,27
+78,Q7,Document rejected,145
+78,Q7,Verification status,122
+78,Q7,ID expiry update,100
+78,Q7,Document upload help,70
+78,Q7,Limit increase,43
+79,Q7,Document rejected,106
+79,Q7,Verification status,69
+79,Q7,ID expiry update,59
+79,Q7,Document upload help,54
+79,Q7,Limit increase,31
+80,Q7,Document rejected,111
+80,Q7,Verification status,80
+80,Q7,ID expiry update,72
+80,Q7,Document upload help,51
+80,Q7,Limit increase,24
+81,Q7,Document rejected,114
+81,Q7,Verification status,92
+81,Q7,ID expiry update,47
+81,Q7,Document upload help,51
+81,Q7,Limit increase,29
+82,Q7,Document rejected,72
+82,Q7,Verification status,42
+82,Q7,ID expiry update,39
+82,Q7,Document upload help,28
+82,Q7,Limit increase,21
+83,Q7,Document rejected,82
+83,Q7,Verification status,61
+83,Q7,ID expiry update,49
+83,Q7,Document upload help,40
+83,Q7,Limit increase,29
+84,Q7,Document rejected,134
+84,Q7,Verification status,102
+84,Q7,ID expiry update,68
+84,Q7,Document upload help,55
+84,Q7,Limit increase,42
+85,Q7,Document rejected,118
+85,Q7,Verification status,94
+85,Q7,ID expiry update,61
+85,Q7,Document upload help,50
+85,Q7,Limit increase,41
+86,Q7,Document rejected,105
+86,Q7,Verification status,70
+86,Q7,ID expiry update,51
+86,Q7,Document upload help,47
+86,Q7,Limit increase,21
+87,Q7,Document rejected,111
+87,Q7,Verification status,81
+87,Q7,ID expiry update,77
+87,Q7,Document upload help,46
+87,Q7,Limit increase,32
+88,Q7,Document rejected,94
+88,Q7,Verification status,72
+88,Q7,ID expiry update,43
+88,Q7,Document upload help,42
+88,Q7,Limit increase,28
+89,Q7,Document rejected,74
+89,Q7,Verification status,56
+89,Q7,ID expiry update,39
+89,Q7,Document upload help,40
+89,Q7,Limit increase,34
+90,Q7,Document rejected,87
+90,Q7,Verification status,55
+90,Q7,ID expiry update,46
+90,Q7,Document upload help,48
+90,Q7,Limit increase,39
+91,Q7,Document rejected,111
+91,Q7,Verification status,79
+91,Q7,ID expiry update,69
+91,Q7,Document upload help,62
+91,Q7,Limit increase,42
+92,Q7,Document rejected,125
+92,Q7,Verification status,80
+92,Q7,ID expiry update,72
+92,Q7,Document upload help,62
+92,Q7,Limit increase,41
+93,Q7,Document rejected,98
+93,Q7,Verification status,68
+93,Q7,ID expiry update,60
+93,Q7,Document upload help,42
+93,Q7,Limit increase,25
+94,Q7,Document rejected,115
+94,Q7,Verification status,88
+94,Q7,ID expiry update,58
+94,Q7,Document upload help,56
+94,Q7,Limit increase,35
+95,Q7,Document rejected,125
+95,Q7,Verification status,77
+95,Q7,ID expiry update,64
+95,Q7,Document upload help,62
+95,Q7,Limit increase,39
+96,Q7,Document rejected,90
+96,Q7,Verification status,63
+96,Q7,ID expiry update,53
+96,Q7,Document upload help,37
+96,Q7,Limit increase,31
+97,Q7,Document rejected,88
+97,Q7,Verification status,60
+97,Q7,ID expiry update,43
+97,Q7,Document upload help,49
+97,Q7,Limit increase,37
+98,Q7,Document rejected,131
+98,Q7,Verification status,131
+98,Q7,ID expiry update,82
+98,Q7,Document upload help,58
+98,Q7,Limit increase,40
+99,Q7,Document rejected,117
+99,Q7,Verification status,94
+99,Q7,ID expiry update,61
+99,Q7,Document upload help,56
+99,Q7,Limit increase,32
+100,Q7,Document rejected,71
+100,Q7,Verification status,46
+100,Q7,ID expiry update,42
+100,Q7,Document upload help,26
+100,Q7,Limit increase,22
+101,Q7,Document rejected,95
+101,Q7,Verification status,71
+101,Q7,ID expiry update,40
+101,Q7,Document upload help,48
+101,Q7,Limit increase,29
+102,Q7,Document rejected,92
+102,Q7,Verification status,66
+102,Q7,ID expiry update,56
+102,Q7,Document upload help,45
+102,Q7,Limit increase,40
+103,Q7,Document rejected,78
+103,Q7,Verification status,68
+103,Q7,ID expiry update,41
+103,Q7,Document upload help,33
+103,Q7,Limit increase,25
+104,Q7,Document rejected,76
+104,Q7,Verification status,51
+104,Q7,ID expiry update,57
+104,Q7,Document upload help,32
+104,Q7,Limit increase,25
+105,Q7,Document rejected,113
+105,Q7,Verification status,73
+105,Q7,ID expiry update,74
+105,Q7,Document upload help,64
+105,Q7,Limit increase,36
+106,Q7,Document rejected,119
+106,Q7,Verification status,85
+106,Q7,ID expiry update,78
+106,Q7,Document upload help,57
+106,Q7,Limit increase,40
+107,Q7,Document rejected,108
+107,Q7,Verification status,74
+107,Q7,ID expiry update,74
+107,Q7,Document upload help,50
+107,Q7,Limit increase,30
+108,Q7,Document rejected,109
+108,Q7,Verification status,80
+108,Q7,ID expiry update,57
+108,Q7,Document upload help,37
+108,Q7,Limit increase,36
+109,Q7,Document rejected,118
+109,Q7,Verification status,82
+109,Q7,ID expiry update,51
+109,Q7,Document upload help,60
+109,Q7,Limit increase,44
+110,Q7,Document rejected,72
+110,Q7,Verification status,43
+110,Q7,ID expiry update,46
+110,Q7,Document upload help,28
+110,Q7,Limit increase,25
+111,Q7,Document rejected,102
+111,Q7,Verification status,74
+111,Q7,ID expiry update,69
+111,Q7,Document upload help,44
+111,Q7,Limit increase,29
+112,Q7,Document rejected,140
+112,Q7,Verification status,95
+112,Q7,ID expiry update,70
+112,Q7,Document upload help,63
+112,Q7,Limit increase,43
+113,Q7,Document rejected,142
+113,Q7,Verification status,89
+113,Q7,ID expiry update,57
+113,Q7,Document upload help,53
+113,Q7,Limit increase,39
+114,Q7,Document rejected,85
+114,Q7,Verification status,62
+114,Q7,ID expiry update,39
+114,Q7,Document upload help,39
+114,Q7,Limit increase,23
+115,Q7,Document rejected,118
+115,Q7,Verification status,91
+115,Q7,ID expiry update,77
+115,Q7,Document upload help,58
+115,Q7,Limit increase,31
+116,Q7,Document rejected,100
+116,Q7,Verification status,83
+116,Q7,ID expiry update,63
+116,Q7,Document upload help,57
+116,Q7,Limit increase,42
+117,Q7,Document rejected,79
+117,Q7,Verification status,56
+117,Q7,ID expiry update,59
+117,Q7,Document upload help,28
+117,Q7,Limit increase,29
+118,Q7,Document rejected,87
+118,Q7,Verification status,70
+118,Q7,ID expiry update,41
+118,Q7,Document upload help,46
+118,Q7,Limit increase,29
+119,Q7,Document rejected,133
+119,Q7,Verification status,96
+119,Q7,ID expiry update,67
+119,Q7,Document upload help,49
+119,Q7,Limit increase,41
+120,Q7,Document rejected,159
+120,Q7,Verification status,90
+120,Q7,ID expiry update,75
+120,Q7,Document upload help,66
+120,Q7,Limit increase,50
+121,Q7,Document rejected,93
+121,Q7,Verification status,76
+121,Q7,ID expiry update,69
+121,Q7,Document upload help,43
+121,Q7,Limit increase,28
+122,Q7,Document rejected,75
+122,Q7,Verification status,81
+122,Q7,ID expiry update,54
+122,Q7,Document upload help,45
+122,Q7,Limit increase,29
+123,Q7,Document rejected,94
+123,Q7,Verification status,75
+123,Q7,ID expiry update,43
+123,Q7,Document upload help,55
+123,Q7,Limit increase,26
+124,Q7,Document rejected,76
+124,Q7,Verification status,52
+124,Q7,ID expiry update,35
+124,Q7,Document upload help,21
+124,Q7,Limit increase,20
+125,Q7,Document rejected,66
+125,Q7,Verification status,62
+125,Q7,ID expiry update,34
+125,Q7,Document upload help,42
+125,Q7,Limit increase,33
+126,Q7,Document rejected,105
+126,Q7,Verification status,90
+126,Q7,ID expiry update,66
+126,Q7,Document upload help,50
+126,Q7,Limit increase,40
+127,Q7,Document rejected,121
+127,Q7,Verification status,83
+127,Q7,ID expiry update,67
+127,Q7,Document upload help,65
+127,Q7,Limit increase,39
+128,Q7,Document rejected,91
+128,Q7,Verification status,63
+128,Q7,ID expiry update,56
+128,Q7,Document upload help,42
+128,Q7,Limit increase,35
+129,Q7,Document rejected,97
+129,Q7,Verification status,70
+129,Q7,ID expiry update,79
+129,Q7,Document upload help,36
+129,Q7,Limit increase,33
+130,Q7,Document rejected,118
+130,Q7,Verification status,78
+130,Q7,ID expiry update,52
+130,Q7,Document upload help,67
+130,Q7,Limit increase,37
+131,Q7,Document rejected,78
+131,Q7,Verification status,51
+131,Q7,ID expiry update,31
+131,Q7,Document upload help,41
+131,Q7,Limit increase,28
+132,Q7,Document rejected,88
+132,Q7,Verification status,63
+132,Q7,ID expiry update,53
+132,Q7,Document upload help,47
+132,Q7,Limit increase,28
+133,Q7,Document rejected,139
+133,Q7,Verification status,77
+133,Q7,ID expiry update,71
+133,Q7,Document upload help,48
+133,Q7,Limit increase,46
+134,Q7,Document rejected,108
+134,Q7,Verification status,89
+134,Q7,ID expiry update,67
+134,Q7,Document upload help,70
+134,Q7,Limit increase,39
+135,Q7,Document rejected,115
+135,Q7,Verification status,67
+135,Q7,ID expiry update,52
+135,Q7,Document upload help,43
+135,Q7,Limit increase,31
+136,Q7,Document rejected,90
+136,Q7,Verification status,67
+136,Q7,ID expiry update,52
+136,Q7,Document upload help,46
+136,Q7,Limit increase,33
+137,Q7,Document rejected,142
+137,Q7,Verification status,88
+137,Q7,ID expiry update,59
+137,Q7,Document upload help,48
+137,Q7,Limit increase,36
+138,Q7,Document rejected,87
+138,Q7,Verification status,61
+138,Q7,ID expiry update,46
+138,Q7,Document upload help,34
+138,Q7,Limit increase,21
+139,Q7,Document rejected,82
+139,Q7,Verification status,68
+139,Q7,ID expiry update,42
+139,Q7,Document upload help,33
+139,Q7,Limit increase,25
+140,Q7,Document rejected,115
+140,Q7,Verification status,102
+140,Q7,ID expiry update,56
+140,Q7,Document upload help,59
+140,Q7,Limit increase,48
+141,Q7,Document rejected,120
+141,Q7,Verification status,100
+141,Q7,ID expiry update,65
+141,Q7,Document upload help,59
+141,Q7,Limit increase,36
+142,Q7,Document rejected,78
+142,Q7,Verification status,70
+142,Q7,ID expiry update,59
+142,Q7,Document upload help,50
+142,Q7,Limit increase,36
+143,Q7,Document rejected,114
+143,Q7,Verification status,73
+143,Q7,ID expiry update,60
+143,Q7,Document upload help,54
+143,Q7,Limit increase,46
+144,Q7,Document rejected,115
+144,Q7,Verification status,92
+144,Q7,ID expiry update,66
+144,Q7,Document upload help,57
+144,Q7,Limit increase,46
+145,Q7,Document rejected,91
+145,Q7,Verification status,55
+145,Q7,ID expiry update,53
+145,Q7,Document upload help,40
+145,Q7,Limit increase,34
+146,Q7,Document rejected,83
+146,Q7,Verification status,62
+146,Q7,ID expiry update,39
+146,Q7,Document upload help,46
+146,Q7,Limit increase,24
+147,Q7,Document rejected,145
+147,Q7,Verification status,97
+147,Q7,ID expiry update,72
+147,Q7,Document upload help,69
+147,Q7,Limit increase,47
+148,Q7,Document rejected,124
+148,Q7,Verification status,99
+148,Q7,ID expiry update,52
+148,Q7,Document upload help,60
+148,Q7,Limit increase,34
+149,Q7,Document rejected,76
+149,Q7,Verification status,77
+149,Q7,ID expiry update,48
+149,Q7,Document upload help,53
+149,Q7,Limit increase,33
+150,Q7,Document rejected,99
+150,Q7,Verification status,78
+150,Q7,ID expiry update,55
+150,Q7,Document upload help,46
+150,Q7,Limit increase,35
+151,Q7,Document rejected,104
+151,Q7,Verification status,94
+151,Q7,ID expiry update,66
+151,Q7,Document upload help,67
+151,Q7,Limit increase,33
+152,Q7,Document rejected,82
+152,Q7,Verification status,53
+152,Q7,ID expiry update,46
+152,Q7,Document upload help,41
+152,Q7,Limit increase,23
+153,Q7,Document rejected,77
+153,Q7,Verification status,72
+153,Q7,ID expiry update,40
+153,Q7,Document upload help,32
+153,Q7,Limit increase,33
+154,Q7,Document rejected,109
+154,Q7,Verification status,96
+154,Q7,ID expiry update,166
+154,Q7,Document upload help,41
+154,Q7,Limit increase,57
+155,Q7,Document rejected,163
+155,Q7,Verification status,77
+155,Q7,ID expiry update,180
+155,Q7,Document upload help,48
+155,Q7,Limit increase,49
+156,Q7,Document rejected,109
+156,Q7,Verification status,64
+156,Q7,ID expiry update,135
+156,Q7,Document upload help,33
+156,Q7,Limit increase,31
+157,Q7,Document rejected,85
+157,Q7,Verification status,94
+157,Q7,ID expiry update,159
+157,Q7,Document upload help,35
+157,Q7,Limit increase,37
+158,Q7,Document rejected,120
+158,Q7,Verification status,91
+158,Q7,ID expiry update,169
+158,Q7,Document upload help,57
+158,Q7,Limit increase,44
+159,Q7,Document rejected,90
+159,Q7,Verification status,64
+159,Q7,ID expiry update,106
+159,Q7,Document upload help,36
+159,Q7,Limit increase,15
+160,Q7,Document rejected,90
+160,Q7,Verification status,56
+160,Q7,ID expiry update,130
+160,Q7,Document upload help,38
+160,Q7,Limit increase,31
+161,Q7,Document rejected,99
+161,Q7,Verification status,65
+161,Q7,ID expiry update,140
+161,Q7,Document upload help,45
+161,Q7,Limit increase,30
+162,Q7,Document rejected,106
+162,Q7,Verification status,77
+162,Q7,ID expiry update,160
+162,Q7,Document upload help,52
+162,Q7,Limit increase,35
+163,Q7,Document rejected,78
+163,Q7,Verification status,50
+163,Q7,ID expiry update,92
+163,Q7,Document upload help,25
+163,Q7,Limit increase,21
+164,Q7,Document rejected,99
+164,Q7,Verification status,60
+164,Q7,ID expiry update,169
+164,Q7,Document upload help,56
+164,Q7,Limit increase,33
+165,Q7,Document rejected,113
+165,Q7,Verification status,90
+165,Q7,ID expiry update,158
+165,Q7,Document upload help,47
+165,Q7,Limit increase,30
+166,Q7,Document rejected,84
+166,Q7,Verification status,56
+166,Q7,ID expiry update,125
+166,Q7,Document upload help,27
+166,Q7,Limit increase,28
+167,Q7,Document rejected,53
+167,Q7,Verification status,51
+167,Q7,ID expiry update,106
+167,Q7,Document upload help,32
+167,Q7,Limit increase,17
+168,Q7,Document rejected,118
+168,Q7,Verification status,89
+168,Q7,ID expiry update,164
+168,Q7,Document upload help,39
+168,Q7,Limit increase,37
+169,Q7,Document rejected,90
+169,Q7,Verification status,84
+169,Q7,ID expiry update,146
+169,Q7,Document upload help,59
+169,Q7,Limit increase,40
+170,Q7,Document rejected,97
+170,Q7,Verification status,64
+170,Q7,ID expiry update,116
+170,Q7,Document upload help,34
+170,Q7,Limit increase,21
+171,Q7,Document rejected,96
+171,Q7,Verification status,54
+171,Q7,ID expiry update,94
+171,Q7,Document upload help,42
+171,Q7,Limit increase,33
+172,Q7,Document rejected,119
+172,Q7,Verification status,83
+172,Q7,ID expiry update,139
+172,Q7,Document upload help,52
+172,Q7,Limit increase,35
+173,Q7,Document rejected,94
+173,Q7,Verification status,63
+173,Q7,ID expiry update,55
+173,Q7,Document upload help,45
+173,Q7,Limit increase,33
+174,Q7,Document rejected,65
+174,Q7,Verification status,32
+174,Q7,ID expiry update,32
+174,Q7,Document upload help,33
+174,Q7,Limit increase,31
+175,Q7,Document rejected,137
+175,Q7,Verification status,108
+175,Q7,ID expiry update,79
+175,Q7,Document upload help,55
+175,Q7,Limit increase,57
+176,Q7,Document rejected,162
+176,Q7,Verification status,121
+176,Q7,ID expiry update,86
+176,Q7,Document upload help,69
+176,Q7,Limit increase,54
+177,Q7,Document rejected,92
+177,Q7,Verification status,77
+177,Q7,ID expiry update,38
+177,Q7,Document upload help,48
+177,Q7,Limit increase,34
+178,Q7,Document rejected,100
+178,Q7,Verification status,91
+178,Q7,ID expiry update,65
+178,Q7,Document upload help,52
+178,Q7,Limit increase,37
+179,Q7,Document rejected,139
+179,Q7,Verification status,121
+179,Q7,ID expiry update,82
+179,Q7,Document upload help,80
+179,Q7,Limit increase,49
+180,Q7,Document rejected,76
+180,Q7,Verification status,67
+180,Q7,ID expiry update,44
+180,Q7,Document upload help,39
+180,Q7,Limit increase,18
+181,Q7,Document rejected,96
+181,Q7,Verification status,83
+181,Q7,ID expiry update,39
+181,Q7,Document upload help,55
+181,Q7,Limit increase,40
+182,Q7,Document rejected,144
+182,Q7,Verification status,120
+182,Q7,ID expiry update,93
+182,Q7,Document upload help,76
+182,Q7,Limit increase,53
+183,Q7,Document rejected,119
+183,Q7,Verification status,109
+183,Q7,ID expiry update,65
+183,Q7,Document upload help,57
+183,Q7,Limit increase,61
+184,Q7,Document rejected,108
+184,Q7,Verification status,74
+184,Q7,ID expiry update,62
+184,Q7,Document upload help,47
+184,Q7,Limit increase,43
+185,Q7,Document rejected,132
+185,Q7,Verification status,98
+185,Q7,ID expiry update,82
+185,Q7,Document upload help,53
+185,Q7,Limit increase,43
+186,Q7,Document rejected,109
+186,Q7,Verification status,98
+186,Q7,ID expiry update,77
+186,Q7,Document upload help,74
+186,Q7,Limit increase,45
+187,Q7,Document rejected,86
+187,Q7,Verification status,65
+187,Q7,ID expiry update,69
+187,Q7,Document upload help,49
+187,Q7,Limit increase,45
+188,Q7,Document rejected,112
+188,Q7,Verification status,86
+188,Q7,ID expiry update,65
+188,Q7,Document upload help,58
+188,Q7,Limit increase,37
+189,Q7,Document rejected,136
+189,Q7,Verification status,104
+189,Q7,ID expiry update,82
+189,Q7,Document upload help,60
+189,Q7,Limit increase,44
+190,Q7,Document rejected,119
+190,Q7,Verification status,96
+190,Q7,ID expiry update,67
+190,Q7,Document upload help,61
+190,Q7,Limit increase,50
+191,Q7,Document rejected,81
+191,Q7,Verification status,72
+191,Q7,ID expiry update,64
+191,Q7,Document upload help,37
+191,Q7,Limit increase,33
+192,Q7,Document rejected,105
+192,Q7,Verification status,83
+192,Q7,ID expiry update,57
+192,Q7,Document upload help,45
+192,Q7,Limit increase,27
+193,Q7,Document rejected,91
+193,Q7,Verification status,51
+193,Q7,ID expiry update,49
+193,Q7,Document upload help,48
+193,Q7,Limit increase,37
+194,Q7,Document rejected,82
+194,Q7,Verification status,51
+194,Q7,ID expiry update,59
+194,Q7,Document upload help,37
+194,Q7,Limit increase,37
+195,Q7,Document rejected,97
+195,Q7,Verification status,65
+195,Q7,ID expiry update,50
+195,Q7,Document upload help,42
+195,Q7,Limit increase,30
+196,Q7,Document rejected,149
+196,Q7,Verification status,96
+196,Q7,ID expiry update,87
+196,Q7,Document upload help,61
+196,Q7,Limit increase,57
+197,Q7,Document rejected,136
+197,Q7,Verification status,106
+197,Q7,ID expiry update,93
+197,Q7,Document upload help,70
+197,Q7,Limit increase,50
+198,Q7,Document rejected,101
+198,Q7,Verification status,61
+198,Q7,ID expiry update,56
+198,Q7,Document upload help,42
+198,Q7,Limit increase,20
+199,Q7,Document rejected,128
+199,Q7,Verification status,82
+199,Q7,ID expiry update,55
+199,Q7,Document upload help,52
+199,Q7,Limit increase,43
+200,Q7,Document rejected,95
+200,Q7,Verification status,73
+200,Q7,ID expiry update,60
+200,Q7,Document upload help,47
+200,Q7,Limit increase,44
+201,Q7,Document rejected,89
+201,Q7,Verification status,66
+201,Q7,ID expiry update,45
+201,Q7,Document upload help,30
+201,Q7,Limit increase,33
+202,Q7,Document rejected,64
+202,Q7,Verification status,62
+202,Q7,ID expiry update,53
+202,Q7,Document upload help,34
+202,Q7,Limit increase,32
+203,Q7,Document rejected,146
+203,Q7,Verification status,106
+203,Q7,ID expiry update,76
+203,Q7,Document upload help,65
+203,Q7,Limit increase,51
+204,Q7,Document rejected,112
+204,Q7,Verification status,90
+204,Q7,ID expiry update,74
+204,Q7,Document upload help,48
+204,Q7,Limit increase,35
+205,Q7,Document rejected,103
+205,Q7,Verification status,89
+205,Q7,ID expiry update,49
+205,Q7,Document upload help,43
+205,Q7,Limit increase,38

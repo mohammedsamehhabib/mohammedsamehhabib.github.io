@@ -628,6 +628,7 @@ body::before{opacity:.07}
         <li><a href="#c-sla" style="--c:var(--amber)"><i></i><span data-i18n="q3">SLA exclusions dashboard</span></a></li>
         <li><a href="#c-portal" style="--c:var(--amber)"><i></i><span data-i18n="q6">Agent portal for a BPO account</span></a></li>
         <li><a href="#c-review" style="--c:var(--amber)"><i></i><span data-i18n="q10">Ops review with an AI analyst team</span></a></li>
+        <li><a href="#c-perf" style="--c:var(--amber)"><i></i><span data-i18n="q11">One dashboard, five audiences</span></a></li>
         <li><a href="#c-control" style="--c:var(--amber)"><i></i><span data-i18n="q7">Multi-account control room</span></a></li>
         <li><a href="#c-gap" style="--c:var(--amber)"><i></i><span data-i18n="q8">Evening staffing gap</span></a></li>
         <li><a href="#c-paper" style="--c:var(--amber)"><i></i><span data-i18n="q9">A morning paper run by an AI newsroom</span></a></li>
@@ -791,6 +792,35 @@ body::before{opacity:.07}
               <div style="text-align:end"><div class="big" style="color:var(--amber)">17</div><div class="lbl" data-i18n="c10.t2">AI analyst roles, each with a brief</div></div>
             </div>
             <div class="chips"><span class="chip" data-i18n="c10.k1">AHT in seconds</span><span class="chip" data-i18n="c10.k2">Actual vs adjusted</span><span class="chip" data-i18n="c10.k3">Rule-based flags</span><span class="chip" data-i18n="c10.k4">Figures checked twice</span></div>
+          </div>
+        </article>
+
+        <!-- Performance dashboard -->
+        <article class="case" id="c-perf">
+          <div class="rv">
+            <span class="tag" data-i18n="tag.built">Built by me</span>
+            <p class="meta"><span data-i18n="c11.m1">Omnichannel fintech, invented client</span><span>JavaScript</span><span>GitHub Pages</span></p>
+            <h3 data-i18n="c11.h">One performance dashboard that the client, management, team leaders and agents can all use</h3>
+            <dl>
+              <div><dt data-i18n="lbl.ch">Challenge</dt><dd data-i18n="c11.ch">A contact center usually keeps a separate report for each audience, and the numbers drift apart. Blended averages add a second problem: a healthy total can hide a queue that is missing its contract target.</dd></div>
+              <div><dt data-i18n="lbl.ap">Approach</dt><dd data-i18n="c11.ap">Designed one page with five views on the same data: client, leadership, operations, team leaders and agent. Every view opens with the answer in a sentence, then lets you drill from queue to team to agent. Off-target results sit next to their root cause, action, owner and due date. Agents are judged on at least 28 days, so one odd week doesn't flag anyone. Weekly, monthly and quarterly review decks export to PowerPoint with editable charts. Built with Claude as my coding partner, with AI reviewers challenging its security, design and logic.</dd></div>
+              <div><dt data-i18n="lbl.rs">Result</dt><dd data-i18n="c11.rs">A working demo on synthetic data: seven queues across voice, chat and email, 12 teams and 210 agent records over almost seven months. In the week of 14 December the combined service level is 85.2%, above its 83.5% target, but two of the seven queues missed theirs. So the client view opens with "5 of 7 queues met their service level target" and names both. Over the full period, the combined figure was on target in 17 of 29 weeks, and in 16 of those at least one queue had missed. Actions and coaching notes you add in the demo stay in your own browser.</dd></div>
+            </dl>
+            <div class="cta"><a class="btn primary" href="performance-dashboard/"><span data-i18n="c7.demo">Open the dashboard</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+          </div>
+          <div class="viz rv">
+            <div class="viz-cap"><span data-i18n="c11.v">What the average hid, week of 14 December</span><em data-i18n="syn">Synthetic data</em></div>
+            <div class="flow">
+              <div class="step"><b>1</b><span data-i18n="c11.f1">All queues together: 85.2% against 83.5%, on target</span></div>
+              <div class="step"><b>2</b><span data-i18n="c11.f2">Accounts &amp; App Access: 74.5% against 80%, missed</span></div>
+              <div class="step"><b>3</b><span data-i18n="c11.f3">Fraud &amp; Disputes: 82.3% against 85%, missed</span></div>
+              <div class="route"><span data-i18n="c11.r1">Client</span><span data-i18n="c11.r2">Leadership</span><span data-i18n="c11.r3">Operations</span><span data-i18n="c11.r4">Team leaders</span><span data-i18n="c11.r5">Agent</span></div>
+            </div>
+            <div class="sla-total">
+              <div><div class="big">5</div><div class="lbl" data-i18n="c11.t1">views on one set of numbers</div></div>
+              <div style="text-align:end"><div class="big" style="color:var(--amber)">3</div><div class="lbl" data-i18n="c11.t2">review decks, exported to PowerPoint</div></div>
+            </div>
+            <div class="chips"><span class="chip" data-i18n="c11.k1">Service level by contract</span><span class="chip" data-i18n="c11.k2">Root cause and actions</span><span class="chip" data-i18n="c11.k3">Coaching log</span><span class="chip" data-i18n="c11.k4">Margin and penalties</span></div>
           </div>
         </article>
 
@@ -1112,6 +1142,27 @@ var AR={
 "c6.t0":"أرقامه وترتيبه ونقاط الجودة التي رسب فيها، إضافة إلى التزام الفريق وجودته. دون تصدير.",
 "c6.t1":"كل لوحات الفريق كاملة. دون صفحة الإدارة.",
 "c6.t2":"كل شيء، إضافة إلى الموافقة على المستخدمين والأدوار وسجل دخول مباشر ومعاينة ما يراه أي موظف.",
+"q11":"لوحة واحدة لخمس فئات",
+"c11.m1":"تقنية مالية متعددة القنوات، عميل افتراضي",
+"c11.h":"لوحة أداء واحدة يستخدمها العميل والإدارة وقادة الفرق والموظفون",
+"c11.ch":"عادةً ما يحتفظ مركز الاتصال بتقرير منفصل لكل جهة، فتتباعد الأرقام بينها. وتضيف المتوسطات المجمعة مشكلة ثانية: قد يخفي إجمالي جيد قائمة انتظار لا تحقق هدفها التعاقدي.",
+"c11.ap":"صممت صفحة واحدة بخمس شاشات على البيانات نفسها: العميل والإدارة والعمليات وقادة الفرق والموظف. تبدأ كل شاشة بالإجابة في جملة، ثم تتيح الانتقال من القائمة إلى الفريق ثم الموظف. وتظهر النتائج خارج الهدف بجانب سببها الجذري والإجراء والمسؤول وتاريخ الاستحقاق. ويُقيَّم الموظف على 28 يومًا على الأقل، فلا يكفي أسبوع واحد غير معتاد لتمييزه. وتُصدَّر عروض المراجعة الأسبوعية والشهرية والربع سنوية إلى PowerPoint برسوم قابلة للتعديل. بنيتها مع Claude شريكًا في البرمجة، مع مراجعين بالذكاء الاصطناعي راجعوا أمانها وتصميمها ومنطقها.",
+"c11.rs":"نسخة تعمل على بيانات تجريبية: سبع قوائم انتظار عبر الهاتف والمحادثات والبريد الإلكتروني، و12 فريقًا، وسجلات 210 موظفين على مدى سبعة أشهر تقريبًا. في أسبوع 14 ديسمبر بلغ مستوى الخدمة المجمع 85.2%، أعلى من هدفه البالغ 83.5%، لكن قائمتين من السبع لم تحققا هدفيهما. لذلك تبدأ شاشة العميل بأن 5 من 7 قوائم حققت هدفها، وتذكر القائمتين بالاسم. وعلى مدى الفترة كلها كان الرقم المجمع ضمن الهدف في 17 أسبوعًا من 29، وفي 16 منها لم تحقق قائمة واحدة على الأقل هدفها. وتبقى الإجراءات وملاحظات التدريب التي تضيفها في النسخة التجريبية داخل متصفحك فقط.",
+"c11.v":"ما أخفاه المتوسط، أسبوع 14 ديسمبر",
+"c11.f1":"كل القوائم معًا: 85.2% مقابل 83.5%، ضمن الهدف",
+"c11.f2":"الحسابات والدخول إلى التطبيق: 74.5% مقابل 80%، لم تحقق الهدف",
+"c11.f3":"الاحتيال والنزاعات: 82.3% مقابل 85%، لم تحقق الهدف",
+"c11.r1":"العميل",
+"c11.r2":"الإدارة",
+"c11.r3":"العمليات",
+"c11.r4":"قادة الفرق",
+"c11.r5":"الموظف",
+"c11.t1":"شاشات على مجموعة أرقام واحدة",
+"c11.t2":"عروض مراجعة تُصدَّر إلى PowerPoint",
+"c11.k1":"مستوى الخدمة حسب العقد",
+"c11.k2":"السبب الجذري والإجراءات",
+"c11.k3":"سجل التدريب",
+"c11.k4":"الهامش والغرامات",
 "q7":"غرفة تحكم لعدة حسابات",
 "c7.m1":"تعهيد متعدد الحسابات",
 "c7.h":"غرفة تحكم تخبر مدير العمليات بما يحتاج إلى قرار اليوم",

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact center performance</title>
+<meta name="description" content="Contact center performance dashboard on synthetic data: one set of numbers with views for the client, leadership, operations, team leaders and agents, plus weekly, monthly and quarterly review decks.">
+<style>
+:root{color-scheme:light;--bg:#fff;--up:#eef6fe;--line:#d5dde6;--ink:#1c1f23;--soft:#55606c;--dusk:#8fa3b8;--rose:#c4221f;--amber:#8f5600;--good:#1b7a36;--blue:#1470cc;--orange:#f27a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Arial,Helvetica,sans-serif;text-wrap:balance}
+h1{font-weight:700;letter-spacing:-.02em;font-size:clamp(27px,3.6vw,40px);line-height:1.08;margin:0 0 10px;max-width:26em}
+h2{font-weight:700;font-size:21px;line-height:1.2;margin:0 0 4px}
+h3{font-weight:600;font-size:16px;margin:0}
+p{margin:0}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.note{color:var(--soft);font-size:14px;max-width:75ch}
+header{border-bottom:3px solid var(--orange)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-block:12px}
+header b{font:700 24px Arial,Helvetica,sans-serif;letter-spacing:-.02em;color:var(--blue)}
+header .note{margin-inline-end:auto}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav a{flex:none;color:var(--blue);background:var(--up);font-weight:700;text-decoration:none;padding:11px 16px;border-radius:8px}
+nav a[aria-current]{color:#fff;background:var(--blue)}
+button,select,input,textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--dusk);border-radius:8px;min-height:44px;padding:8px 12px}
+select,input,textarea{width:100%}
+button{cursor:pointer}
+button:hover,select:hover{border-color:var(--blue)}
+button.main{background:var(--blue);color:#fff;border-color:var(--blue);font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+button.link{border:0;background:none;padding:0;min-height:0;text-align:start;color:var(--blue);text-decoration:underline;text-decoration-color:var(--dusk);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+#filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;padding-block:14px;align-items:end}
+#filters label,dialog label{display:grid;gap:4px;font-size:13px;color:var(--soft)}
+#filters .step{display:grid;grid-template-columns:1fr 44px 44px;gap:4px;grid-column:span 2}
+#filters .step button{padding:0}
+#crumbs{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;color:var(--soft)}
+#lead{padding-block:22px 6px}
+section{padding-block:26px;border-top:1px solid var(--line)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:22px 26px;padding-block:22px}
+.eight{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.tile{display:grid;gap:3px;align-content:start}
+.tile h3{font:400 15px Arial,Helvetica,sans-serif;color:var(--soft)}
+.tile .big{font-weight:700;font-size:34px;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile small{font-size:13px;color:var(--soft)}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+.good{color:var(--good)}.amber,.spare{color:var(--amber)}.red{color:var(--rose)}.none{color:var(--soft)}.st.few{color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:30px 44px}
+.chart{position:relative;margin-top:12px}
+.chart svg{display:block;width:100%;overflow:visible;touch-action:pan-y}
+svg text{fill:var(--soft);font:13px Arial,Helvetica,sans-serif}
+svg text.end{fill:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-inline-end:7px;vertical-align:middle}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#1c1f23;color:#fff;border-radius:8px;padding:8px 11px;font-size:13px;line-height:1.45;max-width:260px;white-space:pre-line;box-shadow:0 4px 16px #0003}
+details{margin-top:10px;font-size:14px;color:var(--soft)}
+summary{cursor:pointer;padding-block:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{font-weight:500;color:var(--soft);text-align:end;vertical-align:bottom}
+td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:end}
+.t td,.t th,td:first-child,th:first-child{text-align:start}
+.t td{vertical-align:top}
+th button{border:0;background:none;padding:0;min-height:32px;color:inherit;font-weight:500}
+th[aria-sort] button{color:var(--ink);text-decoration:underline}
+tr.flag td:first-child{box-shadow:inset 3px 0 var(--rose);padding-inline-start:12px}
+.bars{display:grid;gap:10px;margin-top:14px}
+.bars div{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:12px;align-items:center;font-size:14px}
+.bars i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--blue)}
+.bars em{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
+.heat{display:grid;gap:2px;margin-top:14px;min-width:560px;font-size:13px}
+.heat span{height:30px;display:grid;place-items:center;border-radius:3px;font-variant-numeric:tabular-nums}
+.heat .l{color:var(--soft);justify-content:start}
+.pulse{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 26px;background:var(--up);margin-top:16px;padding:16px 18px;border-radius:12px}
+.pulse b{display:block;font:700 22px Arial,Helvetica,sans-serif}
+.pulse span:not(.st){font-size:13px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--dusk);border-radius:14px;width:min(560px,calc(100vw - 24px));padding:22px}
+dialog::backdrop{background:#0006}
+dialog form{display:grid;gap:12px;margin-top:12px}
+dialog .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+textarea{min-height:76px;resize:vertical}
+#msg{position:fixed;inset:auto 16px 16px;margin:auto;width:fit-content;max-width:calc(100vw - 32px);background:#1c1f23;color:#fff;padding:11px 16px;border-radius:10px;z-index:10}
+footer{border-top:1px solid var(--line);padding-block:22px 50px;margin-top:20px}
+[hidden]{display:none!important}
+td:not(:first-child)>span:not(.note){white-space:nowrap}
+.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+.phone{display:none}
+@media(max-width:600px){.tiles,.eight{grid-template-columns:1fr 1fr;gap:20px 16px}.tile .big{font-size:29px}nav a{padding:11px 10px;font-size:14px}.phone{display:block}
+ #filters{grid-template-columns:1fr 1fr}header b{font-size:21px}.scroll td:first-child,.scroll th:first-child{max-width:38vw}}
+@media(max-width:800px){
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .stack td{display:flow-root;border:0;padding:3px 0 3px 8.5em;text-align:start}
+ .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--soft)}
+ .stack td:first-child{padding-inline-start:0;font-weight:600}.stack td:first-child::before{content:none}
+ .stack tr.flag td:first-child{padding-inline-start:12px}
+}
+@media print{#filters,nav,.noprint{display:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <b>Contact center performance</b><span class="note">Synthetic data, invented client</span>
+ <nav aria-label="Views" id="nav"></nav>
+</div></header>
+<div class="wrap">
+ <div id="filters" role="group" aria-label="Filters"></div>
+ <div id="crumbs" aria-label="Drill-down path"></div>
+ <main id="main"><div id="lead"><h1>Loading the numbers</h1><p class="note" id="prog">Starting</p></div></main>
+ <footer><p class="note">All data is invented: the client, the agents and the results. It covers 1 June to 23 December 2026. Targets, bill rates and costs are assumptions. Tabs are views, not permissions: anyone who can open this page can see all of them.</p></footer>
+</div>
+<dialog id="dlg" aria-labelledby="dlgT"></dialog>
+<div id="tip" hidden></div><div id="msg" role="status" hidden></div>
+<script src="metrics.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

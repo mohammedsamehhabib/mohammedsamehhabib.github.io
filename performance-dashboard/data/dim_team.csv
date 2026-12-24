@@ -1,0 +1,13 @@
+team_id,team_name,team_leader,queue_id,site
+T01,Cards & Payments A,Khaled Shaheen,Q1,Cairo
+T02,Cards & Payments B,Anita Shaheen,Q1,Cairo
+T03,Cards & Payments C,Mark Aziz,Q1,Cairo
+T04,Accounts & App Access A,Amr Reyes,Q2,Dubai
+T05,Accounts & App Access B,Dina Khalil,Q2,Dubai
+T06,Fraud & Disputes A,Bilal Hamdan,Q3,Dubai
+T07,Fraud & Disputes B,Arjun Farouk,Q3,Dubai
+T08,General Chat A,Amr Khan,Q4,Cairo
+T09,General Chat B,Karim Khan,Q4,Cairo
+T10,Payments Chat A,Adel Ramadan,Q5,Dubai
+T11,General Email A,Farah Santos,Q6,Cairo
+T12,KYC & Documents A,Karim Nair,Q7,Dubai

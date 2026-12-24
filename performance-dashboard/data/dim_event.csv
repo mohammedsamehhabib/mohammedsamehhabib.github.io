@@ -1,0 +1,7 @@
+event_id,start_date,end_date,event_name,queue_ids,impact
+E1,2026-08-18,2026-08-21,App release login outage,"Q2,Q4",Volume spike: customers locked out after the app update
+E2,2026-09-14,2026-10-11,Cards attrition wave,Q1,Capacity loss: resignations before backfills were ramped
+E3,2026-10-05,2026-10-12,Phishing campaign,Q3,Volume and AHT up: customers reporting suspicious messages
+E4,2026-10-19,2026-12-23,Chat knowledge assistant launch,"Q4,Q5",AHT down about 8 percent on chat
+E5,2026-11-02,2026-11-20,KYC re-verification drive,Q7,Email volume up: regulator-driven document refresh
+E6,2026-11-23,2026-11-30,White Friday sales week,"Q1,Q5",Volume spike: declined cards and payment queries

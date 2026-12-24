@@ -1,0 +1,495 @@
+coaching_id,date,agent_id,team_id,coach,metric,target,value_before,value_after,finding,agreed_action,due_date,status,d
+C0001,2026-06-15,A100,T07,Arjun Farouk,QA score,90.0,79.2,85.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-06-29,Completed,14
+C0002,2026-06-15,A030,T02,Anita Shaheen,AHT,330.0,382.679,372.979,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-29,Overdue,14
+C0003,2026-06-15,A096,T07,Arjun Farouk,QA score,90.0,82.6,89.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-06-29,Completed,14
+C0004,2026-06-15,A074,T05,Dina Khalil,Adherence,0.92,0.86,0.878,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-06-29,Completed,14
+C0005,2026-06-17,A014,T01,Khaled Shaheen,QA score,90.0,82.85,87.35,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-01,Completed,16
+C0006,2026-06-17,A003,T01,Khaled Shaheen,QA score,90.0,82.95,89.9,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-01,Completed,16
+C0007,2026-06-15,A112,T08,Amr Khan,Adherence,0.92,0.864,0.892,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-06-29,Completed,14
+C0008,2026-06-17,A072,T05,Dina Khalil,AHT,380.0,421.981,420.457,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0009,2026-06-16,A040,T03,Mark Aziz,Adherence,0.92,0.865,0.883,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-06-30,Completed,15
+C0010,2026-06-16,A103,T07,Arjun Farouk,CSAT,0.85,0.676,0.788,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-06-30,Completed,15
+C0011,2026-06-17,A085,T06,Bilal Hamdan,AHT,480.0,531.615,537.93,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0012,2026-06-16,A138,T10,Adel Ramadan,AHT,720.0,785.622,778.907,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-30,Completed,15
+C0013,2026-06-17,A118,T08,Amr Khan,AHT,660.0,718.448,706.024,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0014,2026-06-17,A179,T12,Karim Nair,AHT,540.0,587.755,579.258,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0015,2026-06-17,A178,T12,Karim Nair,CSAT,0.85,0.704,0.788,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-07-01,Overdue,16
+C0016,2026-06-17,A171,T12,Karim Nair,AHT,540.0,587.01,587.31,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0017,2026-06-16,A068,T05,Dina Khalil,AHT,380.0,413.034,412.162,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-30,Completed,15
+C0018,2026-06-15,A043,T03,Mark Aziz,AHT,330.0,358.648,352.036,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-29,Completed,14
+C0019,2026-06-15,A151,T11,Farah Santos,AHT,420.0,455.438,471.645,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-29,Completed,14
+C0020,2026-06-16,A004,T01,Khaled Shaheen,AHT,330.0,357.692,353.831,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-30,Overdue,15
+C0021,2026-06-15,A122,T09,Karim Khan,QA score,90.0,85.3,90.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-06-29,Completed,14
+C0022,2026-06-15,A029,T02,Anita Shaheen,AHT,330.0,354.393,352.593,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-29,Completed,14
+C0023,2026-06-17,A127,T09,Karim Khan,AHT,660.0,706.352,694.193,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Overdue,16
+C0024,2026-06-17,A132,T09,Karim Khan,AHT,660.0,705.576,713.233,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0025,2026-06-15,A088,T06,Bilal Hamdan,CSAT,0.85,0.737,0.909,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-06-29,Completed,14
+C0026,2026-06-16,A022,T02,Anita Shaheen,AHT,330.0,350.584,346.579,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-30,Completed,15
+C0027,2026-06-17,A033,T03,Mark Aziz,Adherence,0.92,0.89,0.923,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-01,Completed,16
+C0028,2026-06-15,A054,T04,Amr Reyes,QA score,90.0,86.6,90.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-06-29,Completed,14
+C0029,2026-06-17,A089,T06,Bilal Hamdan,Adherence,0.92,0.892,0.905,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-01,Completed,16
+C0030,2026-06-16,A111,T08,Amr Khan,AHT,660.0,695.608,703.184,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-30,Completed,15
+C0031,2026-06-17,A141,T10,Adel Ramadan,Adherence,0.92,0.893,0.884,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-01,Completed,16
+C0032,2026-06-15,A046,T04,Amr Reyes,AHT,380.0,400.212,399.078,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-06-29,Completed,14
+C0033,2026-06-17,A150,T10,Adel Ramadan,AHT,720.0,755.42,774.579,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-01,Completed,16
+C0034,2026-06-16,A056,T04,Amr Reyes,QA score,90.0,87.05,88.7,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-06-30,Overdue,15
+C0035,2026-06-29,A171,T12,Karim Nair,QA score,90.0,78.75,85.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-13,Overdue,28
+C0036,2026-07-01,A030,T02,Anita Shaheen,AHT,330.0,372.979,369.8,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Completed,30
+C0037,2026-06-29,A151,T11,Farah Santos,AHT,420.0,471.645,466.326,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0038,2026-06-29,A085,T06,Bilal Hamdan,AHT,480.0,537.93,535.523,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0039,2026-07-01,A132,T09,Karim Khan,CSAT,0.85,0.662,0.842,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-07-15,Completed,30
+C0040,2026-06-29,A072,T05,Dina Khalil,AHT,380.0,420.457,421.37,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0041,2026-06-29,A160,T11,Farah Santos,QA score,90.0,83.65,94.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-13,Completed,28
+C0042,2026-06-29,A103,T07,Arjun Farouk,QA score,90.0,84.7,89.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-13,Completed,28
+C0043,2026-06-30,A068,T05,Dina Khalil,AHT,380.0,412.162,421.724,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-14,Completed,29
+C0044,2026-07-01,A091,T07,Arjun Farouk,AHT,480.0,520.469,508.721,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Completed,30
+C0045,2026-06-30,A074,T05,Dina Khalil,Adherence,0.92,0.878,0.864,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-14,Completed,29
+C0046,2026-07-01,A138,T10,Adel Ramadan,AHT,720.0,778.907,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Overdue,30
+C0047,2026-07-01,A099,T07,Arjun Farouk,AHT,480.0,517.946,513.885,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Overdue,30
+C0048,2026-07-01,A179,T12,Karim Nair,QA score,90.0,85.3,88.35,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-15,Overdue,30
+C0049,2026-06-29,A014,T01,Khaled Shaheen,AHT,330.0,355.115,353.593,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0050,2026-07-01,A150,T10,Adel Ramadan,AHT,720.0,774.579,752.856,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Completed,30
+C0051,2026-07-01,A040,T03,Mark Aziz,Adherence,0.92,0.883,0.885,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-15,Completed,30
+C0052,2026-06-29,A141,T10,Adel Ramadan,AHT,720.0,772.134,764.296,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0053,2026-07-01,A004,T01,Khaled Shaheen,AHT,330.0,353.831,358.092,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Overdue,30
+C0054,2026-06-29,A118,T08,Amr Khan,AHT,660.0,706.024,693.033,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0055,2026-07-01,A029,T02,Anita Shaheen,AHT,330.0,352.593,352.43,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Completed,30
+C0056,2026-06-29,A043,T03,Mark Aziz,AHT,330.0,352.036,345.636,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Completed,28
+C0057,2026-07-01,A135,T09,Karim Khan,QA score,90.0,86.05,86.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-15,Overdue,30
+C0058,2026-06-29,A111,T08,Amr Khan,AHT,660.0,703.184,685.449,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-13,Overdue,28
+C0059,2026-06-29,A163,T11,Farah Santos,QA score,90.0,86.35,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-13,Completed,28
+C0060,2026-06-30,A112,T08,Amr Khan,Adherence,0.92,0.892,0.881,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-14,Completed,29
+C0061,2026-06-29,A019,T02,Anita Shaheen,Adherence,0.92,0.892,0.908,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-13,Completed,28
+C0062,2026-07-01,A127,T09,Karim Khan,AHT,660.0,694.193,698.171,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-15,Completed,30
+C0063,2026-06-29,A176,T12,Karim Nair,CSAT,0.85,0.758,0.879,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-07-13,Completed,28
+C0064,2026-06-30,A046,T04,Amr Reyes,AHT,380.0,399.078,397.124,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-14,Completed,29
+C0065,2026-06-30,A010,T01,Khaled Shaheen,AHT,330.0,345.348,349.022,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-14,Completed,29
+C0066,2026-06-30,A082,T06,Bilal Hamdan,AHT,480.0,500.846,506.42,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-14,Completed,29
+C0067,2026-06-30,A041,T03,Mark Aziz,Adherence,0.92,0.9,0.903,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-14,Completed,29
+C0068,2026-06-30,A078,T06,Bilal Hamdan,AHT,480.0,497.897,496.559,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-14,Completed,29
+C0069,2026-07-13,A100,T07,Arjun Farouk,QA score,90.0,80.1,85.35,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Completed,42
+C0070,2026-07-14,A198,T05,Dina Khalil,AHT,380.0,440.429,421.866,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0071,2026-07-15,A151,T11,Farah Santos,QA score,90.0,81.6,84.55,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-29,Completed,44
+C0072,2026-07-13,A031,T03,Mark Aziz,QA score,90.0,82.0,97.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Overdue,42
+C0073,2026-07-13,A030,T02,Anita Shaheen,AHT,330.0,369.8,360.508,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0074,2026-07-13,A141,T10,Adel Ramadan,QA score,90.0,82.9,90.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Overdue,42
+C0075,2026-07-13,A085,T06,Bilal Hamdan,AHT,480.0,535.523,522.753,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0076,2026-07-13,A074,T05,Dina Khalil,Adherence,0.92,0.864,,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-27,Completed,42
+C0077,2026-07-13,A068,T05,Dina Khalil,AHT,380.0,421.724,416.259,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0078,2026-07-15,A091,T07,Arjun Farouk,QA score,90.0,83.55,89.85,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-29,Completed,44
+C0079,2026-07-14,A086,T06,Bilal Hamdan,CSAT,0.85,0.688,0.929,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-07-28,Completed,43
+C0080,2026-07-15,A179,T12,Karim Nair,AHT,540.0,587.225,572.186,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-29,Completed,44
+C0081,2026-07-13,A004,T01,Khaled Shaheen,AHT,330.0,358.092,352.377,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0082,2026-07-15,A094,T07,Arjun Farouk,QA score,90.0,85.0,91.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-29,Completed,44
+C0083,2026-07-14,A112,T08,Amr Khan,Adherence,0.92,0.881,0.882,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-28,Completed,43
+C0084,2026-07-13,A014,T01,Khaled Shaheen,AHT,330.0,353.593,353.661,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0085,2026-07-14,A171,T12,Karim Nair,QA score,90.0,85.75,88.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-28,Completed,43
+C0086,2026-07-14,A132,T09,Karim Khan,AHT,660.0,706.522,709.968,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0087,2026-07-13,A040,T03,Mark Aziz,Adherence,0.92,0.885,0.88,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-07-27,Completed,42
+C0088,2026-07-15,A029,T02,Anita Shaheen,AHT,330.0,352.43,350.733,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-29,Completed,44
+C0089,2026-07-13,A118,T08,Amr Khan,QA score,90.0,86.05,89.25,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Completed,42
+C0090,2026-07-15,A158,T11,Farah Santos,CSAT,0.85,0.744,0.846,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-07-29,Completed,44
+C0091,2026-07-14,A125,T09,Karim Khan,AHT,660.0,698.951,694.013,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0092,2026-07-14,A024,T02,Anita Shaheen,QA score,90.0,86.5,84.45,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-28,Completed,43
+C0093,2026-07-14,A127,T09,Karim Khan,AHT,660.0,698.171,688.104,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0094,2026-07-14,A010,T01,Khaled Shaheen,AHT,330.0,349.022,349.998,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Overdue,43
+C0095,2026-07-13,A082,T06,Bilal Hamdan,AHT,480.0,506.42,489.354,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Overdue,42
+C0096,2026-07-13,A033,T03,Mark Aziz,AHT,330.0,346.974,338.371,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-27,Completed,42
+C0097,2026-07-14,A150,T10,Adel Ramadan,AHT,720.0,752.856,762.673,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0098,2026-07-14,A046,T04,Amr Reyes,AHT,380.0,397.124,400.979,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-07-28,Completed,43
+C0099,2026-07-15,A137,T10,Adel Ramadan,QA score,90.0,87.35,89.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-29,Overdue,44
+C0100,2026-07-14,A053,T04,Amr Reyes,QA score,90.0,87.6,90.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-28,Completed,43
+C0101,2026-07-14,A111,T08,Amr Khan,QA score,90.0,87.65,89.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-28,Overdue,43
+C0102,2026-07-13,A174,T12,Karim Nair,QA score,90.0,87.7,92.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Completed,42
+C0103,2026-07-13,A056,T04,Amr Reyes,QA score,90.0,87.75,86.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-07-27,Completed,42
+C0104,2026-07-28,A204,T10,Adel Ramadan,AHT,720.0,932.292,892.932,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0105,2026-07-27,A182,T01,Khaled Shaheen,AHT,330.0,403.413,384.279,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-10,Completed,56
+C0106,2026-07-27,A078,T06,Bilal Hamdan,QA score,90.0,79.35,87.55,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0107,2026-07-28,A035,T03,Mark Aziz,QA score,90.0,81.45,92.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-11,Completed,57
+C0108,2026-07-29,A051,T04,Amr Reyes,QA score,90.0,83.05,88.0,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-12,Completed,58
+C0109,2026-07-29,A014,T01,Khaled Shaheen,QA score,90.0,83.35,85.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-12,Completed,58
+C0110,2026-07-28,A198,T05,Dina Khalil,AHT,380.0,421.866,401.853,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0111,2026-07-27,A044,T03,Mark Aziz,QA score,90.0,83.75,91.45,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0112,2026-07-29,A151,T11,Farah Santos,AHT,420.0,463.123,477.552,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-12,Completed,58
+C0113,2026-07-27,A004,T01,Khaled Shaheen,QA score,90.0,84.15,89.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0114,2026-07-27,A085,T06,Bilal Hamdan,CSAT,0.85,0.692,0.78,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-10,Completed,56
+C0115,2026-07-29,A068,T05,Dina Khalil,AHT,380.0,416.259,411.87,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-12,Completed,58
+C0116,2026-07-27,A072,T05,Dina Khalil,AHT,380.0,415.916,421.794,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-10,Completed,56
+C0117,2026-07-28,A024,T02,Anita Shaheen,QA score,90.0,84.45,89.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-11,Completed,57
+C0118,2026-07-28,A127,T09,Karim Khan,QA score,90.0,84.45,87.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-11,Completed,57
+C0119,2026-07-28,A030,T02,Anita Shaheen,AHT,330.0,360.508,356.647,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0120,2026-07-28,A178,T12,Karim Nair,CSAT,0.85,0.71,0.947,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-11,Completed,57
+C0121,2026-07-27,A040,T03,Mark Aziz,Adherence,0.92,0.88,0.887,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-08-10,Completed,56
+C0122,2026-07-27,A140,T10,Adel Ramadan,CSAT,0.85,0.717,0.873,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-10,Completed,56
+C0123,2026-07-27,A100,T07,Arjun Farouk,QA score,90.0,85.35,88.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0124,2026-07-27,A132,T09,Karim Khan,AHT,660.0,709.968,708.282,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-10,Completed,56
+C0125,2026-07-29,A112,T08,Amr Khan,Adherence,0.92,0.882,0.881,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-08-12,Completed,58
+C0126,2026-07-27,A171,T12,Karim Nair,AHT,540.0,580.163,588.218,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-10,Completed,56
+C0127,2026-07-28,A141,T10,Adel Ramadan,AHT,720.0,773.171,732.689,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0128,2026-07-28,A099,T07,Arjun Farouk,AHT,480.0,514.694,514.832,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0129,2026-07-29,A170,T12,Karim Nair,CSAT,0.85,0.727,0.706,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-12,Completed,58
+C0130,2026-07-28,A091,T07,Arjun Farouk,AHT,480.0,512.775,510.834,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0131,2026-07-27,A125,T09,Karim Khan,QA score,90.0,86.15,93.45,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0132,2026-07-29,A029,T02,Anita Shaheen,AHT,330.0,350.733,352.468,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-12,Completed,58
+C0133,2026-07-27,A046,T04,Amr Reyes,QA score,90.0,86.25,87.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Overdue,56
+C0134,2026-07-27,A158,T11,Farah Santos,QA score,90.0,86.55,90.25,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Completed,56
+C0135,2026-07-27,A056,T04,Amr Reyes,QA score,90.0,86.75,87.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-10,Overdue,56
+C0136,2026-07-28,A118,T08,Amr Khan,AHT,660.0,688.95,676.488,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-11,Completed,57
+C0137,2026-07-29,A090,T06,Bilal Hamdan,QA score,90.0,87.6,91.55,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-12,Completed,58
+C0138,2026-07-27,A114,T08,Amr Khan,Adherence,0.92,0.9,0.893,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-08-10,Completed,56
+C0139,2026-08-11,A202,T10,Adel Ramadan,AHT,720.0,913.891,863.625,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0140,2026-08-10,A197,T05,Dina Khalil,AHT,380.0,475.076,445.242,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0141,2026-08-11,A204,T10,Adel Ramadan,AHT,720.0,892.932,853.535,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0142,2026-08-12,A207,T12,Karim Nair,AHT,540.0,668.862,646.178,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-26,Completed,72
+C0143,2026-08-11,A206,T11,Farah Santos,AHT,420.0,498.497,468.466,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0144,2026-08-11,A182,T01,Khaled Shaheen,AHT,330.0,384.279,365.772,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0145,2026-08-12,A151,T11,Farah Santos,AHT,420.0,477.552,470.154,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-26,Completed,72
+C0146,2026-08-11,A091,T07,Arjun Farouk,QA score,90.0,82.9,89.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-25,Completed,71
+C0147,2026-08-10,A072,T05,Dina Khalil,AHT,380.0,421.794,417.155,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0148,2026-08-10,A085,T06,Bilal Hamdan,AHT,480.0,527.623,540.401,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0149,2026-08-10,A014,T01,Khaled Shaheen,AHT,330.0,361.554,354.677,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0150,2026-08-11,A131,T09,Karim Khan,QA score,90.0,84.35,94.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-25,Completed,71
+C0151,2026-08-12,A112,T08,Amr Khan,AHT,660.0,719.934,701.617,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-26,Completed,72
+C0152,2026-08-10,A171,T12,Karim Nair,AHT,540.0,588.218,592.215,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0153,2026-08-12,A030,T02,Anita Shaheen,QA score,90.0,84.9,91.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-26,Overdue,72
+C0154,2026-08-11,A068,T05,Dina Khalil,AHT,380.0,411.87,398.535,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0155,2026-08-11,A004,T01,Khaled Shaheen,AHT,330.0,356.995,355.204,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0156,2026-08-10,A096,T07,Arjun Farouk,QA score,90.0,85.4,91.8,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-24,Completed,70
+C0157,2026-08-11,A100,T07,Arjun Farouk,AHT,480.0,516.652,517.148,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0158,2026-08-11,A111,T08,Amr Khan,AHT,660.0,710.203,691.858,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0159,2026-08-10,A132,T09,Karim Khan,QA score,90.0,85.45,85.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-24,Completed,70
+C0160,2026-08-12,A144,T10,Adel Ramadan,QA score,90.0,85.5,95.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-08-26,Completed,72
+C0161,2026-08-11,A046,T04,Amr Reyes,AHT,380.0,408.475,413.37,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0162,2026-08-10,A179,T12,Karim Nair,AHT,540.0,580.142,583.369,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0163,2026-08-10,A042,T03,Mark Aziz,AHT,330.0,352.781,354.167,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Overdue,70
+C0164,2026-08-11,A029,T02,Anita Shaheen,AHT,330.0,352.468,348.562,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0165,2026-08-10,A040,T03,Mark Aziz,Adherence,0.92,0.887,0.882,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-08-24,Completed,70
+C0166,2026-08-11,A127,T09,Karim Khan,AHT,660.0,698.462,699.876,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0167,2026-08-10,A054,T04,Amr Reyes,CSAT,0.85,0.75,0.736,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-24,Completed,70
+C0168,2026-08-10,A056,T04,Amr Reyes,AHT,380.0,400.977,386.564,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-24,Completed,70
+C0169,2026-08-11,A024,T02,Anita Shaheen,AHT,330.0,348.049,343.464,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Overdue,71
+C0170,2026-08-12,A078,T06,Bilal Hamdan,AHT,480.0,505.674,496.351,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-26,Completed,72
+C0171,2026-08-12,A114,T08,Amr Khan,Adherence,0.92,0.893,0.915,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-08-26,Completed,72
+C0172,2026-08-10,A079,T06,Bilal Hamdan,CSAT,0.85,0.761,0.765,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-08-24,Completed,70
+C0173,2026-08-11,A043,T03,Mark Aziz,AHT,330.0,344.056,338.397,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0174,2026-08-11,A157,T11,Farah Santos,AHT,420.0,432.865,434.648,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-08-25,Completed,71
+C0175,2026-08-24,A202,T10,Adel Ramadan,AHT,720.0,863.625,863.307,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-07,Completed,84
+C0176,2026-08-25,A207,T12,Karim Nair,AHT,540.0,646.178,615.486,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0177,2026-08-25,A204,T10,Adel Ramadan,AHT,720.0,853.535,818.346,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Overdue,85
+C0178,2026-08-26,A129,T09,Karim Khan,QA score,90.0,79.65,88.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-09,Completed,86
+C0179,2026-08-26,A197,T05,Dina Khalil,AHT,380.0,445.242,434.944,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0180,2026-08-24,A165,T11,Farah Santos,QA score,90.0,80.85,96.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-07,Completed,84
+C0181,2026-08-26,A085,T06,Bilal Hamdan,AHT,480.0,540.401,528.117,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Overdue,86
+C0182,2026-08-26,A151,T11,Farah Santos,AHT,420.0,470.154,472.657,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0183,2026-08-26,A206,T11,Farah Santos,AHT,420.0,468.466,456.732,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0184,2026-08-24,A182,T01,Khaled Shaheen,AHT,330.0,365.772,353.38,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-07,Completed,84
+C0185,2026-08-25,A068,T05,Dina Khalil,QA score,90.0,84.05,86.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-08,Completed,85
+C0186,2026-08-26,A072,T05,Dina Khalil,AHT,380.0,417.155,420.628,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0187,2026-08-25,A171,T12,Karim Nair,AHT,540.0,592.215,583.306,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0188,2026-08-25,A046,T04,Amr Reyes,CSAT,0.85,0.692,0.714,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-08,Completed,85
+C0189,2026-08-25,A112,T08,Amr Khan,Adherence,0.92,0.876,0.885,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-09-08,Completed,85
+C0190,2026-08-24,A022,T02,Anita Shaheen,QA score,90.0,84.75,90.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-07,Completed,84
+C0191,2026-08-25,A150,T10,Adel Ramadan,AHT,720.0,782.468,750.1,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0192,2026-08-24,A098,T07,Arjun Farouk,CSAT,0.85,0.708,0.796,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-07,Completed,84
+C0193,2026-08-26,A006,T01,Khaled Shaheen,QA score,90.0,85.05,90.55,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-09,Completed,86
+C0194,2026-08-24,A179,T12,Karim Nair,AHT,540.0,583.369,576.412,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-07,Overdue,84
+C0195,2026-08-26,A100,T07,Arjun Farouk,AHT,480.0,517.148,519.712,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0196,2026-08-26,A083,T06,Bilal Hamdan,CSAT,0.85,0.72,0.717,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-09,Completed,86
+C0197,2026-08-24,A004,T01,Khaled Shaheen,AHT,330.0,355.204,364.688,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-07,Completed,84
+C0198,2026-08-26,A040,T03,Mark Aziz,Adherence,0.92,0.882,0.888,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-09-09,Completed,86
+C0199,2026-08-25,A042,T03,Mark Aziz,AHT,330.0,354.167,348.254,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0200,2026-08-25,A132,T09,Karim Khan,AHT,660.0,706.776,716.632,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0201,2026-08-26,A030,T02,Anita Shaheen,AHT,330.0,352.737,357.823,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0202,2026-08-26,A031,T03,Mark Aziz,QA score,90.0,85.9,92.85,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-09,Completed,86
+C0203,2026-08-24,A095,T07,Arjun Farouk,CSAT,0.85,0.735,0.8,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-07,Completed,84
+C0204,2026-08-26,A054,T04,Amr Reyes,CSAT,0.85,0.736,0.905,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-09,Completed,86
+C0205,2026-08-25,A077,T06,Bilal Hamdan,QA score,90.0,86.1,91.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-08,Completed,85
+C0206,2026-08-24,A131,T09,Karim Khan,CSAT,0.85,0.744,0.882,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-07,Completed,84
+C0207,2026-08-25,A029,T02,Anita Shaheen,AHT,330.0,348.562,353.78,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-08,Completed,85
+C0208,2026-08-26,A050,T04,Amr Reyes,CSAT,0.85,0.758,0.8,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-09,Completed,86
+C0209,2026-08-26,A111,T08,Amr Khan,AHT,660.0,691.858,689.721,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-09,Completed,86
+C0210,2026-08-24,A116,T08,Amr Khan,QA score,90.0,87.35,91.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-07,Completed,84
+C0211,2026-09-08,A194,T04,Amr Reyes,AHT,380.0,481.124,454.855,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0212,2026-09-07,A202,T10,Adel Ramadan,AHT,720.0,863.307,838.365,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0213,2026-09-09,A197,T05,Dina Khalil,AHT,380.0,434.944,418.488,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Completed,100
+C0214,2026-09-07,A207,T12,Karim Nair,AHT,540.0,615.486,582.854,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0215,2026-09-07,A204,T10,Adel Ramadan,AHT,720.0,818.346,804.865,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Overdue,98
+C0216,2026-09-07,A111,T08,Amr Khan,QA score,90.0,82.3,90.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-21,Completed,98
+C0217,2026-09-09,A151,T11,Farah Santos,AHT,420.0,472.657,472.842,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Completed,100
+C0218,2026-09-07,A158,T11,Farah Santos,CSAT,0.85,0.667,0.875,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-21,Completed,98
+C0219,2026-09-07,A072,T05,Dina Khalil,AHT,380.0,420.628,418.329,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0220,2026-09-09,A004,T01,Khaled Shaheen,AHT,330.0,364.688,354.345,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Completed,100
+C0221,2026-09-08,A085,T06,Bilal Hamdan,AHT,480.0,528.117,527.373,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0222,2026-09-09,A071,T05,Dina Khalil,QA score,90.0,84.35,87.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-23,Completed,100
+C0223,2026-09-08,A206,T11,Farah Santos,AHT,420.0,456.732,443.984,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0224,2026-09-09,A014,T01,Khaled Shaheen,AHT,330.0,358.714,363.081,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Completed,100
+C0225,2026-09-08,A059,T04,Amr Reyes,QA score,90.0,84.85,92.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-22,Overdue,99
+C0226,2026-09-08,A132,T09,Karim Khan,AHT,660.0,716.632,724.237,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0227,2026-09-07,A030,T02,Anita Shaheen,AHT,330.0,357.823,352.573,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0228,2026-09-09,A100,T07,Arjun Farouk,AHT,480.0,519.712,507.1,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Overdue,100
+C0229,2026-09-09,A182,T01,Khaled Shaheen,QA score,90.0,85.05,88.8,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-23,Overdue,100
+C0230,2026-09-07,A046,T04,Amr Reyes,CSAT,0.85,0.714,0.943,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-21,Completed,98
+C0231,2026-09-08,A171,T12,Karim Nair,AHT,540.0,583.306,581.318,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Overdue,99
+C0232,2026-09-09,A083,T06,Bilal Hamdan,CSAT,0.85,0.717,0.826,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-23,Completed,100
+C0233,2026-09-07,A094,T07,Arjun Farouk,CSAT,0.85,0.718,0.734,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-21,Completed,98
+C0234,2026-09-07,A089,T06,Bilal Hamdan,QA score,90.0,85.35,83.7,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-21,Completed,98
+C0235,2026-09-08,A041,T03,Mark Aziz,QA score,90.0,85.55,90.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-22,Completed,99
+C0236,2026-09-08,A029,T02,Anita Shaheen,AHT,330.0,353.78,350.679,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0237,2026-09-09,A112,T08,Amr Khan,Adherence,0.92,0.885,0.894,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-09-23,Completed,100
+C0238,2026-09-09,A179,T12,Karim Nair,AHT,540.0,576.412,582.226,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Overdue,100
+C0239,2026-09-08,A135,T09,Karim Khan,AHT,660.0,703.264,690.342,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0240,2026-09-07,A040,T03,Mark Aziz,Adherence,0.92,0.888,0.881,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-09-21,Completed,98
+C0241,2026-09-08,A027,T02,Anita Shaheen,QA score,90.0,86.2,92.8,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-09-22,Completed,99
+C0242,2026-09-08,A127,T09,Karim Khan,AHT,660.0,701.686,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-22,Completed,99
+C0243,2026-09-07,A099,T07,Arjun Farouk,AHT,480.0,507.345,501.597,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0244,2026-09-08,A141,T10,Adel Ramadan,CSAT,0.85,0.75,0.791,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-09-22,Completed,99
+C0245,2026-09-09,A042,T03,Mark Aziz,AHT,330.0,348.254,350.995,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-23,Completed,100
+C0246,2026-09-07,A118,T08,Amr Khan,AHT,660.0,684.301,696.077,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-09-21,Completed,98
+C0247,2026-09-21,A208,T12,Karim Nair,AHT,540.0,693.758,662.884,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-05,Completed,112
+C0248,2026-09-23,A194,T04,Amr Reyes,AHT,380.0,454.855,439.807,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Overdue,114
+C0249,2026-09-22,A202,T10,Adel Ramadan,AHT,720.0,838.365,814.91,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0250,2026-09-23,A120,T08,Amr Khan,QA score,90.0,81.15,87.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-07,Completed,114
+C0251,2026-09-23,A010,T01,Khaled Shaheen,QA score,90.0,81.3,87.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-07,Completed,114
+C0252,2026-09-22,A151,T11,Farah Santos,AHT,420.0,472.842,462.838,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0253,2026-09-22,A204,T10,Adel Ramadan,AHT,720.0,804.865,800.222,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0254,2026-09-22,A112,T08,Amr Khan,QA score,90.0,83.25,88.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-06,Completed,113
+C0255,2026-09-22,A089,T06,Bilal Hamdan,QA score,90.0,83.7,94.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-06,Completed,113
+C0256,2026-09-23,A068,T05,Dina Khalil,AHT,380.0,418.845,417.295,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0257,2026-09-23,A197,T05,Dina Khalil,AHT,380.0,418.488,410.294,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0258,2026-09-23,A103,T07,Arjun Farouk,CSAT,0.85,0.686,0.771,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-07,Completed,114
+C0259,2026-09-23,A072,T05,Dina Khalil,AHT,380.0,418.329,418.898,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0260,2026-09-21,A014,T01,Khaled Shaheen,AHT,330.0,363.081,356.724,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-05,Completed,112
+C0261,2026-09-23,A085,T06,Bilal Hamdan,AHT,480.0,527.373,534.063,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0262,2026-09-23,A132,T09,Karim Khan,AHT,660.0,724.237,710.382,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0263,2026-09-21,A167,T12,Karim Nair,QA score,90.0,84.25,92.25,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-05,Completed,112
+C0264,2026-09-22,A091,T07,Arjun Farouk,AHT,480.0,520.188,518.056,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0265,2026-09-21,A046,T04,Amr Reyes,QA score,90.0,85.05,89.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-05,Completed,112
+C0266,2026-09-22,A207,T12,Karim Nair,AHT,540.0,582.854,584.526,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0267,2026-09-21,A040,T03,Mark Aziz,Adherence,0.92,0.881,0.88,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-05,Completed,112
+C0268,2026-09-23,A004,T01,Khaled Shaheen,AHT,330.0,354.345,360.56,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0269,2026-09-22,A030,T02,Anita Shaheen,AHT,330.0,352.573,351.633,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0270,2026-09-22,A094,T07,Arjun Farouk,CSAT,0.85,0.734,0.84,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-06,Completed,113
+C0271,2026-09-23,A042,T03,Mark Aziz,AHT,330.0,350.995,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0272,2026-09-22,A029,T02,Anita Shaheen,AHT,330.0,350.679,355.399,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0273,2026-09-22,A157,T11,Farah Santos,CSAT,0.85,0.741,0.758,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-06,Overdue,113
+C0274,2026-09-21,A150,T10,Adel Ramadan,AHT,720.0,763.799,764.154,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-05,Overdue,112
+C0275,2026-09-21,A125,T09,Karim Khan,AHT,660.0,699.638,700.761,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-05,Completed,112
+C0276,2026-09-22,A124,T09,Karim Khan,QA score,90.0,86.55,89.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-06,Overdue,113
+C0277,2026-09-23,A206,T11,Farah Santos,AHT,420.0,443.984,439.625,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-07,Completed,114
+C0278,2026-09-21,A036,T03,Mark Aziz,CSAT,0.85,0.75,,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-05,Completed,112
+C0279,2026-09-22,A118,T08,Amr Khan,AHT,660.0,696.077,690.848,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0280,2026-09-21,A024,T02,Anita Shaheen,Adherence,0.92,0.895,0.906,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-05,Completed,112
+C0281,2026-09-22,A078,T06,Bilal Hamdan,AHT,480.0,502.984,500.172,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-06,Completed,113
+C0282,2026-10-05,A208,T12,Karim Nair,AHT,540.0,662.884,640.475,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0283,2026-10-07,A099,T07,Arjun Farouk,QA score,90.0,78.35,90.25,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-21,Completed,128
+C0284,2026-10-05,A194,T04,Amr Reyes,QA score,90.0,79.75,82.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-19,Completed,126
+C0285,2026-10-06,A073,T05,Dina Khalil,QA score,90.0,80.4,93.0,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-20,Completed,127
+C0286,2026-10-05,A191,T03,Mark Aziz,AHT,330.0,378.838,357.714,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0287,2026-10-05,A204,T10,Adel Ramadan,QA score,90.0,81.9,90.75,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-19,Completed,126
+C0288,2026-10-07,A202,T10,Adel Ramadan,AHT,720.0,814.91,790.399,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Overdue,128
+C0289,2026-10-06,A091,T07,Arjun Farouk,CSAT,0.85,0.656,0.75,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-20,Completed,127
+C0290,2026-10-07,A085,T06,Bilal Hamdan,AHT,480.0,534.063,547.919,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Completed,128
+C0291,2026-10-07,A072,T05,Dina Khalil,AHT,380.0,418.898,427.823,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Completed,128
+C0292,2026-10-05,A151,T11,Farah Santos,AHT,420.0,462.838,469.993,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0293,2026-10-05,A179,T12,Karim Nair,AHT,540.0,594.032,586.457,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0294,2026-10-06,A068,T05,Dina Khalil,AHT,380.0,417.295,418.359,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-20,Completed,127
+C0295,2026-10-07,A171,T12,Karim Nair,AHT,540.0,590.718,584.88,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Completed,128
+C0296,2026-10-05,A004,T01,Khaled Shaheen,AHT,330.0,360.56,351.25,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0297,2026-10-05,A030,T02,Anita Shaheen,QA score,90.0,84.5,84.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-19,Completed,126
+C0298,2026-10-05,A112,T08,Amr Khan,Adherence,0.92,0.878,0.877,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-19,Completed,126
+C0299,2026-10-07,A032,T03,Mark Aziz,QA score,90.0,85.1,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-21,Completed,128
+C0300,2026-10-07,A014,T01,Khaled Shaheen,AHT,330.0,356.724,363.631,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Overdue,128
+C0301,2026-10-06,A040,T03,Mark Aziz,Adherence,0.92,0.88,,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-20,Completed,127
+C0302,2026-10-05,A012,T01,Khaled Shaheen,CSAT,0.85,0.718,0.742,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-19,Completed,126
+C0303,2026-10-06,A029,T02,Anita Shaheen,AHT,330.0,355.399,348.626,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-20,Completed,127
+C0304,2026-10-07,A132,T09,Karim Khan,AHT,660.0,710.383,719.594,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Overdue,128
+C0305,2026-10-05,A096,T07,Arjun Farouk,QA score,90.0,85.65,87.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-19,Completed,126
+C0306,2026-10-06,A156,T11,Farah Santos,CSAT,0.85,0.727,0.844,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-20,Completed,127
+C0307,2026-10-06,A087,T06,Bilal Hamdan,CSAT,0.85,0.735,0.746,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-20,Completed,127
+C0308,2026-10-06,A078,T06,Bilal Hamdan,QA score,90.0,86.15,90.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-20,Completed,127
+C0309,2026-10-07,A125,T09,Karim Khan,AHT,660.0,700.761,698.115,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Completed,128
+C0310,2026-10-06,A135,T09,Karim Khan,AHT,660.0,700.748,693.338,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-20,Completed,127
+C0311,2026-10-07,A150,T10,Adel Ramadan,AHT,720.0,764.154,749.436,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-21,Completed,128
+C0312,2026-10-05,A046,T04,Amr Reyes,AHT,380.0,402.582,404.005,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-19,Completed,126
+C0313,2026-10-06,A111,T08,Amr Khan,AHT,660.0,698.888,697.15,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-10-20,Completed,127
+C0314,2026-10-05,A047,T04,Amr Reyes,QA score,90.0,86.5,91.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-10-19,Completed,126
+C0315,2026-10-06,A019,T02,Anita Shaheen,Adherence,0.92,0.893,0.92,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-20,Completed,127
+C0316,2026-10-05,A157,T11,Farah Santos,CSAT,0.85,0.758,0.842,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-10-19,Completed,126
+C0317,2026-10-07,A108,T08,Amr Khan,Adherence,0.92,0.895,0.927,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-10-21,Completed,128
+C0318,2026-10-19,A193,T03,Mark Aziz,AHT,330.0,424.744,394.78,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-02,Completed,140
+C0319,2026-10-21,A189,T03,Mark Aziz,AHT,330.0,393.654,375.264,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0320,2026-10-20,A208,T12,Karim Nair,AHT,540.0,640.475,620.193,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0321,2026-10-19,A183,T02,Anita Shaheen,AHT,330.0,383.056,368.992,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-02,Completed,140
+C0322,2026-10-19,A096,T07,Arjun Farouk,CSAT,0.85,0.61,0.788,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-02,Completed,140
+C0323,2026-10-20,A134,T09,Karim Khan,QA score,90.0,80.75,91.9,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-03,Completed,141
+C0324,2026-10-21,A085,T06,Bilal Hamdan,CSAT,0.85,0.611,0.886,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-04,Completed,142
+C0325,2026-10-19,A111,T08,Amr Khan,QA score,90.0,82.4,89.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-02,Completed,140
+C0326,2026-10-20,A072,T05,Dina Khalil,AHT,380.0,427.823,418.878,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0327,2026-10-21,A194,T04,Amr Reyes,QA score,90.0,82.65,89.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-04,Completed,142
+C0328,2026-10-20,A184,T02,Anita Shaheen,AHT,330.0,370.036,348.096,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0329,2026-10-21,A151,T11,Farah Santos,AHT,420.0,469.993,469.376,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0330,2026-10-19,A149,T10,Adel Ramadan,QA score,90.0,83.2,93.85,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-02,Completed,140
+C0331,2026-10-20,A100,T07,Arjun Farouk,AHT,480.0,534.224,510.684,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0332,2026-10-21,A204,T10,Adel Ramadan,AHT,720.0,796.061,762.476,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0333,2026-10-20,A094,T07,Arjun Farouk,AHT,480.0,530.346,499.49,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0334,2026-10-21,A014,T01,Khaled Shaheen,AHT,330.0,363.631,357.816,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0335,2026-10-21,A068,T05,Dina Khalil,AHT,380.0,418.359,416.917,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0336,2026-10-20,A202,T10,Adel Ramadan,QA score,90.0,84.0,88.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-03,Completed,141
+C0337,2026-10-19,A135,T09,Karim Khan,QA score,90.0,84.1,88.6,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-02,Completed,140
+C0338,2026-10-21,A030,T02,Anita Shaheen,QA score,90.0,84.15,90.5,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-04,Completed,142
+C0339,2026-10-20,A082,T06,Bilal Hamdan,CSAT,0.85,0.692,0.717,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-03,Overdue,141
+C0340,2026-10-21,A078,T06,Bilal Hamdan,CSAT,0.85,0.7,0.892,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-04,Completed,142
+C0341,2026-10-19,A132,T09,Karim Khan,AHT,660.0,719.594,687.121,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-02,Completed,140
+C0342,2026-10-21,A179,T12,Karim Nair,AHT,540.0,586.457,579.392,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0343,2026-10-19,A112,T08,Amr Khan,Adherence,0.92,0.877,0.89,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-11-02,Overdue,140
+C0344,2026-10-21,A191,T03,Mark Aziz,AHT,330.0,357.714,340.439,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0345,2026-10-21,A171,T12,Karim Nair,AHT,540.0,584.88,581.487,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-04,Completed,142
+C0346,2026-10-20,A117,T08,Amr Khan,QA score,90.0,85.65,94.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-03,Completed,141
+C0347,2026-10-21,A010,T01,Khaled Shaheen,QA score,90.0,86.05,89.9,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-04,Completed,142
+C0348,2026-10-20,A004,T01,Khaled Shaheen,AHT,330.0,351.25,354.69,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Completed,141
+C0349,2026-10-20,A046,T04,Amr Reyes,AHT,380.0,404.005,405.941,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-03,Overdue,141
+C0350,2026-10-19,A063,T05,Dina Khalil,Adherence,0.92,0.891,0.899,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-11-02,Completed,140
+C0351,2026-10-20,A059,T04,Amr Reyes,CSAT,0.85,0.78,0.899,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-03,Overdue,141
+C0352,2026-10-20,A206,T11,Farah Santos,CSAT,0.85,0.783,0.889,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-03,Completed,141
+C0353,2026-10-21,A161,T11,Farah Santos,CSAT,0.85,0.783,0.877,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-04,Completed,142
+C0354,2026-11-03,A190,T03,Mark Aziz,AHT,330.0,453.807,422.318,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-17,Completed,155
+C0355,2026-11-04,A186,T02,Anita Shaheen,AHT,330.0,416.848,398.283,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Completed,156
+C0356,2026-11-02,A188,T03,Mark Aziz,AHT,330.0,405.416,392.471,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Overdue,154
+C0357,2026-11-03,A210,T01,Khaled Shaheen,AHT,330.0,396.964,379.427,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-17,Completed,155
+C0358,2026-11-04,A100,T07,Arjun Farouk,QA score,90.0,78.15,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-18,Completed,156
+C0359,2026-11-04,A193,T03,Mark Aziz,AHT,330.0,394.78,367.614,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Completed,156
+C0360,2026-11-02,A024,T02,Anita Shaheen,QA score,90.0,78.65,90.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-16,Completed,154
+C0361,2026-11-03,A181,T01,Khaled Shaheen,AHT,330.0,388.11,374.078,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-17,Completed,155
+C0362,2026-11-04,A125,T09,Karim Khan,QA score,90.0,80.85,91.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-18,Completed,156
+C0363,2026-11-03,A096,T07,Arjun Farouk,QA score,90.0,80.95,90.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-17,Completed,155
+C0364,2026-11-02,A208,T12,Karim Nair,AHT,540.0,620.193,607.639,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Completed,154
+C0365,2026-11-03,A012,T01,Khaled Shaheen,QA score,90.0,82.05,89.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-17,Completed,155
+C0366,2026-11-02,A085,T06,Bilal Hamdan,AHT,480.0,539.5,524.532,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Completed,154
+C0367,2026-11-04,A185,T02,Anita Shaheen,QA score,90.0,82.65,89.45,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-18,Completed,156
+C0368,2026-11-02,A151,T11,Farah Santos,AHT,420.0,469.376,467.648,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Completed,154
+C0369,2026-11-02,A072,T05,Dina Khalil,QA score,90.0,83.7,92.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-16,Completed,154
+C0370,2026-11-02,A141,T10,Adel Ramadan,QA score,90.0,84.1,88.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-16,Completed,154
+C0371,2026-11-04,A068,T05,Dina Khalil,AHT,380.0,416.917,411.168,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Completed,156
+C0372,2026-11-04,A194,T04,Amr Reyes,AHT,380.0,412.134,405.859,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Overdue,156
+C0373,2026-11-03,A064,T05,Dina Khalil,AHT,380.0,411.35,404.247,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-17,Completed,155
+C0374,2026-11-04,A091,T07,Arjun Farouk,QA score,90.0,85.1,87.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-18,Completed,156
+C0375,2026-11-03,A082,T06,Bilal Hamdan,CSAT,0.85,0.717,0.787,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-17,Completed,155
+C0376,2026-11-02,A202,T10,Adel Ramadan,AHT,720.0,776.56,731.148,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Completed,154
+C0377,2026-11-02,A171,T12,Karim Nair,AHT,540.0,581.487,579.678,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-16,Overdue,154
+C0378,2026-11-02,A178,T12,Karim Nair,QA score,90.0,85.5,92.9,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-16,Completed,154
+C0379,2026-11-04,A046,T04,Amr Reyes,AHT,380.0,405.941,409.922,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Completed,156
+C0380,2026-11-02,A112,T08,Amr Khan,Adherence,0.92,0.89,0.89,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-11-16,Completed,154
+C0381,2026-11-04,A204,T10,Adel Ramadan,AHT,720.0,762.476,730.498,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-18,Completed,156
+C0382,2026-11-04,A132,T09,Karim Khan,Adherence,0.92,0.893,0.902,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-11-18,Completed,156
+C0383,2026-11-04,A056,T04,Amr Reyes,QA score,90.0,86.75,90.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-18,Completed,156
+C0384,2026-11-02,A084,T06,Bilal Hamdan,CSAT,0.85,0.756,0.844,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-16,Completed,154
+C0385,2026-11-02,A110,T08,Amr Khan,CSAT,0.85,0.773,0.863,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-16,Overdue,154
+C0386,2026-11-03,A157,T11,Farah Santos,CSAT,0.85,0.781,0.774,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-17,Completed,155
+C0387,2026-11-04,A129,T09,Karim Khan,CSAT,0.85,0.783,0.875,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-11-18,Completed,156
+C0388,2026-11-17,A190,T03,Mark Aziz,AHT,330.0,422.318,414.286,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-01,Completed,169
+C0389,2026-11-16,A187,T02,Anita Shaheen,AHT,330.0,409.308,385.109,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0390,2026-11-16,A186,T02,Anita Shaheen,AHT,330.0,398.283,376.0,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0391,2026-11-17,A188,T03,Mark Aziz,AHT,330.0,392.471,375.802,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-01,Overdue,169
+C0392,2026-11-16,A149,T10,Adel Ramadan,QA score,90.0,80.2,91.4,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-30,Completed,168
+C0393,2026-11-16,A210,T01,Khaled Shaheen,AHT,330.0,379.427,370.83,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0394,2026-11-18,A181,T01,Khaled Shaheen,AHT,330.0,374.078,358.835,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Completed,170
+C0395,2026-11-16,A208,T12,Karim Nair,AHT,540.0,607.639,593.694,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0396,2026-11-18,A078,T06,Bilal Hamdan,QA score,90.0,83.0,88.05,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-02,Completed,170
+C0397,2026-11-17,A193,T03,Mark Aziz,AHT,330.0,367.614,364.493,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-01,Overdue,169
+C0398,2026-11-16,A151,T11,Farah Santos,AHT,420.0,467.648,463.967,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0399,2026-11-18,A112,T08,Amr Khan,QA score,90.0,83.25,86.1,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-02,Completed,170
+C0400,2026-11-16,A205,T11,Farah Santos,AHT,420.0,461.957,461.0,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0401,2026-11-18,A072,T05,Dina Khalil,AHT,380.0,416.935,411.665,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Completed,170
+C0402,2026-11-17,A204,T10,Adel Ramadan,QA score,90.0,84.35,87.2,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-01,Completed,169
+C0403,2026-11-18,A085,T06,Bilal Hamdan,AHT,480.0,524.532,533.331,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Overdue,170
+C0404,2026-11-17,A029,T02,Anita Shaheen,AHT,330.0,360.369,347.112,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-01,Completed,169
+C0405,2026-11-18,A179,T12,Karim Nair,AHT,540.0,588.359,577.04,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Completed,170
+C0406,2026-11-18,A135,T09,Karim Khan,QA score,90.0,84.65,89.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-02,Completed,170
+C0407,2026-11-18,A004,T01,Khaled Shaheen,AHT,330.0,358.388,358.071,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Completed,170
+C0408,2026-11-18,A099,T07,Arjun Farouk,QA score,90.0,84.9,89.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-02,Completed,170
+C0409,2026-11-16,A070,T05,Dina Khalil,Adherence,0.92,0.879,0.908,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-11-30,Completed,168
+C0410,2026-11-18,A068,T05,Dina Khalil,AHT,380.0,411.168,411.879,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-02,Completed,170
+C0411,2026-11-17,A150,T10,Adel Ramadan,QA score,90.0,85.1,92.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-01,Overdue,169
+C0412,2026-11-16,A046,T04,Amr Reyes,AHT,380.0,409.922,405.797,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0413,2026-11-17,A086,T06,Bilal Hamdan,CSAT,0.85,0.718,0.845,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-01,Completed,169
+C0414,2026-11-16,A171,T12,Karim Nair,AHT,540.0,579.678,570.437,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0415,2026-11-18,A103,T07,Arjun Farouk,CSAT,0.85,0.727,0.795,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-02,Completed,170
+C0416,2026-11-17,A091,T07,Arjun Farouk,AHT,480.0,514.477,511.561,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-01,Completed,169
+C0417,2026-11-17,A111,T08,Amr Khan,QA score,90.0,85.8,90.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-01,Completed,169
+C0418,2026-11-16,A194,T04,Amr Reyes,AHT,380.0,405.859,389.629,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-11-30,Completed,168
+C0419,2026-11-18,A158,T11,Farah Santos,QA score,90.0,86.05,89.65,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-02,Completed,170
+C0420,2026-11-16,A120,T08,Amr Khan,QA score,90.0,87.45,89.95,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-11-30,Overdue,168
+C0421,2026-11-18,A130,T09,Karim Khan,Adherence,0.92,0.901,0.886,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-02,Completed,170
+C0422,2026-11-17,A132,T09,Karim Khan,Adherence,0.92,0.902,0.909,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-01,Completed,169
+C0423,2026-11-30,A195,T04,Amr Reyes,AHT,380.0,492.066,462.91,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0424,2026-12-02,A190,T03,Mark Aziz,AHT,330.0,414.286,391.597,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0425,2026-12-02,A080,T06,Bilal Hamdan,QA score,90.0,77.85,95.15,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-16,Overdue,184
+C0426,2026-12-01,A204,T10,Adel Ramadan,CSAT,0.85,0.585,0.885,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-15,Completed,183
+C0427,2026-11-30,A187,T02,Anita Shaheen,AHT,330.0,385.109,369.532,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0428,2026-12-02,A207,T12,Karim Nair,CSAT,0.85,0.595,0.787,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-16,Overdue,184
+C0429,2026-12-02,A161,T11,Farah Santos,QA score,90.0,81.3,93.3,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-16,Completed,184
+C0430,2026-12-01,A186,T02,Anita Shaheen,AHT,330.0,376.0,362.107,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-15,Overdue,183
+C0431,2026-11-30,A188,T03,Mark Aziz,AHT,330.0,375.802,361.445,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0432,2026-11-30,A171,T12,Karim Nair,CSAT,0.85,0.649,0.879,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-14,Overdue,182
+C0433,2026-12-01,A210,T01,Khaled Shaheen,AHT,330.0,370.83,358.156,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-15,Completed,183
+C0434,2026-11-30,A151,T11,Farah Santos,QA score,90.0,83.3,80.05,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-14,Completed,182
+C0435,2026-11-30,A085,T06,Bilal Hamdan,AHT,480.0,533.331,530.291,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0436,2026-12-01,A193,T03,Mark Aziz,AHT,330.0,364.493,359.174,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-15,Completed,183
+C0437,2026-12-02,A107,T08,Amr Khan,QA score,90.0,83.95,93.7,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-16,Completed,184
+C0438,2026-12-02,A208,T12,Karim Nair,AHT,540.0,593.694,586.305,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0439,2026-12-02,A091,T07,Arjun Farouk,QA score,90.0,84.1,88.25,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-16,Completed,184
+C0440,2026-12-02,A205,T11,Farah Santos,AHT,420.0,461.0,434.203,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0441,2026-12-01,A184,T02,Anita Shaheen,CSAT,0.85,0.696,0.899,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-15,Completed,183
+C0442,2026-11-30,A014,T01,Khaled Shaheen,AHT,330.0,360.761,362.263,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0443,2026-11-30,A181,T01,Khaled Shaheen,AHT,330.0,358.835,345.269,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-14,Completed,182
+C0444,2026-12-01,A068,T05,Dina Khalil,AHT,380.0,411.879,415.242,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-15,Completed,183
+C0445,2026-12-02,A072,T05,Dina Khalil,AHT,380.0,411.665,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0446,2026-12-01,A088,T06,Bilal Hamdan,CSAT,0.85,0.714,0.84,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-15,Completed,183
+C0447,2026-12-01,A064,T05,Dina Khalil,QA score,90.0,85.85,82.35,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-15,Completed,183
+C0448,2026-11-30,A130,T09,Karim Khan,Adherence,0.92,0.886,0.908,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-14,Completed,182
+C0449,2026-12-02,A046,T04,Amr Reyes,AHT,380.0,405.797,403.509,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0450,2026-12-01,A125,T09,Karim Khan,QA score,90.0,85.95,86.05,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-15,Completed,183
+C0451,2026-12-02,A099,T07,Arjun Farouk,AHT,480.0,512.157,513.946,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-16,Completed,184
+C0452,2026-12-01,A112,T08,Amr Khan,QA score,90.0,86.1,89.9,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-15,Completed,183
+C0453,2026-12-02,A095,T07,Arjun Farouk,CSAT,0.85,0.75,0.774,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-16,Completed,184
+C0454,2026-12-02,A141,T10,Adel Ramadan,QA score,90.0,86.85,88.85,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-16,Completed,184
+C0455,2026-12-02,A150,T10,Adel Ramadan,CSAT,0.85,0.755,0.763,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-16,Completed,184
+C0456,2026-12-01,A056,T04,Amr Reyes,AHT,380.0,396.008,395.708,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-15,Completed,183
+C0457,2026-12-01,A132,T09,Karim Khan,QA score,90.0,87.7,90.45,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-15,Completed,183
+C0458,2026-12-02,A116,T08,Amr Khan,Adherence,0.92,0.904,0.913,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-16,Completed,184
+C0459,2026-12-14,A085,T06,Bilal Hamdan,QA score,90.0,73.4,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0460,2026-12-14,A195,T04,Amr Reyes,AHT,380.0,462.91,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0461,2026-12-16,A190,T03,Mark Aziz,AHT,330.0,391.597,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-30,Open,198
+C0462,2026-12-14,A151,T11,Farah Santos,QA score,90.0,80.05,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0463,2026-12-15,A209,T12,Karim Nair,AHT,540.0,625.695,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-29,Open,197
+C0464,2026-12-16,A140,T10,Adel Ramadan,QA score,90.0,80.9,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0465,2026-12-14,A204,T10,Adel Ramadan,QA score,90.0,82.0,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0466,2026-12-16,A206,T11,Farah Santos,QA score,90.0,82.1,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0467,2026-12-15,A029,T02,Anita Shaheen,QA score,90.0,82.25,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-29,Open,197
+C0468,2026-12-14,A064,T05,Dina Khalil,QA score,90.0,82.35,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0469,2026-12-14,A131,T09,Karim Khan,QA score,90.0,82.6,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0470,2026-12-16,A077,T06,Bilal Hamdan,QA score,90.0,82.8,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0471,2026-12-16,A187,T02,Anita Shaheen,AHT,330.0,369.532,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-30,Open,198
+C0472,2026-12-16,A026,T02,Anita Shaheen,QA score,90.0,83.0,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0473,2026-12-14,A068,T05,Dina Khalil,QA score,90.0,83.65,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0474,2026-12-16,A086,T06,Bilal Hamdan,QA score,90.0,83.85,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0475,2026-12-16,A188,T03,Mark Aziz,QA score,90.0,83.9,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-30,Open,198
+C0476,2026-12-16,A199,T07,Arjun Farouk,AHT,480.0,527.16,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-30,Open,198
+C0477,2026-12-14,A014,T01,Khaled Shaheen,AHT,330.0,362.263,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0478,2026-12-14,A179,T12,Karim Nair,AHT,540.0,589.391,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0479,2026-12-14,A171,T12,Karim Nair,AHT,540.0,587.892,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0480,2026-12-14,A193,T03,Mark Aziz,AHT,330.0,359.174,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0481,2026-12-14,A210,T01,Khaled Shaheen,AHT,330.0,358.156,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0482,2026-12-15,A091,T07,Arjun Farouk,AHT,480.0,516.014,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-29,Open,197
+C0483,2026-12-16,A004,T01,Khaled Shaheen,AHT,330.0,353.676,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-30,Open,198
+C0484,2026-12-14,A099,T07,Arjun Farouk,AHT,480.0,513.946,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0485,2026-12-14,A118,T08,Amr Khan,QA score,90.0,85.85,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0486,2026-12-15,A069,T05,Dina Khalil,AHT,380.0,405.892,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-29,Open,197
+C0487,2026-12-14,A125,T09,Karim Khan,QA score,90.0,86.05,,Missed verification or incomplete resolution,Calibration session and two follow-up evaluations,2026-12-28,Open,196
+C0488,2026-12-15,A046,T04,Amr Reyes,AHT,380.0,403.509,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-29,Open,197
+C0489,2026-12-15,A132,T09,Karim Khan,Adherence,0.92,0.895,,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-29,Open,197
+C0490,2026-12-15,A141,T10,Adel Ramadan,Adherence,0.92,0.896,,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-29,Open,197
+C0491,2026-12-14,A194,T04,Amr Reyes,AHT,380.0,397.186,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-28,Open,196
+C0492,2026-12-16,A111,T08,Amr Khan,CSAT,0.85,0.765,,Low empathy and unclear next steps,Review three low-score contacts and practise closing statements,2026-12-30,Open,198
+C0493,2026-12-14,A112,T08,Amr Khan,Adherence,0.92,0.899,,Late returns from breaks,Agree schedule plan and check daily for two weeks,2026-12-28,Open,196
+C0494,2026-12-16,A205,T11,Farah Santos,AHT,420.0,434.203,,Long holds while searching for answers,Side-by-side on knowledge base search and call control,2026-12-30,Open,198

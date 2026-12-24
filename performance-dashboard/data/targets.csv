@@ -1,0 +1,90 @@
+queue_id,metric,target,amber_limit,better_when,unit
+Q1,SLA,0.8,0.75,Higher,%
+Q1,Abandonment,0.05,0.07,Lower,%
+Q1,AHT,330.0,353.0,Lower,sec
+Q1,CSAT,0.85,0.82,Higher,%
+Q1,FCR,0.75,0.72,Higher,%
+Q1,QA score,90.0,87.0,Higher,score
+Q1,Forecast accuracy,0.95,0.9,Higher,%
+Q1,Occupancy,0.85,0.9,Lower,%
+Q1,Adherence,0.92,0.9,Higher,%
+Q1,Shrinkage,0.28,0.31,Lower,%
+Q1,Absenteeism,0.06,0.08,Lower,%
+Q1,Monthly attrition,0.03,0.045,Lower,%
+Q1,Billable hours vs contract,1.0,0.95,Higher,%
+Q2,SLA,0.8,0.75,Higher,%
+Q2,Abandonment,0.05,0.07,Lower,%
+Q2,AHT,380.0,407.0,Lower,sec
+Q2,CSAT,0.85,0.82,Higher,%
+Q2,FCR,0.75,0.72,Higher,%
+Q2,QA score,90.0,87.0,Higher,score
+Q2,Forecast accuracy,0.95,0.9,Higher,%
+Q2,Occupancy,0.85,0.9,Lower,%
+Q2,Adherence,0.92,0.9,Higher,%
+Q2,Shrinkage,0.28,0.31,Lower,%
+Q2,Absenteeism,0.06,0.08,Lower,%
+Q2,Monthly attrition,0.03,0.045,Lower,%
+Q2,Billable hours vs contract,1.0,0.95,Higher,%
+Q3,SLA,0.85,0.8,Higher,%
+Q3,Abandonment,0.04,0.06,Lower,%
+Q3,AHT,480.0,514.0,Lower,sec
+Q3,CSAT,0.85,0.82,Higher,%
+Q3,FCR,0.75,0.72,Higher,%
+Q3,QA score,90.0,87.0,Higher,score
+Q3,Forecast accuracy,0.95,0.9,Higher,%
+Q3,Occupancy,0.85,0.9,Lower,%
+Q3,Adherence,0.92,0.9,Higher,%
+Q3,Shrinkage,0.28,0.31,Lower,%
+Q3,Absenteeism,0.06,0.08,Lower,%
+Q3,Monthly attrition,0.03,0.045,Lower,%
+Q3,Billable hours vs contract,1.0,0.95,Higher,%
+Q4,SLA,0.85,0.8,Higher,%
+Q4,Abandonment,0.06,0.08,Lower,%
+Q4,AHT,660.0,706.0,Lower,sec
+Q4,CSAT,0.85,0.82,Higher,%
+Q4,FCR,0.75,0.72,Higher,%
+Q4,QA score,90.0,87.0,Higher,score
+Q4,Forecast accuracy,0.95,0.9,Higher,%
+Q4,Occupancy,0.85,0.9,Lower,%
+Q4,Adherence,0.92,0.9,Higher,%
+Q4,Shrinkage,0.28,0.31,Lower,%
+Q4,Absenteeism,0.06,0.08,Lower,%
+Q4,Monthly attrition,0.03,0.045,Lower,%
+Q4,Billable hours vs contract,1.0,0.95,Higher,%
+Q5,SLA,0.85,0.8,Higher,%
+Q5,Abandonment,0.06,0.08,Lower,%
+Q5,AHT,720.0,770.0,Lower,sec
+Q5,CSAT,0.85,0.82,Higher,%
+Q5,FCR,0.75,0.72,Higher,%
+Q5,QA score,90.0,87.0,Higher,score
+Q5,Forecast accuracy,0.95,0.9,Higher,%
+Q5,Occupancy,0.85,0.9,Lower,%
+Q5,Adherence,0.92,0.9,Higher,%
+Q5,Shrinkage,0.28,0.31,Lower,%
+Q5,Absenteeism,0.06,0.08,Lower,%
+Q5,Monthly attrition,0.03,0.045,Lower,%
+Q5,Billable hours vs contract,1.0,0.95,Higher,%
+Q6,SLA,0.9,0.85,Higher,%
+Q6,AHT,420.0,449.0,Lower,sec
+Q6,CSAT,0.85,0.82,Higher,%
+Q6,FCR,0.75,0.72,Higher,%
+Q6,QA score,90.0,87.0,Higher,score
+Q6,Forecast accuracy,0.95,0.9,Higher,%
+Q6,Occupancy,0.85,0.9,Lower,%
+Q6,Adherence,0.92,0.9,Higher,%
+Q6,Shrinkage,0.28,0.31,Lower,%
+Q6,Absenteeism,0.06,0.08,Lower,%
+Q6,Monthly attrition,0.03,0.045,Lower,%
+Q6,Billable hours vs contract,1.0,0.95,Higher,%
+Q7,SLA,0.9,0.85,Higher,%
+Q7,AHT,540.0,578.0,Lower,sec
+Q7,CSAT,0.85,0.82,Higher,%
+Q7,FCR,0.75,0.72,Higher,%
+Q7,QA score,90.0,87.0,Higher,score
+Q7,Forecast accuracy,0.95,0.9,Higher,%
+Q7,Occupancy,0.85,0.9,Lower,%
+Q7,Adherence,0.92,0.9,Higher,%
+Q7,Shrinkage,0.28,0.31,Lower,%
+Q7,Absenteeism,0.06,0.08,Lower,%
+Q7,Monthly attrition,0.03,0.045,Lower,%
+Q7,Billable hours vs contract,1.0,0.95,Higher,%

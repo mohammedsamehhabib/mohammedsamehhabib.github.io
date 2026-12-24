@@ -1,0 +1,93 @@
+action_id,week_start,queue_id,metric,actual,target,event_id,root_cause,action,owner,due_date,status,occurrence
+ACT001,2026-06-15,Q2,SLA,0.7092,0.8,,Contacts ran above forecast,Reforecast midweek and release flex staff,Operations Manager,2026-07-06,Closed,1
+ACT002,2026-06-15,Q2,Abandonment,0.1093,0.05,,Long waits in peak intervals,Enable callback offer above two minutes wait,Quality Lead,2026-07-06,Closed,1
+ACT003,2026-06-15,Q3,SLA,0.7827,0.85,,Short peaks inside the day that the weekly average hides,Move breaks away from the weakest half hours,Training Lead,2026-07-06,Closed,1
+ACT004,2026-06-15,Q3,Abandonment,0.0701,0.04,,Long waits in peak intervals,Enable callback offer above two minutes wait,WFM Lead,2026-07-06,Closed,1
+ACT005,2026-06-15,Q5,SLA,0.796,0.85,,Short peaks inside the day that the weekly average hides,Move breaks away from the weakest half hours,Quality Lead,2026-07-06,Closed,1
+ACT006,2026-06-22,Q3,Abandonment,0.0614,0.04,,Long waits in peak intervals,Enable callback offer above two minutes wait,Training Lead,2026-07-13,Reopened,2
+ACT007,2026-06-22,Q4,SLA,0.7918,0.85,,Contacts ran above forecast,Reforecast midweek and release flex staff,WFM Lead,2026-07-13,Closed,1
+ACT008,2026-06-22,Q5,SLA,0.7338,0.85,,Fewer agents staffed than the service target needs,Open extra shifts in the short half hours,Quality Lead,2026-07-13,Reopened,2
+ACT009,2026-06-22,Q5,Abandonment,0.1008,0.06,,Long waits in peak intervals,Enable callback offer above two minutes wait,Training Lead,2026-07-13,Overdue,1
+ACT010,2026-06-29,Q2,Abandonment,0.0758,0.05,,Long waits in peak intervals,Enable callback offer above two minutes wait,Quality Lead,2026-07-20,Reopened,2
+ACT011,2026-06-29,Q5,SLA,0.6956,0.85,,Fewer agents staffed than the service target needs,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-07-20,Reopened,3
+ACT012,2026-06-29,Q5,Abandonment,0.1098,0.06,,Long waits in peak intervals,Enable callback offer above two minutes wait,WFM Lead,2026-07-20,Overdue,2
+ACT013,2026-07-06,Q2,Abandonment,0.0871,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-07-27,Reopened,3
+ACT014,2026-07-06,Q3,SLA,0.7737,0.85,,Contacts ran above forecast,Reforecast midweek and release flex staff,Operations Manager,2026-07-27,Reopened,2
+ACT015,2026-07-06,Q3,Abandonment,0.0668,0.04,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-07-27,Reopened,3
+ACT016,2026-07-06,Q5,SLA,0.7676,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-07-27,Reopened,4
+ACT017,2026-07-06,Q5,Abandonment,0.0827,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-07-27,Overdue,3
+ACT018,2026-07-13,Q2,Abandonment,0.079,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-08-03,Reopened,4
+ACT019,2026-07-13,Q5,SLA,0.7576,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-08-03,Reopened,5
+ACT020,2026-07-13,Q5,Abandonment,0.0924,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-08-03,Reopened,4
+ACT021,2026-07-20,Q2,SLA,0.7346,0.8,,Short peaks inside the day that the weekly average hides,Move breaks away from the weakest half hours,Training Lead,2026-08-10,Reopened,2
+ACT022,2026-07-20,Q2,Abandonment,0.0826,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-10,Reopened,5
+ACT023,2026-07-20,Q5,SLA,0.7515,0.85,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-10,Reopened,6
+ACT024,2026-07-20,Q5,Abandonment,0.096,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-08-10,Reopened,5
+ACT025,2026-07-27,Q2,SLA,0.7299,0.8,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-08-17,Reopened,3
+ACT026,2026-07-27,Q2,Abandonment,0.0855,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-08-17,Reopened,6
+ACT027,2026-07-27,Q5,SLA,0.7408,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-08-17,Reopened,7
+ACT028,2026-07-27,Q5,Abandonment,0.0933,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-08-17,Reopened,6
+ACT029,2026-08-03,Q5,SLA,0.7757,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-24,Reopened,8
+ACT030,2026-08-03,Q5,Abandonment,0.0858,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-08-24,Reopened,7
+ACT031,2026-08-10,Q2,SLA,0.7307,0.8,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-08-31,Reopened,4
+ACT032,2026-08-10,Q2,Abandonment,0.0946,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-31,Reopened,7
+ACT033,2026-08-10,Q3,SLA,0.7191,0.85,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-31,Reopened,3
+ACT034,2026-08-10,Q3,Abandonment,0.0981,0.04,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-31,Reopened,4
+ACT035,2026-08-10,Q5,SLA,0.7836,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-08-31,Reopened,9
+ACT036,2026-08-10,Q5,Abandonment,0.0801,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-08-31,Reopened,8
+ACT037,2026-08-17,Q2,SLA,0.4998,0.8,E1,App release caused a login failure and contact surge,Joint release calendar with client and an IVR outage message,Training Lead,2026-09-07,Overdue,4
+ACT038,2026-08-17,Q2,Abandonment,0.1976,0.05,E1,App release caused a login failure and contact surge,Joint release calendar with client and an IVR outage message,Operations Manager,2026-09-07,Reopened,7
+ACT039,2026-08-17,Q2,CSAT,0.8132,0.85,E1,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,Operations Manager,2026-09-07,Closed,1
+ACT040,2026-08-17,Q3,CSAT,0.8178,0.85,,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,Quality Lead,2026-09-07,Closed,1
+ACT041,2026-08-17,Q4,SLA,0.6427,0.85,E1,App release caused a login failure and contact surge,Joint release calendar with client and an IVR outage message,Operations Manager,2026-09-07,Reopened,2
+ACT042,2026-08-17,Q4,Abandonment,0.1295,0.06,E1,App release caused a login failure and contact surge,Joint release calendar with client and an IVR outage message,Operations Manager,2026-09-07,Closed,1
+ACT043,2026-08-17,Q5,SLA,0.7691,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-09-07,Reopened,9
+ACT044,2026-08-17,Q5,Abandonment,0.0877,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-09-07,Reopened,9
+ACT045,2026-08-24,Q2,Abandonment,0.0752,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-09-14,Reopened,8
+ACT046,2026-09-07,Q5,SLA,0.7635,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-09-28,Reopened,7
+ACT047,2026-09-07,Q5,Abandonment,0.0809,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-09-28,Overdue,7
+ACT048,2026-09-14,Q1,Abandonment,0.0763,0.05,E2,Resignations left shifts short before backfills were ramped,Fast-track two hiring classes and offer overtime,Operations Manager,2026-10-05,Closed,1
+ACT049,2026-09-14,Q3,Abandonment,0.0682,0.04,,Long waits in peak intervals,Enable callback offer above two minutes wait,Training Lead,2026-10-05,Reopened,2
+ACT050,2026-09-14,Q5,SLA,0.7575,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-10-05,Reopened,7
+ACT051,2026-09-14,Q5,Abandonment,0.0892,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-10-05,Reopened,7
+ACT052,2026-09-21,Q2,Abandonment,0.0718,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-10-12,Reopened,5
+ACT053,2026-09-28,Q1,SLA,0.5369,0.8,E2,Resignations left shifts short before backfills were ramped,Fast-track two hiring classes and offer overtime,WFM Lead,2026-10-19,Closed,1
+ACT054,2026-09-28,Q1,Abandonment,0.1719,0.05,E2,Resignations left shifts short before backfills were ramped,Fast-track two hiring classes and offer overtime,Operations Manager,2026-10-19,Reopened,2
+ACT055,2026-09-28,Q1,CSAT,0.8134,0.85,E2,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,Quality Lead,2026-10-19,Closed,1
+ACT056,2026-10-05,Q1,SLA,0.5075,0.8,E2,Resignations left shifts short before backfills were ramped,Fast-track two hiring classes and offer overtime,Quality Lead,2026-10-26,Reopened,2
+ACT057,2026-10-05,Q1,Abandonment,0.1904,0.05,E2,Resignations left shifts short before backfills were ramped,Fast-track two hiring classes and offer overtime,WFM Lead,2026-10-26,Overdue,3
+ACT058,2026-10-05,Q3,SLA,0.469,0.85,E3,Phishing campaign drove fraud calls above forecast,Proactive customer alert and cross-skill Accounts agents,Training Lead,2026-10-26,Reopened,2
+ACT059,2026-10-05,Q3,Abandonment,0.1836,0.04,E3,Phishing campaign drove fraud calls above forecast,Proactive customer alert and cross-skill Accounts agents,Operations Manager,2026-10-26,Reopened,3
+ACT060,2026-10-05,Q3,CSAT,0.761,0.85,E3,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,Quality Lead,2026-10-26,Overdue,2
+ACT061,2026-10-05,Q3,FCR,0.7131,0.75,E3,Agents escalating issues they could resolve,Extend refund and dispute limits for tenured agents,Training Lead,2026-10-26,Closed,1
+ACT062,2026-10-12,Q1,SLA,0.7242,0.8,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-11-02,Reopened,3
+ACT063,2026-10-12,Q1,Abandonment,0.0937,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-11-02,Reopened,4
+ACT064,2026-10-12,Q3,SLA,0.7962,0.85,E3,Phishing campaign drove fraud calls above forecast,Proactive customer alert and cross-skill Accounts agents,Operations Manager,2026-11-02,Reopened,2
+ACT065,2026-10-12,Q5,SLA,0.7684,0.85,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-11-02,Reopened,4
+ACT066,2026-10-12,Q5,Abandonment,0.0809,0.06,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-11-02,Reopened,4
+ACT067,2026-11-02,Q2,Abandonment,0.073,0.05,,Long waits in peak intervals,Enable callback offer above two minutes wait,Quality Lead,2026-11-23,Reopened,2
+ACT068,2026-11-09,Q3,SLA,0.7815,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-11-30,Reopened,3
+ACT069,2026-11-09,Q3,Abandonment,0.0622,0.04,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-11-30,Reopened,3
+ACT070,2026-11-09,Q7,SLA,0.6923,0.9,E5,KYC refresh volume exceeded plan and built a backlog,Weekend overtime and a document checklist in the app,Operations Manager,2026-11-30,Closed,1
+ACT071,2026-11-09,Q7,CSAT,0.8186,0.85,E5,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,Training Lead,2026-11-30,Closed,1
+ACT072,2026-11-09,Q7,FCR,0.708,0.75,E5,Agents escalating issues they could resolve,Extend refund and dispute limits for tenured agents,Training Lead,2026-11-30,Closed,1
+ACT073,2026-11-16,Q3,Abandonment,0.0609,0.04,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-07,Reopened,3
+ACT074,2026-11-16,Q7,SLA,0.3072,0.9,E5,KYC refresh volume exceeded plan and built a backlog,Weekend overtime and a document checklist in the app,Training Lead,2026-12-07,Reopened,2
+ACT075,2026-11-16,Q7,CSAT,0.7325,0.85,E5,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,WFM Lead,2026-12-07,Reopened,2
+ACT076,2026-11-16,Q7,FCR,0.7013,0.75,E5,Agents escalating issues they could resolve,Extend refund and dispute limits for tenured agents,Operations Manager,2026-12-07,Reopened,2
+ACT077,2026-11-23,Q1,SLA,0.504,0.8,E6,White Friday demand exceeded the agreed forecast,Agree peak plan eight weeks ahead with flex staffing,WFM Lead,2026-12-14,Reopened,4
+ACT078,2026-11-23,Q1,Abandonment,0.1763,0.05,E6,White Friday demand exceeded the agreed forecast,Agree peak plan eight weeks ahead with flex staffing,Quality Lead,2026-12-14,Reopened,4
+ACT079,2026-11-23,Q1,CSAT,0.815,0.85,E6,Repeat contacts and unclear resolution steps,Refresh closing script and review low scores weekly,WFM Lead,2026-12-14,Reopened,2
+ACT080,2026-11-23,Q2,Abandonment,0.0756,0.05,,Long waits in peak intervals,Enable callback offer above two minutes wait,Quality Lead,2026-12-14,Reopened,2
+ACT081,2026-11-23,Q3,SLA,0.7792,0.85,,Short peaks inside the day that the weekly average hides,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-14,Reopened,4
+ACT082,2026-11-23,Q3,Abandonment,0.073,0.04,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-14,Reopened,4
+ACT083,2026-11-23,Q5,SLA,0.6477,0.85,E6,White Friday demand exceeded the agreed forecast,Agree peak plan eight weeks ahead with flex staffing,Quality Lead,2026-12-14,Reopened,2
+ACT084,2026-11-23,Q5,Abandonment,0.129,0.06,E6,White Friday demand exceeded the agreed forecast,Agree peak plan eight weeks ahead with flex staffing,Training Lead,2026-12-14,Reopened,2
+ACT085,2026-11-23,Q7,SLA,0.3514,0.9,,Backlog grew faster than the team could clear it,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Quality Lead,2026-12-14,Reopened,3
+ACT086,2026-11-23,Q7,CSAT,0.7722,0.85,,Repeat contacts and unclear resolution steps,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2026-12-14,Overdue,3
+ACT087,2026-11-23,Q7,FCR,0.6757,0.75,,Agents escalating issues they could resolve,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-14,Reopened,3
+ACT088,2026-11-30,Q7,SLA,0.7756,0.9,,Backlog grew faster than the team could clear it,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-21,Reopened,4
+ACT089,2026-11-30,Q7,FCR,0.7151,0.75,,Agents escalating issues they could resolve,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Training Lead,2026-12-21,Reopened,4
+ACT090,2026-12-07,Q3,SLA,0.7869,0.85,,Contacts ran above forecast,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",WFM Lead,2026-12-28,In progress,4
+ACT091,2026-12-14,Q2,SLA,0.7445,0.8,,Short peaks inside the day that the weekly average hides,Move breaks away from the weakest half hours,WFM Lead,2027-01-04,In progress,1
+ACT092,2026-12-14,Q2,Abandonment,0.0797,0.05,,Long waits in peak intervals,"Escalated: earlier fixes did not hold, so review headcount and shift plan with the client",Operations Manager,2027-01-04,In progress,3

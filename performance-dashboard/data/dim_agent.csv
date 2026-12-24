@@ -1,0 +1,211 @@
+agent_id,agent_name,team_id,queue_id,hire_date,termination_date,exit_reason,shift_start,status
+A001,Nabil Rahman,T01,Q1,2025-01-28,,,08:00,Active
+A002,Rahul Osman,T01,Q1,2026-01-14,,,08:00,Active
+A003,Hana Pereira,T01,Q1,2024-01-29,2026-09-28,Performance,08:00,Left
+A004,Amr Fouad,T01,Q1,2025-08-10,,,08:00,Active
+A005,Noha Pereira,T01,Q1,2026-04-28,2026-06-29,Performance,08:00,Left
+A006,Rahul Nair,T01,Q1,2026-01-18,2026-12-07,Performance,10:00,Left
+A007,Bilal Iqbal,T01,Q1,2023-10-15,,,10:00,Active
+A008,Faris Santos,T01,Q1,2026-01-12,,,13:00,Active
+A009,Khaled Haddad,T01,Q1,2024-08-06,,,13:00,Active
+A010,Omar Nair,T01,Q1,2024-07-11,,,13:00,Active
+A011,Anita Mansour,T01,Q1,2025-06-24,,,16:00,Active
+A012,Faris Khalil,T01,Q1,2024-06-19,,,16:00,Active
+A013,Grace Nasser,T01,Q1,2024-04-27,,,16:00,Active
+A014,Amr Cruz,T01,Q1,2025-04-11,,,16:00,Active
+A015,Amina Nair,T01,Q1,2025-02-28,,,16:00,Active
+A016,Grace Zaki,T02,Q1,2023-11-18,,,08:00,Active
+A017,Tarek Darwish,T02,Q1,2025-04-06,,,08:00,Active
+A018,Joel Osman,T02,Q1,2025-02-23,2026-09-14,Better offer,08:00,Left
+A019,Mariam Khalil,T02,Q1,2025-09-21,,,08:00,Active
+A020,Anita Rahman,T02,Q1,2024-09-03,2026-09-14,Career change,08:00,Left
+A021,Ali Sabry,T02,Q1,2025-08-20,2026-09-28,Better offer,10:00,Left
+A022,Dina Shaheen,T02,Q1,2025-09-09,2026-09-21,Performance,10:00,Left
+A023,Ali Cruz,T02,Q1,2024-07-05,2026-09-28,Career change,13:00,Left
+A024,Khaled Qasim,T02,Q1,2026-02-04,,,13:00,Active
+A025,Bilal Farouk,T02,Q1,2025-10-10,,,13:00,Active
+A026,Jana Mansour,T02,Q1,2024-10-23,,,16:00,Active
+A027,Hassan Haddad,T02,Q1,2025-05-02,,,16:00,Active
+A028,Bilal Zaki,T02,Q1,2023-06-12,,,16:00,Active
+A029,Imran Darwish,T02,Q1,2025-11-17,,,16:00,Active
+A030,Samir Khalil,T02,Q1,2026-04-23,,,16:00,Active
+A031,Huda Malik,T03,Q1,2024-10-09,,,08:00,Active
+A032,Fatima Khalil,T03,Q1,2024-08-23,2026-09-28,Career change,08:00,Left
+A033,Amr Sabry,T03,Q1,2024-10-17,,,08:00,Active
+A034,Omar Shaheen,T03,Q1,2026-02-01,,,08:00,Active
+A035,Maya Sharma,T03,Q1,2025-07-29,,,08:00,Active
+A036,Ziad Nasser,T03,Q1,2024-12-23,2026-09-14,Attendance,10:00,Left
+A037,Rahul Sabry,T03,Q1,2025-11-03,2026-09-28,Career change,10:00,Left
+A038,Hana Khan,T03,Q1,2025-05-15,2026-08-31,Better offer,13:00,Left
+A039,Imran Barakat,T03,Q1,2025-05-09,,,13:00,Active
+A040,Faris Nasser,T03,Q1,2025-12-12,2026-09-28,Better offer,13:00,Left
+A041,Malak Shaheen,T03,Q1,2025-12-24,,,16:00,Active
+A042,Lina Aziz,T03,Q1,2025-09-06,2026-09-21,Better offer,16:00,Left
+A043,Rahul Gaber,T03,Q1,2026-04-09,,,16:00,Active
+A044,Layla Khalil,T03,Q1,2024-05-28,,,16:00,Active
+A045,Karim Mansour,T03,Q1,2025-03-08,,,16:00,Active
+A046,Arjun Khalil,T04,Q2,2025-11-03,,,08:00,Active
+A047,Dina Qasim,T04,Q2,2025-02-07,,,08:00,Active
+A048,Ziad Santos,T04,Q2,2025-06-07,,,08:00,Active
+A049,Layla Sabry,T04,Q2,2023-02-16,,,08:00,Active
+A050,Youssef Sabry,T04,Q2,2024-12-23,,,08:00,Active
+A051,Nour Haddad,T04,Q2,2022-01-25,2026-08-10,Relocation,10:00,Left
+A052,Adel Saleh,T04,Q2,2023-09-09,2026-10-26,Relocation,10:00,Left
+A053,Sara Cruz,T04,Q2,2026-05-03,,,13:00,Active
+A054,Tarek Haddad,T04,Q2,2025-12-19,,,13:00,Active
+A055,Ziad Zaki,T04,Q2,2024-10-31,,,13:00,Active
+A056,Adel Qasim,T04,Q2,2025-03-18,,,16:00,Active
+A057,Salma Menon,T04,Q2,2025-10-15,,,16:00,Active
+A058,Adel Rahman,T04,Q2,2025-01-04,,,16:00,Active
+A059,Adel Pereira,T04,Q2,2025-12-04,,,16:00,Active
+A060,Rania Darwish,T04,Q2,2025-11-05,,,16:00,Active
+A061,Mariam Sabry,T05,Q2,2025-03-28,,,08:00,Active
+A062,Malak Aziz,T05,Q2,2025-05-04,,,08:00,Active
+A063,Maya Iqbal,T05,Q2,2025-05-17,,,08:00,Active
+A064,Ali Saleh,T05,Q2,2025-04-26,,,08:00,Active
+A065,Karim Barakat,T05,Q2,2025-01-04,,,08:00,Active
+A066,Hana Sharma,T05,Q2,2025-11-17,,,10:00,Active
+A067,Hossam Reyes,T05,Q2,2025-01-09,,,10:00,Active
+A068,Mark Malik,T05,Q2,2025-04-30,,,13:00,Active
+A069,Reem Cruz,T05,Q2,2023-07-21,,,13:00,Active
+A070,Hossam Mansour,T05,Q2,2025-12-17,,,13:00,Active
+A071,Hossam Rahman,T05,Q2,2025-11-14,,,16:00,Active
+A072,Mostafa Osman,T05,Q2,2026-01-23,2026-11-30,Better offer,16:00,Left
+A073,Yara Sabry,T05,Q2,2024-07-23,,,16:00,Active
+A074,Aya Sharma,T05,Q2,2025-12-24,2026-07-06,Better offer,16:00,Left
+A075,Jana Qasim,T05,Q2,2025-09-23,2026-06-15,Performance,16:00,Left
+A076,Fatima Gaber,T06,Q3,2025-04-24,,,08:00,Active
+A077,Adel Hamdan,T06,Q3,2024-09-17,,,08:00,Active
+A078,Walid Osman,T06,Q3,2025-08-11,,,08:00,Active
+A079,Joel Nair,T06,Q3,2025-06-29,,,08:00,Active
+A080,Ziad Sabry,T06,Q3,2024-12-24,,,08:00,Active
+A081,Priya Khalil,T06,Q3,2025-03-28,,,10:00,Active
+A082,Fatima Santos,T06,Q3,2026-02-20,,,10:00,Active
+A083,Walid Darwish,T06,Q3,2023-06-02,,,13:00,Active
+A084,Arjun Gaber,T06,Q3,2025-05-17,,,13:00,Active
+A085,Mariam Hamdan,T06,Q3,2025-12-04,,,13:00,Active
+A086,Amr Aziz,T06,Q3,2025-03-24,,,16:00,Active
+A087,Rahul Barakat,T06,Q3,2025-12-22,,,16:00,Active
+A088,Farah Saleh,T06,Q3,2025-06-05,,,16:00,Active
+A089,Dina Reyes,T06,Q3,2025-02-21,,,16:00,Active
+A090,Priya Barakat,T06,Q3,2025-10-08,,,16:00,Active
+A091,Tarek Reyes,T07,Q3,2025-01-10,,,08:00,Active
+A092,Rania Cruz,T07,Q3,2025-11-01,,,08:00,Active
+A093,Bilal Gaber,T07,Q3,2025-10-29,,,08:00,Active
+A094,Maya Rahman,T07,Q3,2024-08-15,,,08:00,Active
+A095,Aya Reyes,T07,Q3,2025-12-16,,,08:00,Active
+A096,Bianca Qasim,T07,Q3,2025-11-26,,,10:00,Active
+A097,Dina Ramadan,T07,Q3,2025-01-29,,,10:00,Active
+A098,Farah Rahman,T07,Q3,2025-04-26,,,13:00,Active
+A099,Nabil Aziz,T07,Q3,2025-04-17,,,13:00,Active
+A100,Omar Khalil,T07,Q3,2025-09-06,2026-11-02,Better offer,13:00,Left
+A101,Hassan Menon,T07,Q3,2025-06-24,,,16:00,Active
+A102,Ziad Gaber,T07,Q3,2025-12-12,,,16:00,Active
+A103,Yara Osman,T07,Q3,2024-09-17,,,16:00,Active
+A104,Rami Saleh,T07,Q3,2024-08-22,,,16:00,Active
+A105,Mostafa Zaki,T07,Q3,2025-10-13,,,16:00,Active
+A106,Ziad Reyes,T08,Q4,2025-03-19,,,08:00,Active
+A107,Nour Khalil,T08,Q4,2026-01-07,,,08:00,Active
+A108,Imran Ramadan,T08,Q4,2025-08-11,,,08:00,Active
+A109,Aya Khalil,T08,Q4,2024-03-31,2026-11-30,Better offer,08:00,Left
+A110,Rami Nair,T08,Q4,2025-06-05,,,08:00,Active
+A111,Huda Nair,T08,Q4,2025-10-13,,,10:00,Active
+A112,Imran Khalil,T08,Q4,2025-12-08,,,10:00,Active
+A113,Amr Malik,T08,Q4,2025-10-22,,,13:00,Active
+A114,Adel Farouk,T08,Q4,2025-03-21,,,13:00,Active
+A115,Aya Khan,T08,Q4,2025-11-15,,,13:00,Active
+A116,Layla Pereira,T08,Q4,2025-09-08,,,16:00,Active
+A117,Reem Shaheen,T08,Q4,2026-01-17,,,16:00,Active
+A118,Ziad Iqbal,T08,Q4,2026-04-09,,,16:00,Active
+A119,Faris Fouad,T08,Q4,2025-12-09,,,16:00,Active
+A120,Malak Reyes,T08,Q4,2024-10-13,,,16:00,Active
+A121,Omar Reyes,T09,Q4,2024-10-10,,,08:00,Active
+A122,Maya Mansour,T09,Q4,2025-12-20,,,08:00,Active
+A123,Rahul Pereira,T09,Q4,2025-09-03,,,08:00,Active
+A124,Amr Menon,T09,Q4,2026-03-10,,,08:00,Active
+A125,Faris Haddad,T09,Q4,2025-07-07,,,08:00,Active
+A126,Bianca Nasser,T09,Q4,2024-10-22,2026-12-14,Performance,10:00,Left
+A127,Khaled Aziz,T09,Q4,2023-08-18,2026-09-07,Career change,10:00,Left
+A128,Khaled Sharma,T09,Q4,2025-03-03,,,13:00,Active
+A129,Amr Osman,T09,Q4,2025-06-16,,,13:00,Active
+A130,Bilal Osman,T09,Q4,2023-09-24,,,13:00,Active
+A131,Arjun Fouad,T09,Q4,2026-02-10,,,16:00,Active
+A132,Grace Farouk,T09,Q4,2025-01-31,,,16:00,Active
+A133,Yara Darwish,T09,Q4,2025-12-11,2026-12-07,Performance,16:00,Left
+A134,Imran Hamdan,T09,Q4,2025-11-05,,,16:00,Active
+A135,Tarek Malik,T09,Q4,2025-11-25,,,16:00,Active
+A136,Hassan Khalil,T10,Q5,2024-06-17,,,08:00,Active
+A137,Yara Menon,T10,Q5,2023-11-27,,,08:00,Active
+A138,Joel Aziz,T10,Q5,2024-02-14,2026-06-22,Better offer,08:00,Left
+A139,Imran Rahman,T10,Q5,2024-06-10,,,08:00,Active
+A140,Jana Menon,T10,Q5,2026-02-04,,,08:00,Active
+A141,Bianca Mansour,T10,Q5,2026-02-14,,,10:00,Active
+A142,Fatima Farouk,T10,Q5,2024-08-24,,,10:00,Active
+A143,Maya Osman,T10,Q5,2025-06-01,,,13:00,Active
+A144,Nabil Sabry,T10,Q5,2024-05-12,,,13:00,Active
+A145,Sara Rahman,T10,Q5,2026-03-03,,,13:00,Active
+A146,Walid Sharma,T10,Q5,2025-09-10,,,16:00,Active
+A147,Reem Khan,T10,Q5,2025-11-17,2026-09-14,Career change,16:00,Left
+A148,Mariam Sharma,T10,Q5,2026-02-02,2026-06-15,Career change,16:00,Left
+A149,Aya Zaki,T10,Q5,2025-06-05,,,16:00,Active
+A150,Nour Barakat,T10,Q5,2025-12-06,,,16:00,Active
+A151,Mariam Gaber,T11,Q6,2025-10-26,,,08:00,Active
+A152,Mostafa Sabry,T11,Q6,2024-12-21,,,08:00,Active
+A153,Jana Iqbal,T11,Q6,2025-10-06,,,08:00,Active
+A154,Noha Shaheen,T11,Q6,2024-06-23,,,08:00,Active
+A155,Rania Rahman,T11,Q6,2025-04-11,,,08:00,Active
+A156,Jana Shaheen,T11,Q6,2024-11-15,,,10:00,Active
+A157,Adel Malik,T11,Q6,2025-11-09,,,10:00,Active
+A158,Sara Gaber,T11,Q6,2024-11-14,,,13:00,Active
+A159,Sherif Malik,T11,Q6,2024-10-21,2026-10-19,Relocation,13:00,Left
+A160,Yara Barakat,T11,Q6,2023-09-03,,,13:00,Active
+A161,Salma Cruz,T11,Q6,2024-04-09,,,16:00,Active
+A162,Amr Darwish,T11,Q6,2024-08-02,,,16:00,Active
+A163,Dina Iqbal,T11,Q6,2025-08-27,2026-06-29,Performance,16:00,Left
+A164,Bianca Santos,T11,Q6,2026-01-22,,,16:00,Active
+A165,Samir Malik,T11,Q6,2025-11-27,,,16:00,Active
+A166,Nabil Cruz,T12,Q7,2024-05-18,,,08:00,Active
+A167,Omar Santos,T12,Q7,2025-06-01,,,08:00,Active
+A168,Sara Haddad,T12,Q7,2025-07-04,,,08:00,Active
+A169,Rania Reyes,T12,Q7,2025-05-15,2026-07-13,Relocation,08:00,Left
+A170,Rami Cruz,T12,Q7,2025-02-07,,,08:00,Active
+A171,Salma Haddad,T12,Q7,2025-02-12,,,10:00,Active
+A172,Lina Saleh,T12,Q7,2023-07-11,,,10:00,Active
+A173,Nour Saleh,T12,Q7,2024-10-26,,,13:00,Active
+A174,Hassan Rahman,T12,Q7,2025-11-17,,,13:00,Active
+A175,Maya Barakat,T12,Q7,2025-08-17,,,13:00,Active
+A176,Maya Haddad,T12,Q7,2025-01-16,,,16:00,Active
+A177,Nabil Qasim,T12,Q7,2025-12-02,2026-08-17,Better offer,16:00,Left
+A178,Hossam Gaber,T12,Q7,2023-10-22,2026-11-09,Career change,16:00,Left
+A179,Dina Menon,T12,Q7,2025-10-03,,,16:00,Active
+A180,Tarek Sharma,T12,Q7,2024-01-30,,,16:00,Active
+A181,Rahul Zaki,T01,Q1,2026-10-14,,,08:00,Active
+A182,Priya Nasser,T01,Q1,2026-07-16,2026-10-01,Performance,08:00,Left
+A183,Bilal Rahman,T02,Q1,2026-10-05,,,08:00,Active
+A184,Huda Haddad,T02,Q1,2026-09-29,,,08:00,Active
+A185,Mariam Nasser,T02,Q1,2026-10-22,,,10:00,Active
+A186,Malak Qasim,T02,Q1,2026-10-25,,,10:00,Active
+A187,Noha Iqbal,T02,Q1,2026-10-31,,,13:00,Active
+A188,Joel Fouad,T03,Q1,2026-10-18,,,08:00,Active
+A189,Hassan Zaki,T03,Q1,2026-10-03,,,10:00,Active
+A190,Hossam Cruz,T03,Q1,2026-10-23,,,10:00,Active
+A191,Mariam Saleh,T03,Q1,2026-09-27,,,13:00,Active
+A192,Aya Cruz,T03,Q1,2026-10-14,,,13:00,Active
+A193,Omar Mansour,T03,Q1,2026-10-12,,,16:00,Active
+A194,Bianca Pereira,T04,Q2,2026-08-30,,,10:00,Active
+A195,Rania Qasim,T04,Q2,2026-11-13,,,10:00,Active
+A196,Priya Cruz,T05,Q2,2026-12-23,,,16:00,Active
+A197,Walid Reyes,T05,Q2,2026-07-29,,,16:00,Active
+A198,Hana Sabry,T05,Q2,2026-07-04,,,16:00,Active
+A199,Karim Aziz,T07,Q3,2026-12-01,,,13:00,Active
+A200,Mariam Santos,T09,Q4,2026-09-22,,,10:00,Active
+A201,Mostafa Hamdan,T09,Q4,2026-12-22,,,16:00,Active
+A202,Hassan Gaber,T10,Q5,2026-07-23,,,08:00,Active
+A203,Samir Saleh,T10,Q5,2026-10-19,,,16:00,Active
+A204,Sherif Iqbal,T10,Q5,2026-07-09,,,16:00,Active
+A205,Grace Reyes,T11,Q6,2026-11-07,,,13:00,Active
+A206,Ali Iqbal,T11,Q6,2026-07-24,,,16:00,Active
+A207,Priya Ramadan,T12,Q7,2026-08-02,,,08:00,Active
+A208,Rami Qasim,T12,Q7,2026-09-10,,,16:00,Active
+A209,Sherif Menon,T12,Q7,2026-11-25,,,16:00,Active
+A210,Anita Sharma,T01,Q1,2026-10-20,,,08:00,Active
